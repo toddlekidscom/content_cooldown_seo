@@ -5,8 +5,11 @@
 <link rel="self" type="application/atom+xml" href="https://toddlekids.com/feeds/updates.xml"/>
 <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
 <link rel="alternate" type="text/html" href="https://toddlekids.com/"/>
-<updated>2026-11-27T11:49:21+00:00</updated>
+<updated>2026-11-29T18:10:42+00:00</updated>
 <author><name>Toddle</name></author>
+<entry><title>Nurseries in Cambridgeshire</title><link href="https://toddlekids.com/location/cambridgeshire"/><id>https://toddlekids.com/location/cambridgeshire</id><updated>2026-11-29T18:10:42+00:00</updated><category term="Area guide"/></entry>
+<entry><title>Nurseries in Ely, Cambridgeshire</title><link href="https://toddlekids.com/location/cambridgeshire/ely"/><id>https://toddlekids.com/location/cambridgeshire/ely</id><updated>2026-11-29T18:10:42+00:00</updated><category term="Area guide"/></entry>
+<entry><title>Final Testing</title><link href="https://toddlekids.com/nursery/final-testing"/><id>https://toddlekids.com/nursery/final-testing</id><updated>2026-11-29T18:10:42+00:00</updated><category term="Nursery"/></entry>
 <entry><title>Nurseries in Greater Manchester</title><link href="https://toddlekids.com/location/greater-manchester"/><id>https://toddlekids.com/location/greater-manchester</id><updated>2026-11-27T11:49:21+00:00</updated><category term="Area guide"/></entry>
 <entry><title>Little Flowers Day Nursery</title><link href="https://toddlekids.com/nursery/little-flowers-day-nursery"/><id>https://toddlekids.com/nursery/little-flowers-day-nursery</id><updated>2026-11-27T11:49:21+00:00</updated><category term="Nursery"/></entry>
 <entry><title>Ashbourne Day Nurseries at Princes Risborough</title><link href="https://toddlekids.com/nursery/ashbourne-day-nurseries-at-princes-risborough"/><id>https://toddlekids.com/nursery/ashbourne-day-nurseries-at-princes-risborough</id><updated>2026-11-27T10:28:45+00:00</updated><category term="Nursery"/></entry>
@@ -54,7 +57,4 @@
 <entry><title>Discovery Nursery</title><link href="https://toddlekids.com/nursery/discovery-nursery"/><id>https://toddlekids.com/nursery/discovery-nursery</id><updated>2026-11-26T17:31:48+00:00</updated><category term="Nursery"/></entry>
 <entry><title>ABC Nursery</title><link href="https://toddlekids.com/nursery/abc-nursery"/><id>https://toddlekids.com/nursery/abc-nursery</id><updated>2026-11-26T17:31:09+00:00</updated><category term="Nursery"/></entry>
 <entry><title>The Honey Pots Day Nursery</title><link href="https://toddlekids.com/nursery/the-honey-pots-day-nursery-2"/><id>https://toddlekids.com/nursery/the-honey-pots-day-nursery-2</id><updated>2026-11-26T10:26:09+00:00</updated><category term="Nursery"/></entry>
-<entry><title>Nurseries in Swadlincote, Derbyshire</title><link href="https://toddlekids.com/location/derbyshire/swadlincote"/><id>https://toddlekids.com/location/derbyshire/swadlincote</id><updated>2026-11-26T10:26:08+00:00</updated><category term="Area guide"/></entry>
-<entry><title>Eilmar Montessori Day Nursery</title><link href="https://toddlekids.com/nursery/eilmar-montessori-day-nursery-2"/><id>https://toddlekids.com/nursery/eilmar-montessori-day-nursery-2</id><updated>2026-11-26T10:25:45+00:00</updated><category term="Nursery"/></entry>
-<entry><title>Nurseries in Ruislip, Greater London</title><link href="https://toddlekids.com/location/greater-london/ruislip"/><id>https://toddlekids.com/location/greater-london/ruislip</id><updated>2026-11-26T10:25:44+00:00</updated><category term="Area guide"/></entry>
 </feed>

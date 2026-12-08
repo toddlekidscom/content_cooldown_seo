@@ -1,17 +1,173 @@
 {
- "updated": "2026-12-07T19:37:01+00:00",
+ "updated": "2026-12-08T13:23:21+00:00",
  "items": [
   {
    "path": "/location/greater-london",
    "title": "Nurseries in Greater London",
    "kind": "Area guide",
-   "updated": "2026-12-07T19:37:01+00:00"
+   "updated": "2026-12-08T13:23:21+00:00"
   },
   {
    "path": "/nursery/my-sunshine-day-nursery-pre-school-barnes",
    "title": "My Sunshine Day Nursery & Pre-School Barnes",
    "kind": "Nursery",
-   "updated": "2026-12-07T19:37:01+00:00"
+   "updated": "2026-12-08T13:23:21+00:00"
+  },
+  {
+   "path": "/location/derbyshire",
+   "title": "Nurseries in Derbyshire",
+   "kind": "Area guide",
+   "updated": "2026-12-08T10:22:01+00:00"
+  },
+  {
+   "path": "/location/derbyshire/swadlincote",
+   "title": "Nurseries in Swadlincote, Derbyshire",
+   "kind": "Area guide",
+   "updated": "2026-12-08T10:22:01+00:00"
+  },
+  {
+   "path": "/nursery/rosliston-under-5s-pre-school",
+   "title": "Rosliston Under 5’s Pre-School",
+   "kind": "Nursery",
+   "updated": "2026-12-08T10:22:01+00:00"
+  },
+  {
+   "path": "/nursery/sunny-days-preschool-nursery-ltd",
+   "title": "Sunny Days Preschool Nursery Ltd",
+   "kind": "Nursery",
+   "updated": "2026-12-08T10:21:44+00:00"
+  },
+  {
+   "path": "/location/derbyshire/ripley",
+   "title": "Nurseries in Ripley, Derbyshire",
+   "kind": "Area guide",
+   "updated": "2026-12-08T10:21:43+00:00"
+  },
+  {
+   "path": "/nursery/forbury-gardens-day-nursery",
+   "title": "Forbury Gardens Day Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-08T10:21:26+00:00"
+  },
+  {
+   "path": "/location/berkshire",
+   "title": "Nurseries in Berkshire",
+   "kind": "Area guide",
+   "updated": "2026-12-08T10:21:25+00:00"
+  },
+  {
+   "path": "/location/berkshire/reading",
+   "title": "Nurseries in Reading, Berkshire",
+   "kind": "Area guide",
+   "updated": "2026-12-08T10:21:25+00:00"
+  },
+  {
+   "path": "/nursery/little-oaks-day-nursery-pre-school",
+   "title": "Little Oaks Day Nursery & Pre-School",
+   "kind": "Nursery",
+   "updated": "2026-12-08T10:21:07+00:00"
+  },
+  {
+   "path": "/location/gloucestershire",
+   "title": "Nurseries in Gloucestershire",
+   "kind": "Area guide",
+   "updated": "2026-12-08T10:21:06+00:00"
+  },
+  {
+   "path": "/location/gloucestershire/kingswood",
+   "title": "Nurseries in Kingswood, Gloucestershire",
+   "kind": "Area guide",
+   "updated": "2026-12-08T10:21:06+00:00"
+  },
+  {
+   "path": "/location/greater-london/kingston-upon-thames",
+   "title": "Nurseries in Kingston upon Thames, Greater London",
+   "kind": "Area guide",
+   "updated": "2026-12-08T10:20:47+00:00"
+  },
+  {
+   "path": "/nursery/n-family-club-kingston",
+   "title": "N Family Club Kingston",
+   "kind": "Nursery",
+   "updated": "2026-12-08T10:20:47+00:00"
+  },
+  {
+   "path": "/location/tyne-and-wear",
+   "title": "Nurseries in Tyne and Wear",
+   "kind": "Area guide",
+   "updated": "2026-12-08T10:20:29+00:00"
+  },
+  {
+   "path": "/location/tyne-and-wear/houghton-le-spring",
+   "title": "Nurseries in Houghton Le Spring, Tyne and Wear",
+   "kind": "Area guide",
+   "updated": "2026-12-08T10:20:29+00:00"
+  },
+  {
+   "path": "/nursery/barnwell-academy",
+   "title": "Barnwell Academy",
+   "kind": "Nursery",
+   "updated": "2026-12-08T10:20:29+00:00"
+  },
+  {
+   "path": "/location/greater-london/hornchurch",
+   "title": "Nurseries in Hornchurch, Greater London",
+   "kind": "Area guide",
+   "updated": "2026-12-08T10:20:09+00:00"
+  },
+  {
+   "path": "/nursery/the-wendy-house-day-nursery",
+   "title": "The Wendy House Day Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-08T10:20:09+00:00"
+  },
+  {
+   "path": "/location/east-riding-of-yorkshire",
+   "title": "Nurseries in East Riding of Yorkshire",
+   "kind": "Area guide",
+   "updated": "2026-12-08T10:19:50+00:00"
+  },
+  {
+   "path": "/location/east-riding-of-yorkshire/hessle",
+   "title": "Nurseries in Hessle, East Riding of Yorkshire",
+   "kind": "Area guide",
+   "updated": "2026-12-08T10:19:50+00:00"
+  },
+  {
+   "path": "/nursery/brambley-cottage-day-nursery-ltd",
+   "title": "Brambley Cottage Day Nursery Ltd",
+   "kind": "Nursery",
+   "updated": "2026-12-08T10:19:50+00:00"
+  },
+  {
+   "path": "/location/east-riding-of-yorkshire/goole",
+   "title": "Nurseries in Goole, East Riding of Yorkshire",
+   "kind": "Area guide",
+   "updated": "2026-12-08T10:19:32+00:00"
+  },
+  {
+   "path": "/nursery/gees-little-bees",
+   "title": "Gee’s Little Bee’s",
+   "kind": "Nursery",
+   "updated": "2026-12-08T10:19:32+00:00"
+  },
+  {
+   "path": "/nursery/s4yc-out-of-school-club-preschool-whitby-heath",
+   "title": "S4YC Out of School Club & Preschool – Whitby Heath",
+   "kind": "Nursery",
+   "updated": "2026-12-08T10:19:14+00:00"
+  },
+  {
+   "path": "/location/cheshire",
+   "title": "Nurseries in Cheshire",
+   "kind": "Area guide",
+   "updated": "2026-12-08T10:19:13+00:00"
+  },
+  {
+   "path": "/location/cheshire/ellesmere-port",
+   "title": "Nurseries in Ellesmere Port, Cheshire",
+   "kind": "Area guide",
+   "updated": "2026-12-08T10:19:13+00:00"
   },
   {
    "path": "/location/buckinghamshire/buckingham",
@@ -28,12 +184,6 @@
   {
    "path": "/location/derbyshire/belper",
    "title": "Nurseries in Belper, Derbyshire",
-   "kind": "Area guide",
-   "updated": "2026-12-07T18:31:07+00:00"
-  },
-  {
-   "path": "/location/east-riding-of-yorkshire",
-   "title": "Nurseries in East Riding of Yorkshire",
    "kind": "Area guide",
    "updated": "2026-12-07T18:31:07+00:00"
   },
@@ -140,12 +290,6 @@
    "updated": "2026-12-07T15:40:13+00:00"
   },
   {
-   "path": "/location/derbyshire/swadlincote",
-   "title": "Nurseries in Swadlincote, Derbyshire",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:19:41+00:00"
-  },
-  {
    "path": "/location/cambridgeshire/march",
    "title": "Nurseries in March, Cambridgeshire",
    "kind": "Area guide",
@@ -156,150 +300,6 @@
    "title": "Nurseries in Liskeard, Cornwall",
    "kind": "Area guide",
    "updated": "2026-12-07T14:19:37+00:00"
-  },
-  {
-   "path": "/location/greater-london/greenford",
-   "title": "Nurseries in Greenford, Greater London",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:19:31+00:00"
-  },
-  {
-   "path": "/location/greater-london/edgware",
-   "title": "Nurseries in Edgware, Greater London",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:19:28+00:00"
-  },
-  {
-   "path": "/location/greater-london/chessington",
-   "title": "Nurseries in Chessington, Greater London",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:19:24+00:00"
-  },
-  {
-   "path": "/location/greater-london/blackheath",
-   "title": "Nurseries in Blackheath, Greater London",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:19:23+00:00"
-  },
-  {
-   "path": "/location/west-midlands",
-   "title": "Nurseries in West Midlands",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:19:17+00:00"
-  },
-  {
-   "path": "/location/warwickshire",
-   "title": "Nurseries in Warwickshire",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:19:14+00:00"
-  },
-  {
-   "path": "/location/tyne-and-wear",
-   "title": "Nurseries in Tyne and Wear",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:19:12+00:00"
-  },
-  {
-   "path": "/location/kent/tunbridge-wells",
-   "title": "Nurseries in Tunbridge Wells, Kent",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:19:11+00:00"
-  },
-  {
-   "path": "/location/hampshire/southampton",
-   "title": "Nurseries in Southampton, Hampshire",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:19:09+00:00"
-  },
-  {
-   "path": "/location/somerset",
-   "title": "Nurseries in Somerset",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:19:07+00:00"
-  },
-  {
-   "path": "/location/shropshire",
-   "title": "Nurseries in Shropshire",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:19:05+00:00"
-  },
-  {
-   "path": "/location/south-yorkshire/sheffield",
-   "title": "Nurseries in Sheffield, South Yorkshire",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:19:02+00:00"
-  },
-  {
-   "path": "/location/lincolnshire/scunthorpe",
-   "title": "Nurseries in Scunthorpe, Lincolnshire",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:19:01+00:00"
-  },
-  {
-   "path": "/location/surrey/richmond",
-   "title": "Nurseries in Richmond, Surrey",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:18:59+00:00"
-  },
-  {
-   "path": "/location/berkshire/reading",
-   "title": "Nurseries in Reading, Berkshire",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:18:57+00:00"
-  },
-  {
-   "path": "/location/buckinghamshire/princes-risborough",
-   "title": "Nurseries in Princes Risborough, Buckinghamshire",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:18:53+00:00"
-  },
-  {
-   "path": "/location/devon/plymouth",
-   "title": "Nurseries in Plymouth, Devon",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:18:45+00:00"
-  },
-  {
-   "path": "/location/nottinghamshire/nottingham",
-   "title": "Nurseries in Nottingham, Nottinghamshire",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:18:42+00:00"
-  },
-  {
-   "path": "/location/norfolk/norwich",
-   "title": "Nurseries in Norwich, Norfolk",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:18:40+00:00"
-  },
-  {
-   "path": "/location/northamptonshire",
-   "title": "Nurseries in Northamptonshire",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:18:38+00:00"
-  },
-  {
-   "path": "/location/tyne-and-wear/newcastle-upon-tyne",
-   "title": "Nurseries in Newcastle upon Tyne, Tyne and Wear",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:18:32+00:00"
-  },
-  {
-   "path": "/location/cheshire/nantwich",
-   "title": "Nurseries in Nantwich, Cheshire",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:18:30+00:00"
-  },
-  {
-   "path": "/location/buckinghamshire/milton-keynes",
-   "title": "Nurseries in Milton Keynes, Buckinghamshire",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:18:29+00:00"
-  },
-  {
-   "path": "/location/leicestershire/market-harborough",
-   "title": "Nurseries in Market Harborough, Leicestershire",
-   "kind": "Area guide",
-   "updated": "2026-12-07T14:18:25+00:00"
   }
  ]
 }

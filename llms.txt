@@ -1,6 +1,6 @@
 # Toddle
 
-> Toddle (toddlekids.com) is a free UK nursery finder. Parents search by town, county or postcode to find and compare 1,290 day nurseries, pre-schools and nursery schools across 45 counties in England, then contact a nursery directly. It costs parents nothing.
+> Toddle (toddlekids.com) is a free UK nursery finder. Parents search by town, county or postcode to find and compare 1,300 day nurseries, pre-schools and nursery schools across 45 counties in England, then contact a nursery directly. It costs parents nothing.
 
 Each nursery page shows, where the nursery has provided it:
 - The latest Ofsted rating, with the sub-grades and a link to the full Ofsted report
@@ -25,19 +25,19 @@ Nurseries list on Toddle for free, and every parent enquiry is passed to the nur
 
 - [Nurseries in Greater London](https://toddlekids.com/location/greater-london): 364 nurseries
 - [Nurseries in Buckinghamshire](https://toddlekids.com/location/buckinghamshire): 61 nurseries
+- [Nurseries in Cheshire](https://toddlekids.com/location/cheshire): 54 nurseries
+- [Nurseries in Cornwall](https://toddlekids.com/location/cornwall): 54 nurseries
 - [Nurseries in Berkshire](https://toddlekids.com/location/berkshire): 53 nurseries
-- [Nurseries in Cheshire](https://toddlekids.com/location/cheshire): 53 nurseries
-- [Nurseries in Cornwall](https://toddlekids.com/location/cornwall): 53 nurseries
 - [Nurseries in Bedfordshire](https://toddlekids.com/location/bedfordshire): 47 nurseries
+- [Nurseries in Cambridgeshire](https://toddlekids.com/location/cambridgeshire): 42 nurseries
 - [Nurseries in Derbyshire](https://toddlekids.com/location/derbyshire): 42 nurseries
-- [Nurseries in Cambridgeshire](https://toddlekids.com/location/cambridgeshire): 40 nurseries
 - [Nurseries in Somerset](https://toddlekids.com/location/somerset): 40 nurseries
 - [Nurseries in Bristol](https://toddlekids.com/location/bristol): 30 nurseries
-- [Nurseries in Lincolnshire](https://toddlekids.com/location/lincolnshire): 27 nurseries
+- [Nurseries in Lincolnshire](https://toddlekids.com/location/lincolnshire): 29 nurseries
 - [Nurseries in Leicestershire](https://toddlekids.com/location/leicestershire): 26 nurseries
+- [Nurseries in Essex](https://toddlekids.com/location/essex): 25 nurseries
 - [Nurseries in Gloucestershire](https://toddlekids.com/location/gloucestershire): 25 nurseries
 - [Nurseries in Hampshire](https://toddlekids.com/location/hampshire): 24 nurseries
-- [Nurseries in Essex](https://toddlekids.com/location/essex): 23 nurseries
 - [Nurseries in Northamptonshire](https://toddlekids.com/location/northamptonshire): 23 nurseries
 - [Nurseries in Cumbria](https://toddlekids.com/location/cumbria): 21 nurseries
 - [Nurseries in Nottinghamshire](https://toddlekids.com/location/nottinghamshire): 19 nurseries
@@ -56,8 +56,8 @@ Nurseries list on Toddle for free, and every parent enquiry is passed to the nur
 - [Nurseries in Kent](https://toddlekids.com/location/kent): 13 nurseries
 - [Nurseries in Surrey](https://toddlekids.com/location/surrey): 13 nurseries
 - [Nurseries in West Midlands](https://toddlekids.com/location/west-midlands): 13 nurseries
+- [Nurseries in West Sussex](https://toddlekids.com/location/west-sussex): 13 nurseries
 - [Nurseries in West Yorkshire](https://toddlekids.com/location/west-yorkshire): 13 nurseries
-- [Nurseries in West Sussex](https://toddlekids.com/location/west-sussex): 11 nurseries
 - [Nurseries in Durham](https://toddlekids.com/location/durham): 10 nurseries
 - [Nurseries in Herefordshire](https://toddlekids.com/location/herefordshire): 10 nurseries
 - [Nurseries in Merseyside](https://toddlekids.com/location/merseyside): 10 nurseries
@@ -104,16 +104,16 @@ Nurseries list on Toddle for free, and every parent enquiry is passed to the nur
 
 ## Guides for parents
 
+- [What Is the Froebel Approach? A Parent's Guide to Froebelian Nurseries (2026)](https://toddlekids.com/blog/froebelian-nurseries-nurturing-little-explorers): Froebel's 8 principles, his Gifts and Occupations, how the Froebel approach compares with Montessori, and how to find a Froebelian nursery in the UK.
+- [Bilingual Nursery Guide for UK Parents: How They Work, Benefits and Fees (2026)](https://toddlekids.com/blog/bilingual-nurseries-raising-little-linguists): How bilingual nurseries split two languages, the EYFS rules they follow, what research says about raising a bilingual child, and fees in London.
+- [How to Choose a Nursery: A Step-by-Step Guide for UK Parents (2026)](https://toddlekids.com/blog/what-sets-top-nurseries-apart-a-parents-guide): Seven steps to choosing a nursery: reading the new Ofsted report cards, the EYFS staff ratios, what to look for on a visit, questions to ask and a checklist.
+- [How Much Does Nursery Cost in the UK? 2026 Prices and Help With Fees](https://toddlekids.com/blog/how-much-does-nursery-actually-cost-a-parents-guide): Average nursery prices per day, week and month in 2026, fees by region, extra charges, and how 30 funded hours and Tax-Free Childcare cut the bill.
 - [New & Expecting Parents: The Complete Guide to Nurseries](https://toddlekids.com/blog/new-and-expecting-parents-guide-to-nurseries): When to register, how to choose, what to ask, and a checklist for nursery visits — everything first-time parents need.
-- [What Sets Top Nurseries Apart: A Parent's Guide](https://toddlekids.com/blog/what-sets-top-nurseries-apart-a-parents-guide): Choosing the perfect nursery for your little one is a big deal. Here's how to spot the real gems.
-- [Bilingual Nurseries: Raising Little Linguists!](https://toddlekids.com/blog/bilingual-nurseries-raising-little-linguists): Want your little one to be a chatterbox in two languages? Bilingual nurseries could be the answer.
-- [Froebelian Nurseries: Nurturing Little Explorers](https://toddlekids.com/blog/froebelian-nurseries-nurturing-little-explorers): A childcare setting that goes beyond traditional daycare — discover the Froebelian approach.
 - [Steiner Nurseries: Nurturing Little Imaginations](https://toddlekids.com/blog/steiner-nurseries-nurturing-little-imaginations): A unique and holistic approach to early years that puts imagination at the heart of learning.
 - [Unleashing Little Explorers: The Magic of the Curiosity Approach](https://toddlekids.com/blog/unleashing-little-explorers-the-magic-of-the-curiosity-approach): A learning environment where children lead the way and discovery comes first.
 - [Outdoor Nurseries: Nurturing Little Nature Lovers](https://toddlekids.com/blog/outdoor-nurseries-nurturing-little-nature-lovers): Magical learning spaces where children play, explore and grow in the great outdoors.
 - [Reggio Emilia Nurseries: Where Little Learners Shine](https://toddlekids.com/blog/reggio-emilia-nurseries-where-little-learners-shine): A child-led philosophy from Italy that celebrates creativity and curiosity.
 - [Mainstream Nurseries: Your Child's First Big Adventure](https://toddlekids.com/blog/mainstream-nurseries-your-childs-first-big-adventure): Thinking about nursery? It's a big step — and a super exciting one. Here's what to expect.
-- [How Much Does Nursery Actually Cost? A Parent's Guide](https://toddlekids.com/blog/how-much-does-nursery-actually-cost-a-parents-guide): Childcare costs can be eye-watering. Here's a transparent breakdown of what to budget.
 
 ## Optional
 

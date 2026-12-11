@@ -1,305 +1,305 @@
 {
- "updated": "2026-12-11T12:08:12+00:00",
+ "updated": "2026-12-11T14:51:30+00:00",
  "items": [
   {
-   "path": "/location/oxfordshire",
-   "title": "Nurseries in Oxfordshire",
-   "kind": "Area guide",
-   "updated": "2026-12-11T12:08:12+00:00"
-  },
-  {
-   "path": "/location/oxfordshire/wantage",
-   "title": "Nurseries in Wantage, Oxfordshire",
-   "kind": "Area guide",
-   "updated": "2026-12-11T12:08:12+00:00"
-  },
-  {
-   "path": "/nursery/your-co-op-little-pioneers-nursery-and-pre-school-kingsgrove",
-   "title": "Your Co-op Little Pioneers Nursery & Pre-School Kingsgrove",
+   "path": "/nursery/preston-community-preschool",
+   "title": "Preston Community Preschool",
    "kind": "Nursery",
-   "updated": "2026-12-11T12:08:12+00:00"
+   "updated": "2026-12-11T14:51:30+00:00"
   },
   {
-   "path": "/location/west-midlands",
-   "title": "Nurseries in West Midlands",
+   "path": "/location/devon",
+   "title": "Nurseries in Devon",
    "kind": "Area guide",
-   "updated": "2026-12-11T12:07:18+00:00"
+   "updated": "2026-12-11T14:51:29+00:00"
   },
   {
-   "path": "/location/west-midlands/birmingham",
-   "title": "Nurseries in Birmingham, West Midlands",
+   "path": "/location/devon/paignton",
+   "title": "Nurseries in Paignton, Devon",
    "kind": "Area guide",
-   "updated": "2026-12-11T12:07:18+00:00"
-  },
-  {
-   "path": "/nursery/little-pioneers-nursery-pre-school-rathvilly-northfield",
-   "title": "Little Pioneers Nursery & Pre-School, Rathvilly (Northfield)",
-   "kind": "Nursery",
-   "updated": "2026-12-11T12:07:18+00:00"
-  },
-  {
-   "path": "/location/warwickshire",
-   "title": "Nurseries in Warwickshire",
-   "kind": "Area guide",
-   "updated": "2026-12-11T12:06:38+00:00"
-  },
-  {
-   "path": "/location/warwickshire/warwick",
-   "title": "Nurseries in Warwick, Warwickshire",
-   "kind": "Area guide",
-   "updated": "2026-12-11T12:06:38+00:00"
-  },
-  {
-   "path": "/nursery/little-pioneers-nursery-pre-school-warwick-gates",
-   "title": "Little Pioneers Nursery & Pre-school Warwick Gates",
-   "kind": "Nursery",
-   "updated": "2026-12-11T12:06:38+00:00"
-  },
-  {
-   "path": "/location/shropshire",
-   "title": "Nurseries in Shropshire",
-   "kind": "Area guide",
-   "updated": "2026-12-11T11:59:56+00:00"
-  },
-  {
-   "path": "/location/shropshire/telford",
-   "title": "Nurseries in Telford, Shropshire",
-   "kind": "Area guide",
-   "updated": "2026-12-11T11:59:56+00:00"
-  },
-  {
-   "path": "/nursery/your-co-op-little-pioneers-nursery-and-pre-school-apley",
-   "title": "Your Co-op Little Pioneers Nursery and Pre-School Apley",
-   "kind": "Nursery",
-   "updated": "2026-12-11T11:59:56+00:00"
-  },
-  {
-   "path": "/location/bristol",
-   "title": "Nurseries in Bristol",
-   "kind": "Area guide",
-   "updated": "2026-12-11T11:58:50+00:00"
-  },
-  {
-   "path": "/location/gloucestershire",
-   "title": "Nurseries in Gloucestershire",
-   "kind": "Area guide",
-   "updated": "2026-12-11T11:58:50+00:00"
-  },
-  {
-   "path": "/nursery/your-co-op-little-pioneers-nursery-and-pre-school-emersons-green",
-   "title": "Your Co-Op Little Pioneers Nursery and Pre-School Emersons Green",
-   "kind": "Nursery",
-   "updated": "2026-12-11T11:58:50+00:00"
-  },
-  {
-   "path": "/location/west-sussex",
-   "title": "Nurseries in West Sussex",
-   "kind": "Area guide",
-   "updated": "2026-12-11T11:58:02+00:00"
-  },
-  {
-   "path": "/nursery/co-op-childcare-littlehampton",
-   "title": "Co-op Childcare Littlehampton",
-   "kind": "Nursery",
-   "updated": "2026-12-11T11:58:02+00:00"
-  },
-  {
-   "path": "/nursery/madley-park-nursery-and-pre-school",
-   "title": "Madley Park Nursery and Pre-school",
-   "kind": "Nursery",
-   "updated": "2026-12-11T11:57:23+00:00"
-  },
-  {
-   "path": "/location/east-sussex",
-   "title": "Nurseries in East Sussex",
-   "kind": "Area guide",
-   "updated": "2026-12-11T11:50:36+00:00"
-  },
-  {
-   "path": "/location/east-sussex/brighton",
-   "title": "Nurseries in Brighton, East Sussex",
-   "kind": "Area guide",
-   "updated": "2026-12-11T11:50:36+00:00"
-  },
-  {
-   "path": "/nursery/co-op-childcare-sussex",
-   "title": "Co-op Childcare Sussex",
-   "kind": "Nursery",
-   "updated": "2026-12-11T11:50:36+00:00"
-  },
-  {
-   "path": "/location/tyne-and-wear",
-   "title": "Nurseries in Tyne and Wear",
-   "kind": "Area guide",
-   "updated": "2026-12-11T11:49:57+00:00"
-  },
-  {
-   "path": "/location/tyne-and-wear/newcastle-upon-tyne",
-   "title": "Nurseries in Newcastle upon Tyne, Tyne and Wear",
-   "kind": "Area guide",
-   "updated": "2026-12-11T11:49:57+00:00"
-  },
-  {
-   "path": "/nursery/little-pioneers-nursery-pre-school-newbiggin",
-   "title": "Little Pioneers Nursery & Pre-School, Newbiggin",
-   "kind": "Nursery",
-   "updated": "2026-12-11T11:49:57+00:00"
-  },
-  {
-   "path": "/nursery/little-pioneers-nursery-pre-school-newcastle",
-   "title": "Little Pioneers Nursery & Pre-School, Newcastle",
-   "kind": "Nursery",
-   "updated": "2026-12-11T11:48:59+00:00"
-  },
-  {
-   "path": "/location/tyne-and-wear/houghton-le-spring",
-   "title": "Nurseries in Houghton Le Spring, Tyne and Wear",
-   "kind": "Area guide",
-   "updated": "2026-12-11T11:47:29+00:00"
-  },
-  {
-   "path": "/nursery/little-pioneers-nursery-pre-school-hetton",
-   "title": "Little Pioneers Nursery & Pre-school, Hetton",
-   "kind": "Nursery",
-   "updated": "2026-12-11T11:47:29+00:00"
+   "updated": "2026-12-11T14:51:29+00:00"
   },
   {
    "path": "/location/durham",
    "title": "Nurseries in Durham",
    "kind": "Area guide",
-   "updated": "2026-12-11T11:46:23+00:00"
+   "updated": "2026-12-11T14:51:23+00:00"
   },
   {
-   "path": "/nursery/your-co-op-little-pioneers-nursery-pre-school-seaham",
-   "title": "Your Co-op Little Pioneers Nursery & Pre-school Seaham",
-   "kind": "Nursery",
-   "updated": "2026-12-11T11:46:23+00:00"
-  },
-  {
-   "path": "/nursery/little-pioneers-nursery-pre-school-watford-junction",
-   "title": "Little Pioneers Nursery & Pre-School, Watford Junction",
-   "kind": "Nursery",
-   "updated": "2026-12-11T11:42:35+00:00"
-  },
-  {
-   "path": "/location/hertfordshire",
-   "title": "Nurseries in Hertfordshire",
+   "path": "/location/durham/hartlepool",
+   "title": "Nurseries in Hartlepool, Durham",
    "kind": "Area guide",
-   "updated": "2026-12-11T11:42:34+00:00"
+   "updated": "2026-12-11T14:51:23+00:00"
   },
   {
-   "path": "/location/hertfordshire/watford",
-   "title": "Nurseries in Watford, Hertfordshire",
+   "path": "/nursery/playmates-ii",
+   "title": "Playmates II",
+   "kind": "Nursery",
+   "updated": "2026-12-11T14:51:23+00:00"
+  },
+  {
+   "path": "/location/essex",
+   "title": "Nurseries in Essex",
    "kind": "Area guide",
-   "updated": "2026-12-11T11:42:34+00:00"
+   "updated": "2026-12-11T14:51:16+00:00"
   },
   {
-   "path": "/nursery/little-pioneers-nursery-pre-school-walsall-wood",
-   "title": "Little Pioneers Nursery & Pre-School, Walsall Wood",
-   "kind": "Nursery",
-   "updated": "2026-12-11T11:41:12+00:00"
-  },
-  {
-   "path": "/nursery/little-pioneers-nursery-pre-school-walcot-swindon",
-   "title": "Little Pioneers Nursery & Pre-School, Walcot (Swindon)",
-   "kind": "Nursery",
-   "updated": "2026-12-11T11:37:12+00:00"
-  },
-  {
-   "path": "/location/wiltshire",
-   "title": "Nurseries in Wiltshire",
+   "path": "/location/essex/southend-on-sea",
+   "title": "Nurseries in Southend-on-Sea, Essex",
    "kind": "Area guide",
-   "updated": "2026-12-11T11:37:11+00:00"
+   "updated": "2026-12-11T14:51:16+00:00"
   },
   {
-   "path": "/location/wiltshire/swindon",
-   "title": "Nurseries in Swindon, Wiltshire",
+   "path": "/nursery/oak-house-montessori",
+   "title": "Oak House Montessori",
+   "kind": "Nursery",
+   "updated": "2026-12-11T14:51:16+00:00"
+  },
+  {
+   "path": "/location/east-sussex",
+   "title": "Nurseries in East Sussex",
    "kind": "Area guide",
-   "updated": "2026-12-11T11:37:11+00:00"
+   "updated": "2026-12-11T14:51:09+00:00"
   },
   {
-   "path": "/nursery/little-pioneers-nursery-pre-school-tavistock-sunderland",
-   "title": "Little Pioneers Nursery & Pre-School, Tavistock (Sunderland)",
-   "kind": "Nursery",
-   "updated": "2026-12-11T11:33:52+00:00"
-  },
-  {
-   "path": "/nursery/little-pioneers-nursery-pre-school-tadworth",
-   "title": "Little Pioneers Nursery & Pre-School, Tadworth",
-   "kind": "Nursery",
-   "updated": "2026-12-11T11:32:19+00:00"
-  },
-  {
-   "path": "/location/surrey",
-   "title": "Nurseries in Surrey",
+   "path": "/location/east-sussex/uckfield",
+   "title": "Nurseries in Uckfield, East Sussex",
    "kind": "Area guide",
-   "updated": "2026-12-11T11:32:18+00:00"
+   "updated": "2026-12-11T14:51:09+00:00"
   },
   {
-   "path": "/nursery/little-pioneers-nursery-pre-school-swindon",
-   "title": "Little Pioneers Nursery & Pre-School, Swindon",
+   "path": "/nursery/nutley-preschool-playgroup",
+   "title": "Nutley Preschool Playgroup",
    "kind": "Nursery",
-   "updated": "2026-12-11T11:31:34+00:00"
+   "updated": "2026-12-11T14:51:09+00:00"
   },
   {
-   "path": "/nursery/little-pioneers-nursery-pre-school-st-edwards-selly-park",
-   "title": "Little Pioneers Nursery & Pre-School, St Edwards (Selly Park)",
+   "path": "/nursery/mossley-pre-school",
+   "title": "Mossley Pre-School",
    "kind": "Nursery",
-   "updated": "2026-12-11T11:30:53+00:00"
+   "updated": "2026-12-11T14:51:02+00:00"
   },
   {
-   "path": "/location/hampshire",
-   "title": "Nurseries in Hampshire",
+   "path": "/location/cheshire",
+   "title": "Nurseries in Cheshire",
    "kind": "Area guide",
-   "updated": "2026-12-11T11:29:27+00:00"
+   "updated": "2026-12-11T14:51:01+00:00"
   },
   {
-   "path": "/location/hampshire/southampton",
-   "title": "Nurseries in Southampton, Hampshire",
+   "path": "/location/cheshire/congleton",
+   "title": "Nurseries in Congleton, Cheshire",
    "kind": "Area guide",
-   "updated": "2026-12-11T11:29:27+00:00"
+   "updated": "2026-12-11T14:51:01+00:00"
   },
   {
-   "path": "/nursery/little-pioneers-nursery-pre-school-southampton",
-   "title": "Little Pioneers Nursery & Pre-School, Southampton",
-   "kind": "Nursery",
-   "updated": "2026-12-11T11:29:27+00:00"
-  },
-  {
-   "path": "/nursery/little-pioneers-nursery-pre-school-watford-south-oxhey",
-   "title": "Little Pioneers Nursery & Pre-School, Watford (South Oxhey)",
-   "kind": "Nursery",
-   "updated": "2026-12-11T11:28:49+00:00"
-  },
-  {
-   "path": "/location/warwickshire/stratford-upon-avon",
-   "title": "Nurseries in Stratford-upon-Avon, Warwickshire",
+   "path": "/location/greater-manchester",
+   "title": "Nurseries in Greater Manchester",
    "kind": "Area guide",
-   "updated": "2026-12-11T11:28:18+00:00"
+   "updated": "2026-12-11T14:50:55+00:00"
   },
   {
-   "path": "/nursery/little-pioneers-nursery-pre-school-rosebird-stratford-upon-avon",
-   "title": "Little Pioneers Nursery & Pre-School, Rosebird (Stratford-upon-Avon)",
-   "kind": "Nursery",
-   "updated": "2026-12-11T11:28:18+00:00"
-  },
-  {
-   "path": "/location/oxfordshire/oxford",
-   "title": "Nurseries in Oxford, Oxfordshire",
+   "path": "/location/greater-manchester/manchester",
+   "title": "Nurseries in Manchester, Greater Manchester",
    "kind": "Area guide",
-   "updated": "2026-12-11T11:27:33+00:00"
+   "updated": "2026-12-11T14:50:55+00:00"
   },
   {
-   "path": "/nursery/little-pioneers-nursery-pre-school-rose-hill-oxford",
-   "title": "Little Pioneers Nursery & Pre-School, Rose Hill (Oxford)",
+   "path": "/nursery/monton-village-school",
+   "title": "Monton Village School",
    "kind": "Nursery",
-   "updated": "2026-12-11T11:27:33+00:00"
+   "updated": "2026-12-11T14:50:55+00:00"
+  },
+  {
+   "path": "/location/dorset",
+   "title": "Nurseries in Dorset",
+   "kind": "Area guide",
+   "updated": "2026-12-11T14:50:49+00:00"
+  },
+  {
+   "path": "/location/dorset/christchurch",
+   "title": "Nurseries in Christchurch, Dorset",
+   "kind": "Area guide",
+   "updated": "2026-12-11T14:50:49+00:00"
+  },
+  {
+   "path": "/nursery/mighty-oaks-day-nursery-pre-school",
+   "title": "Mighty Oaks Day Nursery & Pre School",
+   "kind": "Nursery",
+   "updated": "2026-12-11T14:50:49+00:00"
+  },
+  {
+   "path": "/nursery/marldon-pre-school-playgroup",
+   "title": "Marldon Pre-School Playgroup",
+   "kind": "Nursery",
+   "updated": "2026-12-11T14:50:42+00:00"
+  },
+  {
+   "path": "/nursery/manor-twiglets-nursery",
+   "title": "Manor Twiglets Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-11T14:50:35+00:00"
+  },
+  {
+   "path": "/nursery/mama-bears-day-nursery-paignton",
+   "title": "Mama Bear’s Day Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-11T14:50:24+00:00"
+  },
+  {
+   "path": "/nursery/make-waves-nursery",
+   "title": "Make Waves Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-11T14:50:18+00:00"
+  },
+  {
+   "path": "/nursery/little-red-day-nursery",
+   "title": "Little Red Day Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-11T14:49:53+00:00"
+  },
+  {
+   "path": "/nursery/little-rays-of-sunshine-daycare-hartlepool",
+   "title": "Little Rays of Sunshine Daycare",
+   "kind": "Nursery",
+   "updated": "2026-12-11T14:49:45+00:00"
+  },
+  {
+   "path": "/nursery/little-rays-of-sunshine-daycare",
+   "title": "Little Rays of Sunshine Daycare",
+   "kind": "Nursery",
+   "updated": "2026-12-11T14:49:42+00:00"
+  },
+  {
+   "path": "/location/greater-manchester/wigan",
+   "title": "Nurseries in Wigan, Greater Manchester",
+   "kind": "Area guide",
+   "updated": "2026-12-11T14:49:31+00:00"
+  },
+  {
+   "path": "/nursery/little-owls-day-nursery",
+   "title": "Little Owls Day Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-11T14:49:31+00:00"
+  },
+  {
+   "path": "/nursery/little-rainbows-2-nursery",
+   "title": "Little Rainbows’ 2 Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-11T14:49:24+00:00"
+  },
+  {
+   "path": "/nursery/baby-bede-nursery",
+   "title": "Baby Bede Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-11T14:49:21+00:00"
+  },
+  {
+   "path": "/nursery/little-rainbows-day-nursery",
+   "title": "Little Rainbows’ Day Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-11T14:49:11+00:00"
+  },
+  {
+   "path": "/nursery/little-grange-nursery-wokingham",
+   "title": "Little Grange Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-11T14:49:02+00:00"
   },
   {
    "path": "/location/berkshire",
    "title": "Nurseries in Berkshire",
    "kind": "Area guide",
-   "updated": "2026-12-11T11:26:52+00:00"
+   "updated": "2026-12-11T14:49:01+00:00"
+  },
+  {
+   "path": "/location/berkshire/wokingham",
+   "title": "Nurseries in Wokingham, Berkshire",
+   "kind": "Area guide",
+   "updated": "2026-12-11T14:49:01+00:00"
+  },
+  {
+   "path": "/nursery/little-explorers",
+   "title": "Little Explorers",
+   "kind": "Nursery",
+   "updated": "2026-12-11T14:48:55+00:00"
+  },
+  {
+   "path": "/location/greater-london",
+   "title": "Nurseries in Greater London",
+   "kind": "Area guide",
+   "updated": "2026-12-11T14:48:46+00:00"
+  },
+  {
+   "path": "/location/greater-london/london",
+   "title": "Nurseries in London, Greater London",
+   "kind": "Area guide",
+   "updated": "2026-12-11T14:48:46+00:00"
+  },
+  {
+   "path": "/nursery/little-eves-nursery",
+   "title": "Little Eve’s Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-11T14:48:46+00:00"
+  },
+  {
+   "path": "/location/cornwall",
+   "title": "Nurseries in Cornwall",
+   "kind": "Area guide",
+   "updated": "2026-12-11T14:48:37+00:00"
+  },
+  {
+   "path": "/nursery/little-acorns-playgroup",
+   "title": "Little Acorns Playgroup",
+   "kind": "Nursery",
+   "updated": "2026-12-11T14:48:37+00:00"
+  },
+  {
+   "path": "/nursery/little-acorns-day-nursery",
+   "title": "Little Acorns Day Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-11T14:48:27+00:00"
+  },
+  {
+   "path": "/nursery/kingsmead-day-nursery",
+   "title": "Kingsmead Day Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-11T14:48:21+00:00"
+  },
+  {
+   "path": "/location/hampshire",
+   "title": "Nurseries in Hampshire",
+   "kind": "Area guide",
+   "updated": "2026-12-11T14:48:20+00:00"
+  },
+  {
+   "path": "/nursery/kids-inc-day-nursery-london",
+   "title": "Kids Inc Day Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-11T14:48:11+00:00"
+  },
+  {
+   "path": "/location/greater-london/ilford",
+   "title": "Nurseries in Ilford, Greater London",
+   "kind": "Area guide",
+   "updated": "2026-12-11T14:48:04+00:00"
+  },
+  {
+   "path": "/nursery/kids-inc-day-nursery",
+   "title": "Kids Inc Day Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-11T14:48:04+00:00"
+  },
+  {
+   "path": "/location/hertfordshire",
+   "title": "Nurseries in Hertfordshire",
+   "kind": "Area guide",
+   "updated": "2026-12-11T14:47:54+00:00"
+  },
+  {
+   "path": "/nursery/kattz-kidz",
+   "title": "Kattz Kidz",
+   "kind": "Nursery",
+   "updated": "2026-12-11T14:47:54+00:00"
   }
  ]
 }

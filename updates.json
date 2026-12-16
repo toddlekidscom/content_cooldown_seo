@@ -1,305 +1,305 @@
 {
- "updated": "2026-12-15T13:38:52+00:00",
+ "updated": "2026-12-15T21:30:23+00:00",
  "items": [
-  {
-   "path": "/location/hampshire",
-   "title": "Nurseries in Hampshire",
-   "kind": "Area guide",
-   "updated": "2026-12-15T13:38:52+00:00"
-  },
-  {
-   "path": "/location/hampshire/basingstoke",
-   "title": "Nurseries in Basingstoke, Hampshire",
-   "kind": "Area guide",
-   "updated": "2026-12-15T13:38:52+00:00"
-  },
-  {
-   "path": "/nursery/kiddi-caru-day-nursery-basingstoke",
-   "title": "Kiddi Caru Day Nursery, Basingstoke",
-   "kind": "Nursery",
-   "updated": "2026-12-15T13:38:52+00:00"
-  },
-  {
-   "path": "/location/hampshire/fareham",
-   "title": "Nurseries in Fareham, Hampshire",
-   "kind": "Area guide",
-   "updated": "2026-12-15T13:33:26+00:00"
-  },
-  {
-   "path": "/nursery/kiddi-caru-day-nursery-fareham",
-   "title": "Kiddi Caru Day Nursery, Fareham",
-   "kind": "Nursery",
-   "updated": "2026-12-15T13:33:26+00:00"
-  },
   {
    "path": "/location/greater-london",
    "title": "Nurseries in Greater London",
    "kind": "Area guide",
-   "updated": "2026-12-15T13:30:36+00:00"
+   "updated": "2026-12-15T21:30:23+00:00"
   },
   {
    "path": "/location/greater-london/london",
    "title": "Nurseries in London, Greater London",
    "kind": "Area guide",
-   "updated": "2026-12-15T13:30:36+00:00"
+   "updated": "2026-12-15T21:30:23+00:00"
   },
   {
-   "path": "/nursery/dicky-birds-day-nursery-durham-road-raynes-park",
-   "title": "Dicky Birds Day Nursery, Durham Road, Raynes Park",
+   "path": "/nursery/enchanted-lands-day-nursery",
+   "title": "Enchanted Lands Day Nursery",
    "kind": "Nursery",
-   "updated": "2026-12-15T13:30:36+00:00"
-  },
-  {
-   "path": "/location/surrey",
-   "title": "Nurseries in Surrey",
-   "kind": "Area guide",
-   "updated": "2026-12-15T13:25:55+00:00"
-  },
-  {
-   "path": "/location/surrey/surbiton",
-   "title": "Nurseries in Surbiton, Surrey",
-   "kind": "Area guide",
-   "updated": "2026-12-15T13:25:55+00:00"
-  },
-  {
-   "path": "/nursery/dicky-birds-day-nursery-maple-road-surbiton",
-   "title": "Dicky Birds Day Nursery, Maple Road, Surbiton",
-   "kind": "Nursery",
-   "updated": "2026-12-15T13:25:55+00:00"
-  },
-  {
-   "path": "/location/greater-london/wimbledon",
-   "title": "Nurseries in Wimbledon, Greater London",
-   "kind": "Area guide",
-   "updated": "2026-12-15T13:23:01+00:00"
-  },
-  {
-   "path": "/nursery/dicky-birds-day-nursery-queens-road-wimbledon",
-   "title": "Dicky Birds Day Nursery, Queens Road, Wimbledon",
-   "kind": "Nursery",
-   "updated": "2026-12-15T13:23:01+00:00"
-  },
-  {
-   "path": "/location/greater-london/muswell-hill",
-   "title": "Nurseries in Muswell Hill, Greater London",
-   "kind": "Area guide",
-   "updated": "2026-12-15T13:17:00+00:00"
-  },
-  {
-   "path": "/nursery/muswell-hill-day-nursery-tetherdown-north-london",
-   "title": "Muswell Hill Day Nursery, Tetherdown, North London",
-   "kind": "Nursery",
-   "updated": "2026-12-15T13:17:00+00:00"
-  },
-  {
-   "path": "/location/hampshire/southampton",
-   "title": "Nurseries in Southampton, Hampshire",
-   "kind": "Area guide",
-   "updated": "2026-12-15T13:13:03+00:00"
-  },
-  {
-   "path": "/nursery/kiddi-caru-day-nursery-park-gate",
-   "title": "Kiddi Caru Day Nursery, Park Gate",
-   "kind": "Nursery",
-   "updated": "2026-12-15T13:13:03+00:00"
-  },
-  {
-   "path": "/nursery/kiddi-caru-day-nursery-whiteley",
-   "title": "Kiddi Caru Day Nursery, Whiteley",
-   "kind": "Nursery",
-   "updated": "2026-12-15T13:11:38+00:00"
-  },
-  {
-   "path": "/location/hampshire/aldershot",
-   "title": "Nurseries in Aldershot, Hampshire",
-   "kind": "Area guide",
-   "updated": "2026-12-15T13:09:22+00:00"
-  },
-  {
-   "path": "/nursery/pippas-house-day-nursery-aldershot",
-   "title": "Pippa’s House Day Nursery, Aldershot",
-   "kind": "Nursery",
-   "updated": "2026-12-15T13:09:22+00:00"
-  },
-  {
-   "path": "/location/berkshire",
-   "title": "Nurseries in Berkshire",
-   "kind": "Area guide",
-   "updated": "2026-12-15T13:05:11+00:00"
-  },
-  {
-   "path": "/location/berkshire/reading",
-   "title": "Nurseries in Reading, Berkshire",
-   "kind": "Area guide",
-   "updated": "2026-12-15T13:05:11+00:00"
-  },
-  {
-   "path": "/nursery/spencers-wood-day-nursery-reading",
-   "title": "Spencers Wood Day Nursery, Reading",
-   "kind": "Nursery",
-   "updated": "2026-12-15T13:05:11+00:00"
-  },
-  {
-   "path": "/location/east-sussex",
-   "title": "Nurseries in East Sussex",
-   "kind": "Area guide",
-   "updated": "2026-12-15T13:02:23+00:00"
-  },
-  {
-   "path": "/location/east-sussex/brighton",
-   "title": "Nurseries in Brighton, East Sussex",
-   "kind": "Area guide",
-   "updated": "2026-12-15T13:02:23+00:00"
-  },
-  {
-   "path": "/nursery/the-wishing-tree-day-nursery-brighton",
-   "title": "The Wishing Tree Day Nursery, Brighton",
-   "kind": "Nursery",
-   "updated": "2026-12-15T13:02:23+00:00"
-  },
-  {
-   "path": "/location/devon",
-   "title": "Nurseries in Devon",
-   "kind": "Area guide",
-   "updated": "2026-12-15T12:49:46+00:00"
-  },
-  {
-   "path": "/location/devon/plymouth",
-   "title": "Nurseries in Plymouth, Devon",
-   "kind": "Area guide",
-   "updated": "2026-12-15T12:49:46+00:00"
-  },
-  {
-   "path": "/nursery/kiddi-caru-day-nursery-plympton",
-   "title": "Kiddi Caru Day Nursery, Plympton",
-   "kind": "Nursery",
-   "updated": "2026-12-15T12:49:46+00:00"
-  },
-  {
-   "path": "/location/essex",
-   "title": "Nurseries in Essex",
-   "kind": "Area guide",
-   "updated": "2026-12-15T12:43:46+00:00"
-  },
-  {
-   "path": "/location/essex/chelmsford",
-   "title": "Nurseries in Chelmsford, Essex",
-   "kind": "Area guide",
-   "updated": "2026-12-15T12:43:46+00:00"
-  },
-  {
-   "path": "/nursery/kiddi-caru-day-nursery-writtle-chelmsford",
-   "title": "Kiddi Caru Day Nursery, Writtle, Chelmsford",
-   "kind": "Nursery",
-   "updated": "2026-12-15T12:43:46+00:00"
-  },
-  {
-   "path": "/location/cambridgeshire",
-   "title": "Nurseries in Cambridgeshire",
-   "kind": "Area guide",
-   "updated": "2026-12-15T12:41:45+00:00"
-  },
-  {
-   "path": "/location/cambridgeshire/peterborough",
-   "title": "Nurseries in Peterborough, Cambridgeshire",
-   "kind": "Area guide",
-   "updated": "2026-12-15T12:41:45+00:00"
-  },
-  {
-   "path": "/nursery/kiddi-caru-day-nursery-peterborough",
-   "title": "Kiddi Caru Day Nursery, Peterborough",
-   "kind": "Nursery",
-   "updated": "2026-12-15T12:41:45+00:00"
-  },
-  {
-   "path": "/location/essex/colchester",
-   "title": "Nurseries in Colchester, Essex",
-   "kind": "Area guide",
-   "updated": "2026-12-15T12:37:22+00:00"
-  },
-  {
-   "path": "/nursery/pippins-day-nursery-colchester",
-   "title": "Pippins Day Nursery, Colchester",
-   "kind": "Nursery",
-   "updated": "2026-12-15T12:37:22+00:00"
+   "updated": "2026-12-15T21:30:23+00:00"
   },
   {
    "path": "/location/leicestershire",
    "title": "Nurseries in Leicestershire",
    "kind": "Area guide",
-   "updated": "2026-12-15T12:26:45+00:00"
+   "updated": "2026-12-15T21:22:45+00:00"
+  },
+  {
+   "path": "/nursery/st-georges-nursery-oadby",
+   "title": "St George’s Nursery (Oadby)",
+   "kind": "Nursery",
+   "updated": "2026-12-15T21:22:45+00:00"
+  },
+  {
+   "path": "/location/leicestershire/narborough",
+   "title": "Nurseries in Narborough, Leicestershire",
+   "kind": "Area guide",
+   "updated": "2026-12-15T21:22:15+00:00"
+  },
+  {
+   "path": "/nursery/st-georges-nursery-narborough",
+   "title": "St George’s Nursery (Narborough)",
+   "kind": "Nursery",
+   "updated": "2026-12-15T21:22:15+00:00"
+  },
+  {
+   "path": "/location/somerset",
+   "title": "Nurseries in Somerset",
+   "kind": "Area guide",
+   "updated": "2026-12-15T21:21:38+00:00"
+  },
+  {
+   "path": "/location/somerset/bath",
+   "title": "Nurseries in Bath, Somerset",
+   "kind": "Area guide",
+   "updated": "2026-12-15T21:21:38+00:00"
+  },
+  {
+   "path": "/nursery/laurel-farm-steiner-kindergarten",
+   "title": "Laurel Farm Steiner Kindergarten",
+   "kind": "Nursery",
+   "updated": "2026-12-15T21:21:38+00:00"
+  },
+  {
+   "path": "/nursery/charnwood-day-nursery-shepshed",
+   "title": "Charnwood Day Nursery, Shepshed",
+   "kind": "Nursery",
+   "updated": "2026-12-15T19:03:39+00:00"
+  },
+  {
+   "path": "/location/northamptonshire",
+   "title": "Nurseries in Northamptonshire",
+   "kind": "Area guide",
+   "updated": "2026-12-15T19:03:10+00:00"
+  },
+  {
+   "path": "/location/northamptonshire/northampton",
+   "title": "Nurseries in Northampton, Northamptonshire",
+   "kind": "Area guide",
+   "updated": "2026-12-15T19:03:10+00:00"
+  },
+  {
+   "path": "/nursery/kiddi-caru-day-nursery-abington-park-northampton",
+   "title": "Kiddi Caru Day Nursery, Abington Park, Northampton",
+   "kind": "Nursery",
+   "updated": "2026-12-15T19:03:10+00:00"
+  },
+  {
+   "path": "/nursery/kiddi-caru-day-nursery-grange-park-northampton",
+   "title": "Kiddi Caru Day Nursery, Grange Park, Northampton",
+   "kind": "Nursery",
+   "updated": "2026-12-15T19:02:47+00:00"
+  },
+  {
+   "path": "/nursery/kiddi-caru-day-nursery-daventry",
+   "title": "Kiddi Caru Day Nursery, Daventry",
+   "kind": "Nursery",
+   "updated": "2026-12-15T18:59:13+00:00"
+  },
+  {
+   "path": "/nursery/kiddi-caru-day-nursery-rushden",
+   "title": "Kiddi Caru Day Nursery, Rushden",
+   "kind": "Nursery",
+   "updated": "2026-12-15T18:58:26+00:00"
+  },
+  {
+   "path": "/nursery/kiddi-caru-day-nursery-wellingborough",
+   "title": "Kiddi Caru Day Nursery, Wellingborough",
+   "kind": "Nursery",
+   "updated": "2026-12-15T18:56:58+00:00"
   },
   {
    "path": "/location/leicestershire/leicester",
    "title": "Nurseries in Leicester, Leicestershire",
    "kind": "Area guide",
-   "updated": "2026-12-15T12:26:45+00:00"
+   "updated": "2026-12-15T18:55:54+00:00"
   },
   {
-   "path": "/nursery/little-acorns-day-nursery-leicester",
-   "title": "Little Acorns Day Nursery, Leicester",
+   "path": "/nursery/kirby-muxloe-day-nursery-leicestershire",
+   "title": "Kirby Muxloe Day Nursery, Leicestershire",
    "kind": "Nursery",
-   "updated": "2026-12-15T12:26:45+00:00"
+   "updated": "2026-12-15T18:55:54+00:00"
   },
   {
-   "path": "/nursery/the-elizabeth-foundation",
-   "title": "The Elizabeth Foundation",
+   "path": "/nursery/little-explorers-day-nursery-leicester",
+   "title": "Little Explorers Day Nursery, Leicester",
    "kind": "Nursery",
-   "updated": "2026-12-15T10:17:24+00:00"
+   "updated": "2026-12-15T18:55:00+00:00"
   },
   {
-   "path": "/location/hampshire/portsmouth",
-   "title": "Nurseries in Portsmouth, Hampshire",
+   "path": "/location/leicestershire/melton-mowbray",
+   "title": "Nurseries in Melton Mowbray, Leicestershire",
    "kind": "Area guide",
-   "updated": "2026-12-15T10:17:23+00:00"
+   "updated": "2026-12-15T18:52:35+00:00"
   },
   {
-   "path": "/nursery/the-butterfly-preschool",
-   "title": "The Butterfly Preschool",
+   "path": "/nursery/melton-mowbray-day-nursery-leicestershire",
+   "title": "Melton Mowbray Day Nursery, Leicestershire",
    "kind": "Nursery",
-   "updated": "2026-12-15T10:17:16+00:00"
+   "updated": "2026-12-15T18:52:35+00:00"
   },
   {
-   "path": "/location/east-riding-of-yorkshire",
-   "title": "Nurseries in East Riding of Yorkshire",
+   "path": "/nursery/the-laurels-day-nursery-queniborough",
+   "title": "The Laurels Day Nursery, Queniborough",
+   "kind": "Nursery",
+   "updated": "2026-12-15T18:05:11+00:00"
+  },
+  {
+   "path": "/nursery/the-old-barn-day-nursery-narborough",
+   "title": "The Old Barn Day Nursery, Narborough",
+   "kind": "Nursery",
+   "updated": "2026-12-15T17:05:54+00:00"
+  },
+  {
+   "path": "/location/leicestershire/coalville",
+   "title": "Nurseries in Coalville, Leicestershire",
    "kind": "Area guide",
-   "updated": "2026-12-15T10:17:10+00:00"
+   "updated": "2026-12-15T17:04:26+00:00"
   },
   {
-   "path": "/nursery/sunflowers-tree-day-nursery",
-   "title": "Sunflowers Tree Day Nursery",
+   "path": "/nursery/whitwick-day-nursery-coalville-leicester",
+   "title": "Whitwick Day Nursery, Coalville, Leicester",
    "kind": "Nursery",
-   "updated": "2026-12-15T10:17:10+00:00"
+   "updated": "2026-12-15T17:04:26+00:00"
   },
   {
-   "path": "/nursery/sunflowers-day-nursery",
-   "title": "Sunflowers Day Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-15T10:17:05+00:00"
-  },
-  {
-   "path": "/location/east-riding-of-yorkshire/hull",
-   "title": "Nurseries in Hull, East Riding of Yorkshire",
+   "path": "/location/hertfordshire",
+   "title": "Nurseries in Hertfordshire",
    "kind": "Area guide",
-   "updated": "2026-12-15T10:17:04+00:00"
+   "updated": "2026-12-15T17:03:35+00:00"
   },
   {
-   "path": "/nursery/stondon-stompers-pre-school",
-   "title": "Stondon Stompers Pre-school",
+   "path": "/nursery/kiddi-caru-day-nursery-hitchin",
+   "title": "Kiddi Caru Day Nursery, Hitchin",
    "kind": "Nursery",
-   "updated": "2026-12-15T10:16:56+00:00"
+   "updated": "2026-12-15T17:03:35+00:00"
   },
   {
-   "path": "/location/bedfordshire",
-   "title": "Nurseries in Bedfordshire",
+   "path": "/location/essex",
+   "title": "Nurseries in Essex",
    "kind": "Area guide",
-   "updated": "2026-12-15T10:16:55+00:00"
+   "updated": "2026-12-15T17:02:46+00:00"
   },
   {
-   "path": "/nursery/stockton-house-school",
-   "title": "Stockton House School",
+   "path": "/location/essex/harlow",
+   "title": "Nurseries in Harlow, Essex",
+   "kind": "Area guide",
+   "updated": "2026-12-15T17:02:46+00:00"
+  },
+  {
+   "path": "/nursery/kiddi-caru-day-nursery-harlow",
+   "title": "Kiddi Caru Day Nursery, Harlow",
    "kind": "Nursery",
-   "updated": "2026-12-15T10:16:47+00:00"
+   "updated": "2026-12-15T17:02:46+00:00"
+  },
+  {
+   "path": "/location/cambridgeshire",
+   "title": "Nurseries in Cambridgeshire",
+   "kind": "Area guide",
+   "updated": "2026-12-15T17:02:17+00:00"
+  },
+  {
+   "path": "/location/cambridgeshire/huntingdon",
+   "title": "Nurseries in Huntingdon, Cambridgeshire",
+   "kind": "Area guide",
+   "updated": "2026-12-15T17:02:17+00:00"
+  },
+  {
+   "path": "/nursery/silks-farm-day-nursery-somersham",
+   "title": "Silks Farm Day Nursery, Somersham",
+   "kind": "Nursery",
+   "updated": "2026-12-15T17:02:17+00:00"
+  },
+  {
+   "path": "/nursery/chiswick-house-day-nursery-west-london",
+   "title": "Chiswick House Day Nursery, West London",
+   "kind": "Nursery",
+   "updated": "2026-12-15T17:00:25+00:00"
+  },
+  {
+   "path": "/location/surrey",
+   "title": "Nurseries in Surrey",
+   "kind": "Area guide",
+   "updated": "2026-12-15T16:59:39+00:00"
+  },
+  {
+   "path": "/location/surrey/surbiton",
+   "title": "Nurseries in Surbiton, Surrey",
+   "kind": "Area guide",
+   "updated": "2026-12-15T16:59:39+00:00"
+  },
+  {
+   "path": "/nursery/dicky-birds-day-nursery-brighton-road-surbiton",
+   "title": "Dicky Birds Day Nursery, Brighton Road, Surbiton",
+   "kind": "Nursery",
+   "updated": "2026-12-15T16:59:39+00:00"
+  },
+  {
+   "path": "/nursery/dicky-birds-day-nursery-claremont-road-surbiton",
+   "title": "Dicky Birds Day Nursery, Claremont Road, Surbiton",
+   "kind": "Nursery",
+   "updated": "2026-12-15T16:59:01+00:00"
+  },
+  {
+   "path": "/location/greater-london/wimbledon",
+   "title": "Nurseries in Wimbledon, Greater London",
+   "kind": "Area guide",
+   "updated": "2026-12-15T16:57:46+00:00"
+  },
+  {
+   "path": "/nursery/dicky-birds-day-nursery-dundonald-road-wimbledon",
+   "title": "Dicky Birds Day Nursery, Dundonald Road, Wimbledon",
+   "kind": "Nursery",
+   "updated": "2026-12-15T16:57:46+00:00"
+  },
+  {
+   "path": "/nursery/dicky-birds-day-nursery-pelham-road-wimbledon",
+   "title": "Dicky Birds Day Nursery, Pelham Road, Wimbledon",
+   "kind": "Nursery",
+   "updated": "2026-12-15T16:56:46+00:00"
+  },
+  {
+   "path": "/nursery/dicky-birds-day-nursery-pepys-road-raynes-park",
+   "title": "Dicky Birds Day Nursery, Pepys Road, Raynes Park",
+   "kind": "Nursery",
+   "updated": "2026-12-15T16:55:27+00:00"
+  },
+  {
+   "path": "/nursery/islington-square-day-nursery-north-london",
+   "title": "Islington Square Day Nursery, North London",
+   "kind": "Nursery",
+   "updated": "2026-12-15T16:54:30+00:00"
+  },
+  {
+   "path": "/location/west-sussex",
+   "title": "Nurseries in West Sussex",
+   "kind": "Area guide",
+   "updated": "2026-12-15T16:53:35+00:00"
+  },
+  {
+   "path": "/location/west-sussex/burgess-hill",
+   "title": "Nurseries in Burgess Hill, West Sussex",
+   "kind": "Area guide",
+   "updated": "2026-12-15T16:53:35+00:00"
+  },
+  {
+   "path": "/nursery/kiddi-caru-day-nursery-burgess-hill",
+   "title": "Kiddi Caru Day Nursery, Burgess Hill",
+   "kind": "Nursery",
+   "updated": "2026-12-15T16:53:35+00:00"
+  },
+  {
+   "path": "/location/buckinghamshire",
+   "title": "Nurseries in Buckinghamshire",
+   "kind": "Area guide",
+   "updated": "2026-12-15T16:50:21+00:00"
+  },
+  {
+   "path": "/location/buckinghamshire/milton-keynes",
+   "title": "Nurseries in Milton Keynes, Buckinghamshire",
+   "kind": "Area guide",
+   "updated": "2026-12-15T16:50:21+00:00"
   }
  ]
 }

@@ -1,6 +1,132 @@
 {
- "updated": "2026-12-17T10:39:32+00:00",
+ "updated": "2026-12-17T16:34:59+00:00",
  "items": [
+  {
+   "path": "/location/greater-london",
+   "title": "Nurseries in Greater London",
+   "kind": "Area guide",
+   "updated": "2026-12-17T16:34:59+00:00"
+  },
+  {
+   "path": "/location/greater-london/lewisham",
+   "title": "Nurseries in Lewisham, Greater London",
+   "kind": "Area guide",
+   "updated": "2026-12-17T16:34:59+00:00"
+  },
+  {
+   "path": "/nursery/little-cubs-day-nursery-lee",
+   "title": "Little Cubs Day Nursery, Lee",
+   "kind": "Nursery",
+   "updated": "2026-12-17T16:34:59+00:00"
+  },
+  {
+   "path": "/location/greater-london/greenwich",
+   "title": "Nurseries in Greenwich, Greater London",
+   "kind": "Area guide",
+   "updated": "2026-12-17T16:34:15+00:00"
+  },
+  {
+   "path": "/nursery/little-cubs-day-nursery-wood-wharf-greenwich",
+   "title": "Little Cubs Day Nursery, Wood Wharf, Greenwich",
+   "kind": "Nursery",
+   "updated": "2026-12-17T16:34:15+00:00"
+  },
+  {
+   "path": "/location/greater-london/orpington",
+   "title": "Nurseries in Orpington, Greater London",
+   "kind": "Area guide",
+   "updated": "2026-12-17T16:33:13+00:00"
+  },
+  {
+   "path": "/nursery/little-cubs-day-nursery-crofton",
+   "title": "Little Cubs Day Nursery, Crofton",
+   "kind": "Nursery",
+   "updated": "2026-12-17T16:33:13+00:00"
+  },
+  {
+   "path": "/nursery/little-cubs-day-nursery-catford-green",
+   "title": "Little Cubs Day Nursery, Catford Green",
+   "kind": "Nursery",
+   "updated": "2026-12-17T16:32:25+00:00"
+  },
+  {
+   "path": "/location/surrey",
+   "title": "Nurseries in Surrey",
+   "kind": "Area guide",
+   "updated": "2026-12-17T16:22:59+00:00"
+  },
+  {
+   "path": "/location/surrey/woking",
+   "title": "Nurseries in Woking, Surrey",
+   "kind": "Area guide",
+   "updated": "2026-12-17T16:22:59+00:00"
+  },
+  {
+   "path": "/nursery/daydream-day-nursery-woking",
+   "title": "DayDream Day Nursery, Woking",
+   "kind": "Nursery",
+   "updated": "2026-12-17T16:22:59+00:00"
+  },
+  {
+   "path": "/location/essex",
+   "title": "Nurseries in Essex",
+   "kind": "Area guide",
+   "updated": "2026-12-17T16:22:21+00:00"
+  },
+  {
+   "path": "/location/essex/chelmsford",
+   "title": "Nurseries in Chelmsford, Essex",
+   "kind": "Area guide",
+   "updated": "2026-12-17T16:22:21+00:00"
+  },
+  {
+   "path": "/nursery/kiddi-caru-day-nursery-chelmsford",
+   "title": "Kiddi Caru Day Nursery, Chelmsford",
+   "kind": "Nursery",
+   "updated": "2026-12-17T16:22:21+00:00"
+  },
+  {
+   "path": "/nursery/little-cubs-day-nursery-honor-oak",
+   "title": "Little Cubs Day Nursery, Honor Oak",
+   "kind": "Nursery",
+   "updated": "2026-12-17T16:21:49+00:00"
+  },
+  {
+   "path": "/nursery/little-cubs-day-nursery-greenwich",
+   "title": "Little Cubs Day Nursery, Greenwich",
+   "kind": "Nursery",
+   "updated": "2026-12-17T16:20:47+00:00"
+  },
+  {
+   "path": "/location/nottinghamshire",
+   "title": "Nurseries in Nottinghamshire",
+   "kind": "Area guide",
+   "updated": "2026-12-17T16:20:16+00:00"
+  },
+  {
+   "path": "/location/nottinghamshire/west-bridgford",
+   "title": "Nurseries in West Bridgford, Nottinghamshire",
+   "kind": "Area guide",
+   "updated": "2026-12-17T16:20:16+00:00"
+  },
+  {
+   "path": "/nursery/ryan-house-day-nursery-nottingham",
+   "title": "Ryan House Day Nursery, Nottingham",
+   "kind": "Nursery",
+   "updated": "2026-12-17T16:20:16+00:00"
+  },
+  {
+   "path": "/location/nottinghamshire/nottingham",
+   "title": "Nurseries in Nottingham, Nottinghamshire",
+   "kind": "Area guide",
+   "updated": "2026-12-17T16:19:44+00:00"
+  },
+  {
+   "path": "/nursery/ruddington-day-nursery-nottingham",
+   "title": "Ruddington Day Nursery, Nottingham",
+   "kind": "Nursery",
+   "updated": "2026-12-17T16:19:44+00:00"
+  },
   {
    "path": "/nursery/kids-country-day-nursery",
    "title": "Kids’ Country Day Nursery",
@@ -38,12 +164,6 @@
    "updated": "2026-12-17T10:39:13+00:00"
   },
   {
-   "path": "/location/greater-london",
-   "title": "Nurseries in Greater London",
-   "kind": "Area guide",
-   "updated": "2026-12-17T10:39:12+00:00"
-  },
-  {
    "path": "/location/greater-london/london",
    "title": "Nurseries in London, Greater London",
    "kind": "Area guide",
@@ -54,12 +174,6 @@
    "title": "Just Imagine Day Nursery – Wickford",
    "kind": "Nursery",
    "updated": "2026-12-17T10:39:05+00:00"
-  },
-  {
-   "path": "/location/essex",
-   "title": "Nurseries in Essex",
-   "kind": "Area guide",
-   "updated": "2026-12-17T10:39:04+00:00"
   },
   {
    "path": "/location/essex/wickford",
@@ -186,120 +300,6 @@
    "title": "Nurseries in Rochdale, Greater Manchester",
    "kind": "Area guide",
    "updated": "2026-12-17T10:37:31+00:00"
-  },
-  {
-   "path": "/nursery/hopwood-house-day-nursery",
-   "title": "Hopwood House Day Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-17T10:37:31+00:00"
-  },
-  {
-   "path": "/nursery/honeybear-house-day-nursery",
-   "title": "Honeybear House Day Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-17T10:37:21+00:00"
-  },
-  {
-   "path": "/location/essex/witham",
-   "title": "Nurseries in Witham, Essex",
-   "kind": "Area guide",
-   "updated": "2026-12-17T10:37:20+00:00"
-  },
-  {
-   "path": "/nursery/holwell-nursery-school",
-   "title": "Holwell Nursery School",
-   "kind": "Nursery",
-   "updated": "2026-12-17T10:37:14+00:00"
-  },
-  {
-   "path": "/location/dorset/sherborne",
-   "title": "Nurseries in Sherborne, Dorset",
-   "kind": "Area guide",
-   "updated": "2026-12-17T10:37:13+00:00"
-  },
-  {
-   "path": "/nursery/holly-trees-nursery",
-   "title": "Holly Trees Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-17T10:37:06+00:00"
-  },
-  {
-   "path": "/location/derbyshire",
-   "title": "Nurseries in Derbyshire",
-   "kind": "Area guide",
-   "updated": "2026-12-17T10:36:58+00:00"
-  },
-  {
-   "path": "/location/derbyshire/dronfield",
-   "title": "Nurseries in Dronfield, Derbyshire",
-   "kind": "Area guide",
-   "updated": "2026-12-17T10:36:58+00:00"
-  },
-  {
-   "path": "/nursery/hill-top-tots-day-nursery",
-   "title": "Hill Top Tots Day Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-17T10:36:58+00:00"
-  },
-  {
-   "path": "/location/cambridgeshire",
-   "title": "Nurseries in Cambridgeshire",
-   "kind": "Area guide",
-   "updated": "2026-12-17T10:36:52+00:00"
-  },
-  {
-   "path": "/location/cambridgeshire/ely",
-   "title": "Nurseries in Ely, Cambridgeshire",
-   "kind": "Area guide",
-   "updated": "2026-12-17T10:36:52+00:00"
-  },
-  {
-   "path": "/nursery/hill-row-day-nursery",
-   "title": "Hill Row Day Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-17T10:36:52+00:00"
-  },
-  {
-   "path": "/location/staffordshire",
-   "title": "Nurseries in Staffordshire",
-   "kind": "Area guide",
-   "updated": "2026-12-17T10:36:45+00:00"
-  },
-  {
-   "path": "/location/staffordshire/stoke-on-trent",
-   "title": "Nurseries in Stoke-on-Trent, Staffordshire",
-   "kind": "Area guide",
-   "updated": "2026-12-17T10:36:45+00:00"
-  },
-  {
-   "path": "/nursery/highfield-hoppers",
-   "title": "Highfield Hoppers",
-   "kind": "Nursery",
-   "updated": "2026-12-17T10:36:45+00:00"
-  },
-  {
-   "path": "/location/greater-manchester/wigan",
-   "title": "Nurseries in Wigan, Greater Manchester",
-   "kind": "Area guide",
-   "updated": "2026-12-17T10:36:38+00:00"
-  },
-  {
-   "path": "/nursery/higher-folds-2-year-olds",
-   "title": "Higher Folds 2 Year Olds",
-   "kind": "Nursery",
-   "updated": "2026-12-17T10:36:38+00:00"
-  },
-  {
-   "path": "/nursery/high-legh-preschool-nursery",
-   "title": "High Legh Preschool Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-17T10:36:30+00:00"
-  },
-  {
-   "path": "/location/cheshire/macclesfield",
-   "title": "Nurseries in Macclesfield, Cheshire",
-   "kind": "Area guide",
-   "updated": "2026-12-17T10:36:23+00:00"
   }
  ]
 }

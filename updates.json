@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-16T19:45:22+00:00",
+ "updated": "2026-12-16T21:48:41+00:00",
  "items": [
+  {
+   "path": "/location/bedfordshire",
+   "title": "Nurseries in Bedfordshire",
+   "kind": "Area guide",
+   "updated": "2026-12-16T21:48:41+00:00"
+  },
+  {
+   "path": "/location/bedfordshire/bedford",
+   "title": "Nurseries in Bedford, Bedfordshire",
+   "kind": "Area guide",
+   "updated": "2026-12-16T21:48:41+00:00"
+  },
+  {
+   "path": "/nursery/little-step-day-care",
+   "title": "Little Step Day Care",
+   "kind": "Nursery",
+   "updated": "2026-12-16T21:48:41+00:00"
+  },
+  {
+   "path": "/location/suffolk",
+   "title": "Nurseries in Suffolk",
+   "kind": "Area guide",
+   "updated": "2026-12-16T21:48:10+00:00"
+  },
+  {
+   "path": "/location/suffolk/sudbury",
+   "title": "Nurseries in Sudbury, Suffolk",
+   "kind": "Area guide",
+   "updated": "2026-12-16T21:48:10+00:00"
+  },
+  {
+   "path": "/nursery/woodpeckers-nursery",
+   "title": "Woodpeckers Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-16T21:48:10+00:00"
+  },
   {
    "path": "/location/nottinghamshire",
    "title": "Nurseries in Nottinghamshire",
@@ -264,42 +300,6 @@
    "title": "Kiddi Caru Day Nursery, Crews Hole, Bristol",
    "kind": "Nursery",
    "updated": "2026-12-16T17:26:29+00:00"
-  },
-  {
-   "path": "/nursery/kiddi-caru-day-nursery-and-preschool-hengrove",
-   "title": "Kiddi Caru Day Nursery, Hengrove, Bristol",
-   "kind": "Nursery",
-   "updated": "2026-12-16T17:16:33+00:00"
-  },
-  {
-   "path": "/nursery/kiddi-caru-nursery",
-   "title": "Kiddi Caru Day Nursery, Caldecotte, Milton Keynes",
-   "kind": "Nursery",
-   "updated": "2026-12-16T17:14:30+00:00"
-  },
-  {
-   "path": "/location/bedfordshire",
-   "title": "Nurseries in Bedfordshire",
-   "kind": "Area guide",
-   "updated": "2026-12-16T17:12:29+00:00"
-  },
-  {
-   "path": "/location/bedfordshire/bedford",
-   "title": "Nurseries in Bedford, Bedfordshire",
-   "kind": "Area guide",
-   "updated": "2026-12-16T17:12:29+00:00"
-  },
-  {
-   "path": "/nursery/kiddi-caru-day-nursery-bedford",
-   "title": "Kiddi Caru Day Nursery, Bedford",
-   "kind": "Nursery",
-   "updated": "2026-12-16T17:12:29+00:00"
-  },
-  {
-   "path": "/location/bedfordshire/leighton-buzzard",
-   "title": "Nurseries in Leighton Buzzard, Bedfordshire",
-   "kind": "Area guide",
-   "updated": "2026-12-16T17:10:39+00:00"
   }
  ]
 }

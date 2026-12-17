@@ -5,8 +5,14 @@
 <link rel="self" type="application/atom+xml" href="https://toddlekids.com/feeds/updates.xml"/>
 <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
 <link rel="alternate" type="text/html" href="https://toddlekids.com/"/>
-<updated>2026-12-16T19:45:22+00:00</updated>
+<updated>2026-12-16T21:48:41+00:00</updated>
 <author><name>Toddle</name></author>
+<entry><title>Nurseries in Bedfordshire</title><link href="https://toddlekids.com/location/bedfordshire"/><id>https://toddlekids.com/location/bedfordshire</id><updated>2026-12-16T21:48:41+00:00</updated><category term="Area guide"/></entry>
+<entry><title>Nurseries in Bedford, Bedfordshire</title><link href="https://toddlekids.com/location/bedfordshire/bedford"/><id>https://toddlekids.com/location/bedfordshire/bedford</id><updated>2026-12-16T21:48:41+00:00</updated><category term="Area guide"/></entry>
+<entry><title>Little Step Day Care</title><link href="https://toddlekids.com/nursery/little-step-day-care"/><id>https://toddlekids.com/nursery/little-step-day-care</id><updated>2026-12-16T21:48:41+00:00</updated><category term="Nursery"/></entry>
+<entry><title>Nurseries in Suffolk</title><link href="https://toddlekids.com/location/suffolk"/><id>https://toddlekids.com/location/suffolk</id><updated>2026-12-16T21:48:10+00:00</updated><category term="Area guide"/></entry>
+<entry><title>Nurseries in Sudbury, Suffolk</title><link href="https://toddlekids.com/location/suffolk/sudbury"/><id>https://toddlekids.com/location/suffolk/sudbury</id><updated>2026-12-16T21:48:10+00:00</updated><category term="Area guide"/></entry>
+<entry><title>Woodpeckers Nursery</title><link href="https://toddlekids.com/nursery/woodpeckers-nursery"/><id>https://toddlekids.com/nursery/woodpeckers-nursery</id><updated>2026-12-16T21:48:10+00:00</updated><category term="Nursery"/></entry>
 <entry><title>Nurseries in Nottinghamshire</title><link href="https://toddlekids.com/location/nottinghamshire"/><id>https://toddlekids.com/location/nottinghamshire</id><updated>2026-12-16T19:45:22+00:00</updated><category term="Area guide"/></entry>
 <entry><title>Nurseries in Nottingham, Nottinghamshire</title><link href="https://toddlekids.com/location/nottinghamshire/nottingham"/><id>https://toddlekids.com/location/nottinghamshire/nottingham</id><updated>2026-12-16T19:45:22+00:00</updated><category term="Area guide"/></entry>
 <entry><title>Radcliffe on Trent Day Nursery, Nottingham</title><link href="https://toddlekids.com/nursery/radcliffe-on-trent-day-nursery-nottingham"/><id>https://toddlekids.com/nursery/radcliffe-on-trent-day-nursery-nottingham</id><updated>2026-12-16T19:45:22+00:00</updated><category term="Nursery"/></entry>
@@ -51,10 +57,4 @@
 <entry><title>Kiddi Caru Day Nursery, Matford Green, Exeter</title><link href="https://toddlekids.com/nursery/kiddi-caru-day-nursery-and-preschool-in-matford-green-exeter"/><id>https://toddlekids.com/nursery/kiddi-caru-day-nursery-and-preschool-in-matford-green-exeter</id><updated>2026-12-16T17:31:37+00:00</updated><category term="Nursery"/></entry>
 <entry><title>Lake House Day Nursery, Westbury on Trym, Bristol</title><link href="https://toddlekids.com/nursery/lake-house-day-nursery-and-preschool"/><id>https://toddlekids.com/nursery/lake-house-day-nursery-and-preschool</id><updated>2026-12-16T17:27:40+00:00</updated><category term="Nursery"/></entry>
 <entry><title>Kiddi Caru Day Nursery, Crews Hole, Bristol</title><link href="https://toddlekids.com/nursery/kiddi-caru-day-nursery-and-preschool-crews-hole"/><id>https://toddlekids.com/nursery/kiddi-caru-day-nursery-and-preschool-crews-hole</id><updated>2026-12-16T17:26:29+00:00</updated><category term="Nursery"/></entry>
-<entry><title>Kiddi Caru Day Nursery, Hengrove, Bristol</title><link href="https://toddlekids.com/nursery/kiddi-caru-day-nursery-and-preschool-hengrove"/><id>https://toddlekids.com/nursery/kiddi-caru-day-nursery-and-preschool-hengrove</id><updated>2026-12-16T17:16:33+00:00</updated><category term="Nursery"/></entry>
-<entry><title>Kiddi Caru Day Nursery, Caldecotte, Milton Keynes</title><link href="https://toddlekids.com/nursery/kiddi-caru-nursery"/><id>https://toddlekids.com/nursery/kiddi-caru-nursery</id><updated>2026-12-16T17:14:30+00:00</updated><category term="Nursery"/></entry>
-<entry><title>Nurseries in Bedfordshire</title><link href="https://toddlekids.com/location/bedfordshire"/><id>https://toddlekids.com/location/bedfordshire</id><updated>2026-12-16T17:12:29+00:00</updated><category term="Area guide"/></entry>
-<entry><title>Nurseries in Bedford, Bedfordshire</title><link href="https://toddlekids.com/location/bedfordshire/bedford"/><id>https://toddlekids.com/location/bedfordshire/bedford</id><updated>2026-12-16T17:12:29+00:00</updated><category term="Area guide"/></entry>
-<entry><title>Kiddi Caru Day Nursery, Bedford</title><link href="https://toddlekids.com/nursery/kiddi-caru-day-nursery-bedford"/><id>https://toddlekids.com/nursery/kiddi-caru-day-nursery-bedford</id><updated>2026-12-16T17:12:29+00:00</updated><category term="Nursery"/></entry>
-<entry><title>Nurseries in Leighton Buzzard, Bedfordshire</title><link href="https://toddlekids.com/location/bedfordshire/leighton-buzzard"/><id>https://toddlekids.com/location/bedfordshire/leighton-buzzard</id><updated>2026-12-16T17:10:39+00:00</updated><category term="Area guide"/></entry>
 </feed>

@@ -1,305 +1,305 @@
 {
- "updated": "2026-12-20T19:19:29+00:00",
+ "updated": "2026-12-21T13:36:28+00:00",
  "items": [
   {
-   "path": "/nursery/north-street-nursery",
-   "title": "North Street Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-20T19:19:29+00:00"
+   "path": "/location/berkshire",
+   "title": "Nurseries in Berkshire",
+   "kind": "Area guide",
+   "updated": "2026-12-21T13:36:28+00:00"
   },
   {
-   "path": "/nursery/little-acorns-day-nursery-leicester",
-   "title": "Little Acorns Day Nursery, Leicester",
-   "kind": "Nursery",
-   "updated": "2026-12-20T19:19:28+00:00"
+   "path": "/location/berkshire/ascot",
+   "title": "Nurseries in Ascot, Berkshire",
+   "kind": "Area guide",
+   "updated": "2026-12-21T13:36:28+00:00"
   },
   {
-   "path": "/nursery/akhter-early-learning-centre-nursery-and-preschool",
-   "title": "Akhter Early Learning Centre Nursery and Preschool",
+   "path": "/nursery/edith-rose-nurseries-ltd-ascot",
+   "title": "Edith Rose Nurseries Ltd Ascot",
    "kind": "Nursery",
-   "updated": "2026-12-20T19:19:27+00:00"
+   "updated": "2026-12-21T13:36:28+00:00"
   },
   {
-   "path": "/nursery/s4yc-hooton-nursery",
-   "title": "S4YC @ Hooton Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-20T19:19:27+00:00"
+   "path": "/location/buckinghamshire",
+   "title": "Nurseries in Buckinghamshire",
+   "kind": "Area guide",
+   "updated": "2026-12-21T13:35:45+00:00"
   },
   {
-   "path": "/nursery/maple-grove-community-group",
-   "title": "Maple Grove Community Group",
-   "kind": "Nursery",
-   "updated": "2026-12-20T19:19:26+00:00"
+   "path": "/location/buckinghamshire/high-wycombe",
+   "title": "Nurseries in High Wycombe, Buckinghamshire",
+   "kind": "Area guide",
+   "updated": "2026-12-21T13:35:45+00:00"
   },
   {
-   "path": "/nursery/roundabouts-day-nursery-nantwich",
-   "title": "Roundabouts Day Nursery Nantwich",
+   "path": "/nursery/odds-farm-park-day-nursery-and-activity-day-camps",
+   "title": "Odds Farm Park Day Nursery and Activity Day Camps",
    "kind": "Nursery",
-   "updated": "2026-12-20T19:19:26+00:00"
+   "updated": "2026-12-21T13:35:45+00:00"
   },
   {
-   "path": "/nursery/children-1st-acorns-nursery-school",
-   "title": "Children 1st Acorns Nursery School",
-   "kind": "Nursery",
-   "updated": "2026-12-20T19:19:25+00:00"
+   "path": "/location/north-yorkshire",
+   "title": "Nurseries in North Yorkshire",
+   "kind": "Area guide",
+   "updated": "2026-12-21T12:26:29+00:00"
   },
   {
-   "path": "/nursery/little-pioneers-nursery-pre-school-hetton",
-   "title": "Little Pioneers Nursery & Pre-school, Hetton",
+   "path": "/nursery/little-green-rascals-childrens-day-nursery-haxby",
+   "title": "Little Green Rascals Children’s Day Nursery Haxby",
    "kind": "Nursery",
-   "updated": "2026-12-20T19:19:25+00:00"
+   "updated": "2026-12-21T12:26:29+00:00"
   },
   {
-   "path": "/nursery/guildhall-feoffment-preschool-and-nursery",
-   "title": "Guildhall Feoffment Preschool And Nursery",
+   "path": "/nursery/the-old-station-nursery-warwick",
+   "title": "The Old Station Nursery Warwick",
    "kind": "Nursery",
-   "updated": "2026-12-20T19:19:23+00:00"
+   "updated": "2026-12-21T12:26:04+00:00"
   },
   {
-   "path": "/nursery/nannie-annies-day-care",
-   "title": "Nannie Annies Day Care",
-   "kind": "Nursery",
-   "updated": "2026-12-20T19:19:23+00:00"
+   "path": "/location/warwickshire",
+   "title": "Nurseries in Warwickshire",
+   "kind": "Area guide",
+   "updated": "2026-12-21T12:26:02+00:00"
   },
   {
-   "path": "/nursery/happy-choo-choo-nursery-greenford",
-   "title": "Happy Choo Choo Nursery Greenford",
-   "kind": "Nursery",
-   "updated": "2026-12-20T19:19:22+00:00"
+   "path": "/location/warwickshire/warwick",
+   "title": "Nurseries in Warwick, Warwickshire",
+   "kind": "Area guide",
+   "updated": "2026-12-21T12:26:02+00:00"
   },
   {
-   "path": "/nursery/n-family-club-maida-vale",
-   "title": "N Family Club Maida Vale",
+   "path": "/nursery/the-old-station-nursery-high-wycombe",
+   "title": "The Old Station Nursery High Wycombe",
    "kind": "Nursery",
-   "updated": "2026-12-20T19:19:21+00:00"
+   "updated": "2026-12-21T12:25:30+00:00"
   },
   {
-   "path": "/nursery/potton-pre-school",
-   "title": "Potton Pre-School",
+   "path": "/nursery/little-green-rascals-childrens-day-nursery-flaxton",
+   "title": "Little Green Rascals Children’s Day Nursery Flaxton",
    "kind": "Nursery",
-   "updated": "2026-12-20T19:19:21+00:00"
+   "updated": "2026-12-21T12:25:16+00:00"
   },
   {
-   "path": "/nursery/children-1st-grantham-nursery-school",
-   "title": "Children 1st Grantham Nursery School",
+   "path": "/nursery/little-green-rascals-childrens-day-nursery-out-of-school-club-bishopthorpe",
+   "title": "Little Green Rascals Children’s Day Nursery & Out of School Club Bishopthorpe",
    "kind": "Nursery",
-   "updated": "2026-12-20T19:19:20+00:00"
+   "updated": "2026-12-21T12:24:46+00:00"
   },
   {
-   "path": "/nursery/twyford-tots-nursery",
-   "title": "Twyford Tots Nursery",
+   "path": "/nursery/the-old-station-nursery-bromsgrove",
+   "title": "The Old Station Nursery Bromsgrove",
    "kind": "Nursery",
-   "updated": "2026-12-20T19:19:20+00:00"
+   "updated": "2026-12-21T12:24:36+00:00"
   },
   {
-   "path": "/nursery/happy-days-nursery-preschool-treloweth",
-   "title": "Happy Days Nursery & Preschool – Treloweth",
-   "kind": "Nursery",
-   "updated": "2026-12-20T19:19:19+00:00"
+   "path": "/location/worcestershire",
+   "title": "Nurseries in Worcestershire",
+   "kind": "Area guide",
+   "updated": "2026-12-21T12:24:35+00:00"
   },
   {
-   "path": "/nursery/happy-ninos-day-nursery",
-   "title": "Happy Niños Day Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-20T19:19:19+00:00"
+   "path": "/location/worcestershire/bromsgrove",
+   "title": "Nurseries in Bromsgrove, Worcestershire",
+   "kind": "Area guide",
+   "updated": "2026-12-21T12:24:35+00:00"
   },
   {
-   "path": "/nursery/partou-hawkesbury-road-day-nursery-pre-school",
-   "title": "Partou Hawkesbury Road Day Nursery & Pre-School",
+   "path": "/nursery/the-old-station-nursery-alcester",
+   "title": "The Old Station Nursery Alcester",
    "kind": "Nursery",
-   "updated": "2026-12-20T19:19:18+00:00"
+   "updated": "2026-12-21T12:24:27+00:00"
   },
   {
-   "path": "/nursery/clerkenwell-mount-day-nursery-and-pre-school",
-   "title": "Clerkenwell Mount Day Nursery, Islington",
+   "path": "/nursery/little-green-rascals-childrens-day-nursery-tadcaster-road",
+   "title": "Little Green Rascals Children’s Day Nursery Tadcaster Road",
    "kind": "Nursery",
-   "updated": "2026-12-20T19:19:17+00:00"
+   "updated": "2026-12-21T12:24:08+00:00"
   },
   {
-   "path": "/nursery/partou-up-away-day-nursery-pre-school",
-   "title": "Partou Up & Away Day Nursery & Pre-School",
-   "kind": "Nursery",
-   "updated": "2026-12-20T19:19:17+00:00"
+   "path": "/location/north-yorkshire/york",
+   "title": "Nurseries in York, North Yorkshire",
+   "kind": "Area guide",
+   "updated": "2026-12-21T12:24:07+00:00"
   },
   {
-   "path": "/nursery/cherrylands-nursery",
-   "title": "Cherrylands Nursery",
+   "path": "/nursery/the-old-station-nursery-montessori-maidstone",
+   "title": "The Old Station Nursery Montessori Maidstone",
    "kind": "Nursery",
-   "updated": "2026-12-20T19:19:16+00:00"
+   "updated": "2026-12-21T12:23:58+00:00"
   },
   {
-   "path": "/nursery/the-sunflower-centre",
-   "title": "The Sunflower Centre",
-   "kind": "Nursery",
-   "updated": "2026-12-20T19:19:16+00:00"
+   "path": "/location/kent",
+   "title": "Nurseries in Kent",
+   "kind": "Area guide",
+   "updated": "2026-12-21T12:23:57+00:00"
   },
   {
-   "path": "/nursery/partou-tippy-toes-day-nursery-pre-school",
-   "title": "Partou Tippy Toes Day Nursery & Pre-School",
-   "kind": "Nursery",
-   "updated": "2026-12-20T19:19:15+00:00"
+   "path": "/location/kent/maidstone",
+   "title": "Nurseries in Maidstone, Kent",
+   "kind": "Area guide",
+   "updated": "2026-12-21T12:23:57+00:00"
   },
   {
-   "path": "/nursery/bright-horizons-farnham-day-nursery-and-preschool",
-   "title": "Bright Horizons Farnham Day Nursery and Preschool",
+   "path": "/nursery/hdc-nursery-newton-abbot",
+   "title": "hdc Nursery Newton Abbot",
    "kind": "Nursery",
-   "updated": "2026-12-20T19:19:14+00:00"
-  },
-  {
-   "path": "/nursery/lavenders-day-nursery",
-   "title": "Lavenders Day Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-20T19:19:14+00:00"
-  },
-  {
-   "path": "/blog/how-much-does-nursery-actually-cost-a-parents-guide",
-   "title": "How Much Does Nursery Cost in the UK? 2026 Prices and Help With Fees",
-   "kind": "Parent guide",
-   "updated": "2026-12-20"
+   "updated": "2026-12-21T12:23:47+00:00"
   },
   {
    "path": "/location/devon",
    "title": "Nurseries in Devon",
    "kind": "Area guide",
-   "updated": "2026-12-18T10:22:52+00:00"
+   "updated": "2026-12-21T12:23:46+00:00"
   },
   {
-   "path": "/location/devon/bideford",
-   "title": "Nurseries in Bideford, Devon",
+   "path": "/location/devon/newton-abbot",
+   "title": "Nurseries in Newton Abbot, Devon",
    "kind": "Area guide",
-   "updated": "2026-12-18T10:22:52+00:00"
+   "updated": "2026-12-21T12:23:46+00:00"
   },
   {
-   "path": "/nursery/snapdragons-pre-school",
-   "title": "Snapdragons Pre-School",
+   "path": "/nursery/the-old-station-nursery-taplow",
+   "title": "The Old Station Nursery Taplow",
    "kind": "Nursery",
-   "updated": "2026-12-18T10:22:52+00:00"
+   "updated": "2026-12-21T12:23:26+00:00"
   },
   {
-   "path": "/nursery/skidby-pre-school",
-   "title": "Skidby Pre-School",
+   "path": "/nursery/the-old-station-nursery-henley",
+   "title": "The Old Station Nursery Henley",
    "kind": "Nursery",
-   "updated": "2026-12-18T10:22:45+00:00"
+   "updated": "2026-12-21T12:23:13+00:00"
   },
   {
-   "path": "/location/east-riding-of-yorkshire",
-   "title": "Nurseries in East Riding of Yorkshire",
+   "path": "/location/oxfordshire",
+   "title": "Nurseries in Oxfordshire",
    "kind": "Area guide",
-   "updated": "2026-12-18T10:22:44+00:00"
+   "updated": "2026-12-21T12:23:12+00:00"
   },
   {
-   "path": "/nursery/seeros-daycare-nursery",
-   "title": "Seeros Daycare Nursery",
+   "path": "/location/oxfordshire/henley-on-thames",
+   "title": "Nurseries in Henley-on-Thames, Oxfordshire",
+   "kind": "Area guide",
+   "updated": "2026-12-21T12:23:12+00:00"
+  },
+  {
+   "path": "/nursery/the-old-station-nursery-forest-school-devizes",
+   "title": "The Old Station Nursery Forest School Devizes",
    "kind": "Nursery",
-   "updated": "2026-12-18T10:22:33+00:00"
+   "updated": "2026-12-21T12:23:02+00:00"
   },
   {
-   "path": "/location/greater-manchester",
-   "title": "Nurseries in Greater Manchester",
+   "path": "/location/wiltshire",
+   "title": "Nurseries in Wiltshire",
    "kind": "Area guide",
-   "updated": "2026-12-18T10:22:32+00:00"
+   "updated": "2026-12-21T12:23:01+00:00"
   },
   {
-   "path": "/location/greater-manchester/rochdale",
-   "title": "Nurseries in Rochdale, Greater Manchester",
-   "kind": "Area guide",
-   "updated": "2026-12-18T10:22:32+00:00"
-  },
-  {
-   "path": "/location/dorset",
-   "title": "Nurseries in Dorset",
-   "kind": "Area guide",
-   "updated": "2026-12-18T10:22:24+00:00"
-  },
-  {
-   "path": "/location/dorset/weymouth",
-   "title": "Nurseries in Weymouth, Dorset",
-   "kind": "Area guide",
-   "updated": "2026-12-18T10:22:24+00:00"
-  },
-  {
-   "path": "/nursery/scallywags-child-care-centre",
-   "title": "Scallywags Child Care Centre",
+   "path": "/nursery/the-old-station-nursery-little-houghton",
+   "title": "The Old Station Nursery Little Houghton",
    "kind": "Nursery",
-   "updated": "2026-12-18T10:22:24+00:00"
+   "updated": "2026-12-21T12:22:36+00:00"
   },
   {
-   "path": "/nursery/sahan-pre-school-and-day-nursery",
-   "title": "Sahan Pre-School and Day Nursery",
+   "path": "/location/northamptonshire",
+   "title": "Nurseries in Northamptonshire",
+   "kind": "Area guide",
+   "updated": "2026-12-21T12:22:35+00:00"
+  },
+  {
+   "path": "/nursery/sunhill-day-nursery-fen-drayton",
+   "title": "Sunhill Day Nursery Fen Drayton",
    "kind": "Nursery",
-   "updated": "2026-12-18T10:22:16+00:00"
+   "updated": "2026-12-21T12:22:22+00:00"
   },
   {
-   "path": "/location/greater-london",
-   "title": "Nurseries in Greater London",
+   "path": "/location/cambridgeshire",
+   "title": "Nurseries in Cambridgeshire",
    "kind": "Area guide",
-   "updated": "2026-12-18T10:22:15+00:00"
+   "updated": "2026-12-21T12:22:21+00:00"
   },
   {
-   "path": "/location/greater-london/london",
-   "title": "Nurseries in London, Greater London",
-   "kind": "Area guide",
-   "updated": "2026-12-18T10:22:15+00:00"
-  },
-  {
-   "path": "/location/essex",
-   "title": "Nurseries in Essex",
-   "kind": "Area guide",
-   "updated": "2026-12-18T10:22:07+00:00"
-  },
-  {
-   "path": "/location/essex/saffron-walden",
-   "title": "Nurseries in Saffron Walden, Essex",
-   "kind": "Area guide",
-   "updated": "2026-12-18T10:22:07+00:00"
-  },
-  {
-   "path": "/nursery/saffron-walden-nursery-school",
-   "title": "Saffron Walden Nursery School",
+   "path": "/nursery/townsend-montessori-nursery-faversham",
+   "title": "Townsend Montessori Nursery Faversham",
    "kind": "Nursery",
-   "updated": "2026-12-18T10:22:07+00:00"
+   "updated": "2026-12-21T12:22:12+00:00"
   },
   {
-   "path": "/location/devon/paignton",
-   "title": "Nurseries in Paignton, Devon",
-   "kind": "Area guide",
-   "updated": "2026-12-18T10:21:58+00:00"
-  },
-  {
-   "path": "/nursery/roselands-community-nursery-and-playschool",
-   "title": "Roselands Community Nursery and Playschool",
+   "path": "/nursery/little-oaks-day-nursery-malvern",
+   "title": "Little Oaks Day Nursery Malvern",
    "kind": "Nursery",
-   "updated": "2026-12-18T10:21:58+00:00"
+   "updated": "2026-12-21T12:21:49+00:00"
   },
   {
-   "path": "/nursery/rose-buddies-childcare",
-   "title": "Rose Buddies Childcare",
+   "path": "/location/kent/margate",
+   "title": "Nurseries in Margate, Kent",
+   "kind": "Area guide",
+   "updated": "2026-12-21T12:21:39+00:00"
+  },
+  {
+   "path": "/nursery/the-avenues-montessori-nursery",
+   "title": "The Avenues Montessori Nursery",
    "kind": "Nursery",
-   "updated": "2026-12-18T10:21:50+00:00"
+   "updated": "2026-12-21T12:21:39+00:00"
   },
   {
-   "path": "/location/cornwall",
-   "title": "Nurseries in Cornwall",
-   "kind": "Area guide",
-   "updated": "2026-12-18T10:21:39+00:00"
-  },
-  {
-   "path": "/location/cornwall/st-austell",
-   "title": "Nurseries in St Austell, Cornwall",
-   "kind": "Area guide",
-   "updated": "2026-12-18T10:21:39+00:00"
-  },
-  {
-   "path": "/nursery/roche-pebbles-childcare-centre",
-   "title": "Roche Pebbles Childcare Centre",
+   "path": "/nursery/townsend-montessori-nursery-the-grange",
+   "title": "Townsend Montessori Nursery The Grange",
    "kind": "Nursery",
-   "updated": "2026-12-18T10:21:39+00:00"
+   "updated": "2026-12-21T12:21:36+00:00"
   },
   {
-   "path": "/location/east-sussex",
-   "title": "Nurseries in East Sussex",
+   "path": "/nursery/hdc-nursery-dartington",
+   "title": "hdc Nursery Dartington",
+   "kind": "Nursery",
+   "updated": "2026-12-21T12:21:31+00:00"
+  },
+  {
+   "path": "/nursery/little-green-rascals-childrens-day-nursery-elvington",
+   "title": "Little Green Rascals Children’s Day Nursery Elvington",
+   "kind": "Nursery",
+   "updated": "2026-12-21T12:21:26+00:00"
+  },
+  {
+   "path": "/nursery/the-old-station-nursery-filkins",
+   "title": "The Old Station Nursery Filkins",
+   "kind": "Nursery",
+   "updated": "2026-12-21T12:21:09+00:00"
+  },
+  {
+   "path": "/nursery/the-old-station-nursery-iver",
+   "title": "The Old Station Nursery Iver",
+   "kind": "Nursery",
+   "updated": "2026-12-21T12:21:05+00:00"
+  },
+  {
+   "path": "/nursery/the-old-station-nursery-bridgetown",
+   "title": "The Old Station Nursery Bridgetown",
+   "kind": "Nursery",
+   "updated": "2026-12-21T12:21:01+00:00"
+  },
+  {
+   "path": "/location/warwickshire/stratford-upon-avon",
+   "title": "Nurseries in Stratford-upon-Avon, Warwickshire",
    "kind": "Area guide",
-   "updated": "2026-12-18T10:21:30+00:00"
+   "updated": "2026-12-21T12:21:00+00:00"
+  },
+  {
+   "path": "/nursery/the-old-station-nursery-pre-school-st-neots",
+   "title": "The Old Station Nursery Pre-school St Neots",
+   "kind": "Nursery",
+   "updated": "2026-12-21T12:20:57+00:00"
+  },
+  {
+   "path": "/location/cambridgeshire/st-neots",
+   "title": "Nurseries in St Neots, Cambridgeshire",
+   "kind": "Area guide",
+   "updated": "2026-12-21T12:20:56+00:00"
+  },
+  {
+   "path": "/nursery/the-old-station-nursery-stratford-pre-school",
+   "title": "The Old Station Nursery Stratford Pre-School",
+   "kind": "Nursery",
+   "updated": "2026-12-21T12:20:53+00:00"
   }
  ]
 }

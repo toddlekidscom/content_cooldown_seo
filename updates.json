@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-24T13:06:26+00:00",
+ "updated": "2026-12-24T14:53:01+00:00",
  "items": [
+  {
+   "path": "/location/cambridgeshire",
+   "title": "Nurseries in Cambridgeshire",
+   "kind": "Area guide",
+   "updated": "2026-12-24T14:53:01+00:00"
+  },
+  {
+   "path": "/location/cambridgeshire/cambridge",
+   "title": "Nurseries in Cambridge, Cambridgeshire",
+   "kind": "Area guide",
+   "updated": "2026-12-24T14:53:01+00:00"
+  },
+  {
+   "path": "/nursery/university-nursery-at-edwinstowe-close",
+   "title": "University Nursery at Edwinstowe Close",
+   "kind": "Nursery",
+   "updated": "2026-12-24T14:53:01+00:00"
+  },
+  {
+   "path": "/nursery/university-nursery-at-west-cambridge",
+   "title": "University Nursery at West Cambridge",
+   "kind": "Nursery",
+   "updated": "2026-12-24T14:23:18+00:00"
+  },
   {
    "path": "/location/bedfordshire",
    "title": "Nurseries in Bedfordshire",
@@ -276,30 +300,6 @@
    "title": "Woodlands Day Nursery (Milton Keynes)",
    "kind": "Nursery",
    "updated": "2026-12-24T10:36:04+00:00"
-  },
-  {
-   "path": "/location/lincolnshire",
-   "title": "Nurseries in Lincolnshire",
-   "kind": "Area guide",
-   "updated": "2026-12-24T10:11:14+00:00"
-  },
-  {
-   "path": "/nursery/headstart-nursery",
-   "title": "Headstart Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-24T10:11:14+00:00"
-  },
-  {
-   "path": "/nursery/tinywoods-preschool",
-   "title": "Tinywoods Preschool",
-   "kind": "Nursery",
-   "updated": "2026-12-24T10:11:06+00:00"
-  },
-  {
-   "path": "/nursery/first-steps-nursery-collegiate-academy-trust",
-   "title": "First Steps Nursery Collegiate Academy Trust",
-   "kind": "Nursery",
-   "updated": "2026-12-24T10:10:57+00:00"
   }
  ]
 }

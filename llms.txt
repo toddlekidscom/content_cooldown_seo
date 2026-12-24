@@ -1,6 +1,6 @@
 # Toddle
 
-> Toddle (toddlekids.com) is a free UK nursery finder. Parents search by town, county or postcode to find and compare 2,222 day nurseries, pre-schools and nursery schools across 46 counties in England, then contact a nursery directly. It costs parents nothing.
+> Toddle (toddlekids.com) is a free UK nursery finder. Parents search by town, county or postcode to find and compare 2,322 day nurseries, pre-schools and nursery schools across 46 counties in England, then contact a nursery directly. It costs parents nothing.
 
 Each nursery page shows, where the nursery has provided it:
 - The latest Ofsted rating, with the sub-grades and a link to the full Ofsted report
@@ -23,85 +23,85 @@ Nurseries list on Toddle for free, and every parent enquiry is passed to the nur
 
 ## Nurseries by county
 
-- [Nurseries in Greater London](https://toddlekids.com/location/greater-london): 498 nurseries
-- [Nurseries in Essex](https://toddlekids.com/location/essex): 129 nurseries
-- [Nurseries in Greater Manchester](https://toddlekids.com/location/greater-manchester): 103 nurseries
-- [Nurseries in Buckinghamshire](https://toddlekids.com/location/buckinghamshire): 89 nurseries
-- [Nurseries in Hampshire](https://toddlekids.com/location/hampshire): 83 nurseries
-- [Nurseries in Cheshire](https://toddlekids.com/location/cheshire): 72 nurseries
-- [Nurseries in Berkshire](https://toddlekids.com/location/berkshire): 71 nurseries
-- [Nurseries in Devon](https://toddlekids.com/location/devon): 66 nurseries
-- [Nurseries in Cambridgeshire](https://toddlekids.com/location/cambridgeshire): 65 nurseries
-- [Nurseries in Derbyshire](https://toddlekids.com/location/derbyshire): 58 nurseries
-- [Nurseries in East Sussex](https://toddlekids.com/location/east-sussex): 57 nurseries
+- [Nurseries in Greater London](https://toddlekids.com/location/greater-london): 503 nurseries
+- [Nurseries in Essex](https://toddlekids.com/location/essex): 130 nurseries
+- [Nurseries in Greater Manchester](https://toddlekids.com/location/greater-manchester): 109 nurseries
+- [Nurseries in Buckinghamshire](https://toddlekids.com/location/buckinghamshire): 91 nurseries
+- [Nurseries in Hampshire](https://toddlekids.com/location/hampshire): 85 nurseries
+- [Nurseries in Devon](https://toddlekids.com/location/devon): 75 nurseries
+- [Nurseries in Cheshire](https://toddlekids.com/location/cheshire): 73 nurseries
+- [Nurseries in Berkshire](https://toddlekids.com/location/berkshire): 72 nurseries
+- [Nurseries in Cambridgeshire](https://toddlekids.com/location/cambridgeshire): 69 nurseries
+- [Nurseries in Derbyshire](https://toddlekids.com/location/derbyshire): 61 nurseries
+- [Nurseries in East Sussex](https://toddlekids.com/location/east-sussex): 61 nurseries
 - [Nurseries in Cornwall](https://toddlekids.com/location/cornwall): 56 nurseries
+- [Nurseries in Dorset](https://toddlekids.com/location/dorset): 56 nurseries
+- [Nurseries in Gloucestershire](https://toddlekids.com/location/gloucestershire): 56 nurseries
 - [Nurseries in Bedfordshire](https://toddlekids.com/location/bedfordshire): 55 nurseries
-- [Nurseries in Gloucestershire](https://toddlekids.com/location/gloucestershire): 55 nurseries
-- [Nurseries in Dorset](https://toddlekids.com/location/dorset): 53 nurseries
+- [Nurseries in Hertfordshire](https://toddlekids.com/location/hertfordshire): 44 nurseries
 - [Nurseries in Bristol](https://toddlekids.com/location/bristol): 42 nurseries
-- [Nurseries in Hertfordshire](https://toddlekids.com/location/hertfordshire): 38 nurseries
-- [Nurseries in Lincolnshire](https://toddlekids.com/location/lincolnshire): 37 nurseries
-- [Nurseries in Somerset](https://toddlekids.com/location/somerset): 37 nurseries
+- [Nurseries in West Midlands](https://toddlekids.com/location/west-midlands): 40 nurseries
+- [Nurseries in Lincolnshire](https://toddlekids.com/location/lincolnshire): 39 nurseries
+- [Nurseries in Durham](https://toddlekids.com/location/durham): 38 nurseries
+- [Nurseries in Somerset](https://toddlekids.com/location/somerset): 38 nurseries
+- [Nurseries in West Sussex](https://toddlekids.com/location/west-sussex): 36 nurseries
 - [Nurseries in East Riding of Yorkshire](https://toddlekids.com/location/east-riding-of-yorkshire): 35 nurseries
-- [Nurseries in West Midlands](https://toddlekids.com/location/west-midlands): 35 nurseries
 - [Nurseries in Leicestershire](https://toddlekids.com/location/leicestershire): 34 nurseries
-- [Nurseries in West Sussex](https://toddlekids.com/location/west-sussex): 33 nurseries
-- [Nurseries in Durham](https://toddlekids.com/location/durham): 32 nurseries
+- [Nurseries in Surrey](https://toddlekids.com/location/surrey): 34 nurseries
 - [Nurseries in Northamptonshire](https://toddlekids.com/location/northamptonshire): 32 nurseries
-- [Nurseries in Surrey](https://toddlekids.com/location/surrey): 31 nurseries
-- [Nurseries in West Yorkshire](https://toddlekids.com/location/west-yorkshire): 29 nurseries
-- [Nurseries in Oxfordshire](https://toddlekids.com/location/oxfordshire): 28 nurseries
-- [Nurseries in Nottinghamshire](https://toddlekids.com/location/nottinghamshire): 25 nurseries
-- [Nurseries in Warwickshire](https://toddlekids.com/location/warwickshire): 24 nurseries
-- [Nurseries in Kent](https://toddlekids.com/location/kent): 23 nurseries
+- [Nurseries in West Yorkshire](https://toddlekids.com/location/west-yorkshire): 31 nurseries
+- [Nurseries in Oxfordshire](https://toddlekids.com/location/oxfordshire): 30 nurseries
+- [Nurseries in Suffolk](https://toddlekids.com/location/suffolk): 28 nurseries
+- [Nurseries in Nottinghamshire](https://toddlekids.com/location/nottinghamshire): 26 nurseries
+- [Nurseries in Tyne and Wear](https://toddlekids.com/location/tyne-and-wear): 26 nurseries
+- [Nurseries in Kent](https://toddlekids.com/location/kent): 25 nurseries
+- [Nurseries in Warwickshire](https://toddlekids.com/location/warwickshire): 25 nurseries
 - [Nurseries in Cumbria](https://toddlekids.com/location/cumbria): 20 nurseries
-- [Nurseries in Suffolk](https://toddlekids.com/location/suffolk): 20 nurseries
-- [Nurseries in Tyne and Wear](https://toddlekids.com/location/tyne-and-wear): 20 nurseries
-- [Nurseries in North Yorkshire](https://toddlekids.com/location/north-yorkshire): 17 nurseries
+- [Nurseries in North Yorkshire](https://toddlekids.com/location/north-yorkshire): 18 nurseries
+- [Nurseries in South Yorkshire](https://toddlekids.com/location/south-yorkshire): 18 nurseries
 - [Nurseries in Shropshire](https://toddlekids.com/location/shropshire): 17 nurseries
-- [Nurseries in Lancashire](https://toddlekids.com/location/lancashire): 15 nurseries
-- [Nurseries in South Yorkshire](https://toddlekids.com/location/south-yorkshire): 15 nurseries
+- [Nurseries in Lancashire](https://toddlekids.com/location/lancashire): 16 nurseries
+- [Nurseries in Norfolk](https://toddlekids.com/location/norfolk): 16 nurseries
+- [Nurseries in Staffordshire](https://toddlekids.com/location/staffordshire): 15 nurseries
 - [Nurseries in Worcestershire](https://toddlekids.com/location/worcestershire): 15 nurseries
-- [Nurseries in Norfolk](https://toddlekids.com/location/norfolk): 14 nurseries
-- [Nurseries in Staffordshire](https://toddlekids.com/location/staffordshire): 14 nurseries
 - [Nurseries in Merseyside](https://toddlekids.com/location/merseyside): 11 nurseries
 - [Nurseries in Herefordshire](https://toddlekids.com/location/herefordshire): 10 nurseries
-- [Nurseries in Isle of Wight](https://toddlekids.com/location/isle-of-wight): 8 nurseries
+- [Nurseries in Isle of Wight](https://toddlekids.com/location/isle-of-wight): 9 nurseries
 - [Nurseries in Northumberland](https://toddlekids.com/location/northumberland): 7 nurseries
-- [Nurseries in Wiltshire](https://toddlekids.com/location/wiltshire): 5 nurseries
+- [Nurseries in Wiltshire](https://toddlekids.com/location/wiltshire): 6 nurseries
 
 ## Most-listed towns
 
-- [Nurseries in London, Greater London](https://toddlekids.com/location/greater-london/london): 282 nurseries
-- [Nurseries in Wigan, Greater Manchester](https://toddlekids.com/location/greater-manchester/wigan): 21 nurseries
+- [Nurseries in London, Greater London](https://toddlekids.com/location/greater-london/london): 285 nurseries
+- [Nurseries in Wigan, Greater Manchester](https://toddlekids.com/location/greater-manchester/wigan): 22 nurseries
 - [Nurseries in Milton Keynes, Buckinghamshire](https://toddlekids.com/location/buckinghamshire/milton-keynes): 20 nurseries
+- [Nurseries in Manchester, Greater Manchester](https://toddlekids.com/location/greater-manchester/manchester): 17 nurseries
 - [Nurseries in Rochdale, Greater Manchester](https://toddlekids.com/location/greater-manchester/rochdale): 17 nurseries
 - [Nurseries in Huntingdon, Cambridgeshire](https://toddlekids.com/location/cambridgeshire/huntingdon): 16 nurseries
-- [Nurseries in Manchester, Greater Manchester](https://toddlekids.com/location/greater-manchester/manchester): 16 nurseries
-- [Nurseries in High Wycombe, Buckinghamshire](https://toddlekids.com/location/buckinghamshire/high-wycombe): 14 nurseries
+- [Nurseries in High Wycombe, Buckinghamshire](https://toddlekids.com/location/buckinghamshire/high-wycombe): 15 nurseries
+- [Nurseries in Norwich, Norfolk](https://toddlekids.com/location/norfolk/norwich): 14 nurseries
 - [Nurseries in Slough, Berkshire](https://toddlekids.com/location/berkshire/slough): 14 nurseries
 - [Nurseries in Northampton, Northamptonshire](https://toddlekids.com/location/northamptonshire/northampton): 13 nurseries
 - [Nurseries in Birmingham, West Midlands](https://toddlekids.com/location/west-midlands/birmingham): 12 nurseries
 - [Nurseries in Braintree, Essex](https://toddlekids.com/location/essex/braintree): 12 nurseries
 - [Nurseries in Brentwood, Essex](https://toddlekids.com/location/essex/brentwood): 12 nurseries
+- [Nurseries in Cheltenham, Gloucestershire](https://toddlekids.com/location/gloucestershire/cheltenham): 12 nurseries
 - [Nurseries in Ely, Cambridgeshire](https://toddlekids.com/location/cambridgeshire/ely): 12 nurseries
+- [Nurseries in Huddersfield, West Yorkshire](https://toddlekids.com/location/west-yorkshire/huddersfield): 12 nurseries
 - [Nurseries in Northwich, Cheshire](https://toddlekids.com/location/cheshire/northwich): 12 nurseries
-- [Nurseries in Norwich, Norfolk](https://toddlekids.com/location/norfolk/norwich): 12 nurseries
 - [Nurseries in Nottingham, Nottinghamshire](https://toddlekids.com/location/nottinghamshire/nottingham): 12 nurseries
-- [Nurseries in Cheltenham, Gloucestershire](https://toddlekids.com/location/gloucestershire/cheltenham): 11 nurseries
 - [Nurseries in Clacton-on-Sea, Essex](https://toddlekids.com/location/essex/clacton-on-sea): 11 nurseries
+- [Nurseries in Haywards Heath, West Sussex](https://toddlekids.com/location/west-sussex/haywards-heath): 11 nurseries
 - [Nurseries in Helston, Cornwall](https://toddlekids.com/location/cornwall/helston): 11 nurseries
 - [Nurseries in Reading, Berkshire](https://toddlekids.com/location/berkshire/reading): 11 nurseries
 - [Nurseries in Thatcham, Berkshire](https://toddlekids.com/location/berkshire/thatcham): 11 nurseries
+- [Nurseries in Wokingham, Berkshire](https://toddlekids.com/location/berkshire/wokingham): 11 nurseries
+- [Nurseries in Bolton, Greater Manchester](https://toddlekids.com/location/greater-manchester/bolton): 10 nurseries
 - [Nurseries in Exeter, Devon](https://toddlekids.com/location/devon/exeter): 10 nurseries
-- [Nurseries in Haywards Heath, West Sussex](https://toddlekids.com/location/west-sussex/haywards-heath): 10 nurseries
-- [Nurseries in Huddersfield, West Yorkshire](https://toddlekids.com/location/west-yorkshire/huddersfield): 10 nurseries
 - [Nurseries in Hull, East Riding of Yorkshire](https://toddlekids.com/location/east-riding-of-yorkshire/hull): 10 nurseries
+- [Nurseries in Lewes, East Sussex](https://toddlekids.com/location/east-sussex/lewes): 10 nurseries
 - [Nurseries in Newton Abbot, Devon](https://toddlekids.com/location/devon/newton-abbot): 10 nurseries
-- [Nurseries in Saffron Walden, Essex](https://toddlekids.com/location/essex/saffron-walden): 10 nurseries
-- [Nurseries in Southampton, Hampshire](https://toddlekids.com/location/hampshire/southampton): 10 nurseries
-- [Nurseries in Wokingham, Berkshire](https://toddlekids.com/location/berkshire/wokingham): 10 nurseries
-- [Nurseries in Altrincham, Greater Manchester](https://toddlekids.com/location/greater-manchester/altrincham): 9 nurseries
+- [Nurseries in Paignton, Devon](https://toddlekids.com/location/devon/paignton): 10 nurseries
 
 ## Guides for parents
 

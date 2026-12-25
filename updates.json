@@ -1,305 +1,305 @@
 {
- "updated": "2026-12-24T14:53:01+00:00",
+ "updated": "2026-12-25T10:11:46+00:00",
  "items": [
   {
-   "path": "/location/cambridgeshire",
-   "title": "Nurseries in Cambridgeshire",
-   "kind": "Area guide",
-   "updated": "2026-12-24T14:53:01+00:00"
-  },
-  {
-   "path": "/location/cambridgeshire/cambridge",
-   "title": "Nurseries in Cambridge, Cambridgeshire",
-   "kind": "Area guide",
-   "updated": "2026-12-24T14:53:01+00:00"
-  },
-  {
-   "path": "/nursery/university-nursery-at-edwinstowe-close",
-   "title": "University Nursery at Edwinstowe Close",
+   "path": "/nursery/teddy-bear-day-care",
+   "title": "Teddy Bear Day Care",
    "kind": "Nursery",
-   "updated": "2026-12-24T14:53:01+00:00"
+   "updated": "2026-12-25T10:11:46+00:00"
   },
   {
-   "path": "/nursery/university-nursery-at-west-cambridge",
-   "title": "University Nursery at West Cambridge",
+   "path": "/location/kent",
+   "title": "Nurseries in Kent",
+   "kind": "Area guide",
+   "updated": "2026-12-25T10:11:45+00:00"
+  },
+  {
+   "path": "/location/kent/faversham",
+   "title": "Nurseries in Faversham, Kent",
+   "kind": "Area guide",
+   "updated": "2026-12-25T10:11:36+00:00"
+  },
+  {
+   "path": "/nursery/teddies-preschool-ospringe",
+   "title": "Teddies Preschool Ospringe",
    "kind": "Nursery",
-   "updated": "2026-12-24T14:23:18+00:00"
+   "updated": "2026-12-25T10:11:36+00:00"
   },
   {
-   "path": "/location/bedfordshire",
-   "title": "Nurseries in Bedfordshire",
+   "path": "/location/lancashire",
+   "title": "Nurseries in Lancashire",
    "kind": "Area guide",
-   "updated": "2026-12-24T13:06:26+00:00"
+   "updated": "2026-12-25T10:11:30+00:00"
   },
   {
-   "path": "/location/bedfordshire/leighton-buzzard",
-   "title": "Nurseries in Leighton Buzzard, Bedfordshire",
-   "kind": "Area guide",
-   "updated": "2026-12-24T13:06:26+00:00"
-  },
-  {
-   "path": "/nursery/cedars-day-nursery",
-   "title": "Cedars Day Nursery",
+   "path": "/nursery/tatton-nursery",
+   "title": "Tatton Nursery",
    "kind": "Nursery",
-   "updated": "2026-12-24T13:06:26+00:00"
-  },
-  {
-   "path": "/location/bedfordshire/bedford",
-   "title": "Nurseries in Bedford, Bedfordshire",
-   "kind": "Area guide",
-   "updated": "2026-12-24T13:04:11+00:00"
-  },
-  {
-   "path": "/nursery/lavenders-day-nursery",
-   "title": "Lavenders Day Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-24T13:04:11+00:00"
-  },
-  {
-   "path": "/location/bedfordshire/luton",
-   "title": "Nurseries in Luton, Bedfordshire",
-   "kind": "Area guide",
-   "updated": "2026-12-24T12:59:14+00:00"
-  },
-  {
-   "path": "/nursery/seabrook-day-nursery-luton",
-   "title": "Seabrook Day Nursery (Luton)",
-   "kind": "Nursery",
-   "updated": "2026-12-24T12:59:14+00:00"
-  },
-  {
-   "path": "/location/northamptonshire",
-   "title": "Nurseries in Northamptonshire",
-   "kind": "Area guide",
-   "updated": "2026-12-24T12:57:24+00:00"
-  },
-  {
-   "path": "/location/northamptonshire/kettering",
-   "title": "Nurseries in Kettering, Northamptonshire",
-   "kind": "Area guide",
-   "updated": "2026-12-24T12:57:24+00:00"
-  },
-  {
-   "path": "/nursery/windermere-day-nursery-kettering",
-   "title": "Windermere Day Nursery (Kettering)",
-   "kind": "Nursery",
-   "updated": "2026-12-24T12:57:24+00:00"
+   "updated": "2026-12-25T10:11:30+00:00"
   },
   {
    "path": "/location/greater-london",
    "title": "Nurseries in Greater London",
    "kind": "Area guide",
-   "updated": "2026-12-24T12:55:38+00:00"
+   "updated": "2026-12-25T10:11:22+00:00"
   },
   {
    "path": "/location/greater-london/london",
    "title": "Nurseries in London, Greater London",
    "kind": "Area guide",
-   "updated": "2026-12-24T12:55:38+00:00"
+   "updated": "2026-12-25T10:11:22+00:00"
   },
   {
-   "path": "/nursery/woodberry-day-nursery",
-   "title": "Woodberry Day Nursery",
+   "path": "/nursery/tams-house",
+   "title": "Tam’s House",
    "kind": "Nursery",
-   "updated": "2026-12-24T12:55:38+00:00"
+   "updated": "2026-12-25T10:11:22+00:00"
   },
   {
-   "path": "/location/greater-london/orpington",
-   "title": "Nurseries in Orpington, Greater London",
-   "kind": "Area guide",
-   "updated": "2026-12-24T12:28:30+00:00"
-  },
-  {
-   "path": "/nursery/brinds-well-day-nursery",
-   "title": "Brinds Well Day Nursery",
+   "path": "/nursery/sunshine-pre-school",
+   "title": "Sunshine Pre-School",
    "kind": "Nursery",
-   "updated": "2026-12-24T12:28:30+00:00"
-  },
-  {
-   "path": "/location/greater-london/southall",
-   "title": "Nurseries in Southall, Greater London",
-   "kind": "Area guide",
-   "updated": "2026-12-24T12:27:17+00:00"
-  },
-  {
-   "path": "/nursery/nursery-on-the-green",
-   "title": "Nursery on the Green",
-   "kind": "Nursery",
-   "updated": "2026-12-24T12:27:17+00:00"
-  },
-  {
-   "path": "/location/greater-london/barnet",
-   "title": "Nurseries in Barnet, Greater London",
-   "kind": "Area guide",
-   "updated": "2026-12-24T12:24:22+00:00"
-  },
-  {
-   "path": "/nursery/woodlands-day-nursery-barnet",
-   "title": "Woodlands Day Nursery Barnet",
-   "kind": "Nursery",
-   "updated": "2026-12-24T12:24:22+00:00"
-  },
-  {
-   "path": "/location/buckinghamshire",
-   "title": "Nurseries in Buckinghamshire",
-   "kind": "Area guide",
-   "updated": "2026-12-24T11:44:48+00:00"
-  },
-  {
-   "path": "/location/buckinghamshire/buckingham",
-   "title": "Nurseries in Buckingham, Buckinghamshire",
-   "kind": "Area guide",
-   "updated": "2026-12-24T11:44:48+00:00"
-  },
-  {
-   "path": "/nursery/field-house-day-nursery",
-   "title": "Field House Day Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-24T11:44:48+00:00"
+   "updated": "2026-12-25T10:11:17+00:00"
   },
   {
    "path": "/location/hertfordshire",
    "title": "Nurseries in Hertfordshire",
    "kind": "Area guide",
-   "updated": "2026-12-24T11:38:31+00:00"
+   "updated": "2026-12-25T10:11:16+00:00"
   },
   {
-   "path": "/location/hertfordshire/hertford",
-   "title": "Nurseries in Hertford, Hertfordshire",
+   "path": "/location/hertfordshire/hatfield",
+   "title": "Nurseries in Hatfield, Hertfordshire",
    "kind": "Area guide",
-   "updated": "2026-12-24T11:38:31+00:00"
+   "updated": "2026-12-25T10:11:16+00:00"
   },
   {
-   "path": "/nursery/hertford-barns-day-nursery",
-   "title": "Hertford Barns Day Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-24T11:38:31+00:00"
-  },
-  {
-   "path": "/location/buckinghamshire/aylesbury",
-   "title": "Nurseries in Aylesbury, Buckinghamshire",
+   "path": "/location/lincolnshire",
+   "title": "Nurseries in Lincolnshire",
    "kind": "Area guide",
-   "updated": "2026-12-24T11:35:16+00:00"
+   "updated": "2026-12-25T10:11:11+00:00"
   },
   {
-   "path": "/nursery/berryfields-day-nursery",
-   "title": "Berryfields Day Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-24T11:35:16+00:00"
-  },
-  {
-   "path": "/nursery/grasshoppers-day-nursery-aylesbury",
-   "title": "Grasshoppers Day Nursery (Aylesbury)",
-   "kind": "Nursery",
-   "updated": "2026-12-24T11:33:52+00:00"
-  },
-  {
-   "path": "/nursery/willows-day-nursery",
-   "title": "Willows Day Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-24T11:23:52+00:00"
-  },
-  {
-   "path": "/nursery/cherry-trees-day-nursery",
-   "title": "Cherry Trees Day Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-24T11:22:22+00:00"
-  },
-  {
-   "path": "/location/west-midlands",
-   "title": "Nurseries in West Midlands",
+   "path": "/location/lincolnshire/lincoln",
+   "title": "Nurseries in Lincoln, Lincolnshire",
    "kind": "Area guide",
-   "updated": "2026-12-24T11:17:40+00:00"
+   "updated": "2026-12-25T10:11:11+00:00"
   },
   {
-   "path": "/location/west-midlands/birmingham",
-   "title": "Nurseries in Birmingham, West Midlands",
+   "path": "/nursery/sunflowers-nursery-school",
+   "title": "Sunflowers Nursery School",
+   "kind": "Nursery",
+   "updated": "2026-12-25T10:11:11+00:00"
+  },
+  {
+   "path": "/location/cambridgeshire",
+   "title": "Nurseries in Cambridgeshire",
    "kind": "Area guide",
-   "updated": "2026-12-24T11:17:40+00:00"
+   "updated": "2026-12-25T10:11:04+00:00"
   },
   {
-   "path": "/nursery/highfield-day-nursery",
-   "title": "Highfield Day Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-24T11:17:40+00:00"
-  },
-  {
-   "path": "/location/west-midlands/coventry",
-   "title": "Nurseries in Coventry, West Midlands",
+   "path": "/location/cambridgeshire/cambridge",
+   "title": "Nurseries in Cambridge, Cambridgeshire",
    "kind": "Area guide",
-   "updated": "2026-12-24T11:15:45+00:00"
+   "updated": "2026-12-25T10:11:04+00:00"
   },
   {
-   "path": "/nursery/westwood-day-nursery",
-   "title": "Westwood Day Nursery",
+   "path": "/nursery/stephen-perse-nurseries-madingley",
+   "title": "Stephen Perse Nurseries – Madingley",
    "kind": "Nursery",
-   "updated": "2026-12-24T11:15:45+00:00"
+   "updated": "2026-12-25T10:11:04+00:00"
   },
   {
-   "path": "/location/hampshire",
-   "title": "Nurseries in Hampshire",
+   "path": "/nursery/stephen-perse-nurseries-dame-bradburys",
+   "title": "Stephen Perse Nurseries – Dame Bradbury’s",
+   "kind": "Nursery",
+   "updated": "2026-12-25T10:11:02+00:00"
+  },
+  {
+   "path": "/location/essex",
+   "title": "Nurseries in Essex",
    "kind": "Area guide",
-   "updated": "2026-12-24T11:10:48+00:00"
+   "updated": "2026-12-25T10:11:01+00:00"
   },
   {
-   "path": "/location/hampshire/winchester",
-   "title": "Nurseries in Winchester, Hampshire",
+   "path": "/location/essex/saffron-walden",
+   "title": "Nurseries in Saffron Walden, Essex",
    "kind": "Area guide",
-   "updated": "2026-12-24T11:10:48+00:00"
+   "updated": "2026-12-25T10:11:01+00:00"
   },
   {
-   "path": "/nursery/maples-day-nursery",
-   "title": "Maples Day Nursery",
+   "path": "/nursery/stephen-perse-nurseries-salisbury-villas",
+   "title": "Stephen Perse Nurseries Salisbury Villas",
    "kind": "Nursery",
-   "updated": "2026-12-24T11:10:48+00:00"
+   "updated": "2026-12-25T10:10:59+00:00"
   },
   {
-   "path": "/nursery/west-downs-day-nursery",
-   "title": "West Downs Day Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-24T11:06:59+00:00"
-  },
-  {
-   "path": "/nursery/highbury-lodge-day-nursery",
-   "title": "Highbury Lodge Day Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-24T10:59:18+00:00"
-  },
-  {
-   "path": "/location/hertfordshire/hemel-hempstead",
-   "title": "Nurseries in Hemel Hempstead, Hertfordshire",
+   "path": "/location/oxfordshire",
+   "title": "Nurseries in Oxfordshire",
    "kind": "Area guide",
-   "updated": "2026-12-24T10:50:13+00:00"
+   "updated": "2026-12-25T10:10:51+00:00"
   },
   {
-   "path": "/nursery/lime-grove-day-nursery",
-   "title": "Lime Grove Day Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-24T10:50:13+00:00"
-  },
-  {
-   "path": "/nursery/river-view-day-nursery",
-   "title": "River View Day Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-24T10:43:36+00:00"
-  },
-  {
-   "path": "/location/buckinghamshire/milton-keynes",
-   "title": "Nurseries in Milton Keynes, Buckinghamshire",
+   "path": "/location/oxfordshire/faringdon",
+   "title": "Nurseries in Faringdon, Oxfordshire",
    "kind": "Area guide",
-   "updated": "2026-12-24T10:39:44+00:00"
+   "updated": "2026-12-25T10:10:51+00:00"
   },
   {
-   "path": "/nursery/hampstead-gate-day-nursery-pre-school",
-   "title": "Hampstead Gate Day Nursery & Pre-School",
+   "path": "/nursery/stanford-in-the-vale-pre-school",
+   "title": "Stanford in the Vale Pre-School",
    "kind": "Nursery",
-   "updated": "2026-12-24T10:39:44+00:00"
+   "updated": "2026-12-25T10:10:51+00:00"
   },
   {
-   "path": "/nursery/woodlands-day-nursery-milton-keynes",
-   "title": "Woodlands Day Nursery (Milton Keynes)",
+   "path": "/nursery/st-marys-nursery-camberley",
+   "title": "St Mary’s Nursery, Camberley",
    "kind": "Nursery",
-   "updated": "2026-12-24T10:36:04+00:00"
+   "updated": "2026-12-25T10:10:45+00:00"
+  },
+  {
+   "path": "/location/surrey",
+   "title": "Nurseries in Surrey",
+   "kind": "Area guide",
+   "updated": "2026-12-25T10:10:44+00:00"
+  },
+  {
+   "path": "/nursery/st-marks-pre-school",
+   "title": "St Mark’s Pre-School",
+   "kind": "Nursery",
+   "updated": "2026-12-25T10:10:34+00:00"
+  },
+  {
+   "path": "/location/merseyside",
+   "title": "Nurseries in Merseyside",
+   "kind": "Area guide",
+   "updated": "2026-12-25T10:10:33+00:00"
+  },
+  {
+   "path": "/nursery/st-marks-hall-nursery-school",
+   "title": "St Mark’s Hall Nursery School",
+   "kind": "Nursery",
+   "updated": "2026-12-25T10:10:25+00:00"
+  },
+  {
+   "path": "/location/west-yorkshire",
+   "title": "Nurseries in West Yorkshire",
+   "kind": "Area guide",
+   "updated": "2026-12-25T10:10:18+00:00"
+  },
+  {
+   "path": "/location/west-yorkshire/dewsbury",
+   "title": "Nurseries in Dewsbury, West Yorkshire",
+   "kind": "Area guide",
+   "updated": "2026-12-25T10:10:18+00:00"
+  },
+  {
+   "path": "/nursery/st-johns-under-5s-pre-school",
+   "title": "St John’s Under 5’s Pre-School",
+   "kind": "Nursery",
+   "updated": "2026-12-25T10:10:18+00:00"
+  },
+  {
+   "path": "/nursery/st-davids-hill-playgroup",
+   "title": "St David’s Hill Playgroup",
+   "kind": "Nursery",
+   "updated": "2026-12-25T10:10:10+00:00"
+  },
+  {
+   "path": "/location/devon",
+   "title": "Nurseries in Devon",
+   "kind": "Area guide",
+   "updated": "2026-12-25T10:10:09+00:00"
+  },
+  {
+   "path": "/location/devon/exeter",
+   "title": "Nurseries in Exeter, Devon",
+   "kind": "Area guide",
+   "updated": "2026-12-25T10:10:09+00:00"
+  },
+  {
+   "path": "/nursery/sparthfield-happy-day-nursery",
+   "title": "Sparthfield Happy Day Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-25T10:10:04+00:00"
+  },
+  {
+   "path": "/location/lancashire/accrington",
+   "title": "Nurseries in Accrington, Lancashire",
+   "kind": "Area guide",
+   "updated": "2026-12-25T10:10:03+00:00"
+  },
+  {
+   "path": "/nursery/southdown-nursery",
+   "title": "Southdown Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-25T10:09:58+00:00"
+  },
+  {
+   "path": "/location/west-sussex",
+   "title": "Nurseries in West Sussex",
+   "kind": "Area guide",
+   "updated": "2026-12-25T10:09:57+00:00"
+  },
+  {
+   "path": "/location/west-sussex/steyning",
+   "title": "Nurseries in Steyning, West Sussex",
+   "kind": "Area guide",
+   "updated": "2026-12-25T10:09:57+00:00"
+  },
+  {
+   "path": "/nursery/solid-rock-pre-school",
+   "title": "Solid Rock Pre-School",
+   "kind": "Nursery",
+   "updated": "2026-12-25T10:09:51+00:00"
+  },
+  {
+   "path": "/location/west-sussex/horsham",
+   "title": "Nurseries in Horsham, West Sussex",
+   "kind": "Area guide",
+   "updated": "2026-12-25T10:09:50+00:00"
+  },
+  {
+   "path": "/nursery/shepperton-preschool",
+   "title": "Shepperton Preschool",
+   "kind": "Nursery",
+   "updated": "2026-12-25T10:09:45+00:00"
+  },
+  {
+   "path": "/location/west-yorkshire/huddersfield",
+   "title": "Nurseries in Huddersfield, West Yorkshire",
+   "kind": "Area guide",
+   "updated": "2026-12-25T10:09:35+00:00"
+  },
+  {
+   "path": "/nursery/shepley-pre-school",
+   "title": "Shepley Pre-School",
+   "kind": "Nursery",
+   "updated": "2026-12-25T10:09:35+00:00"
+  },
+  {
+   "path": "/location/wiltshire",
+   "title": "Nurseries in Wiltshire",
+   "kind": "Area guide",
+   "updated": "2026-12-25T10:09:11+00:00"
+  },
+  {
+   "path": "/nursery/shaw-and-whitley-pre-school",
+   "title": "Shaw and Whitley Pre School",
+   "kind": "Nursery",
+   "updated": "2026-12-25T10:09:11+00:00"
+  },
+  {
+   "path": "/location/essex/basildon",
+   "title": "Nurseries in Basildon, Essex",
+   "kind": "Area guide",
+   "updated": "2026-12-25T10:09:01+00:00"
+  },
+  {
+   "path": "/nursery/serendipity-nursery",
+   "title": "Serendipity Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-25T10:09:01+00:00"
   }
  ]
 }

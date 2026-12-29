@@ -1,305 +1,305 @@
 {
- "updated": "2026-12-28T10:12:35+00:00",
+ "updated": "2026-12-29T10:17:12+00:00",
  "items": [
   {
-   "path": "/location/devon",
-   "title": "Nurseries in Devon",
+   "path": "/location/hertfordshire",
+   "title": "Nurseries in Hertfordshire",
    "kind": "Area guide",
-   "updated": "2026-12-28T10:12:35+00:00"
+   "updated": "2026-12-29T10:17:12+00:00"
   },
   {
-   "path": "/nursery/bow-bears-pre-school",
-   "title": "Bow Bears Pre-School",
+   "path": "/nursery/cocospreschool",
+   "title": "Cocospreschool",
    "kind": "Nursery",
-   "updated": "2026-12-28T10:12:35+00:00"
-  },
-  {
-   "path": "/nursery/bovan-creek",
-   "title": "Bovan Creek",
-   "kind": "Nursery",
-   "updated": "2026-12-28T10:12:28+00:00"
-  },
-  {
-   "path": "/location/kent",
-   "title": "Nurseries in Kent",
-   "kind": "Area guide",
-   "updated": "2026-12-28T10:12:27+00:00"
-  },
-  {
-   "path": "/location/kent/canterbury",
-   "title": "Nurseries in Canterbury, Kent",
-   "kind": "Area guide",
-   "updated": "2026-12-28T10:12:27+00:00"
-  },
-  {
-   "path": "/location/west-sussex",
-   "title": "Nurseries in West Sussex",
-   "kind": "Area guide",
-   "updated": "2026-12-28T10:12:21+00:00"
-  },
-  {
-   "path": "/location/west-sussex/lancing",
-   "title": "Nurseries in Lancing, West Sussex",
-   "kind": "Area guide",
-   "updated": "2026-12-28T10:12:21+00:00"
-  },
-  {
-   "path": "/nursery/boundstone-nursery-school",
-   "title": "Boundstone Nursery School",
-   "kind": "Nursery",
-   "updated": "2026-12-28T10:12:21+00:00"
-  },
-  {
-   "path": "/location/greater-london",
-   "title": "Nurseries in Greater London",
-   "kind": "Area guide",
-   "updated": "2026-12-28T10:12:15+00:00"
-  },
-  {
-   "path": "/location/greater-london/london",
-   "title": "Nurseries in London, Greater London",
-   "kind": "Area guide",
-   "updated": "2026-12-28T10:12:15+00:00"
-  },
-  {
-   "path": "/nursery/bouncy-bees-childcare",
-   "title": "Bouncy Bees Childcare",
-   "kind": "Nursery",
-   "updated": "2026-12-28T10:12:15+00:00"
-  },
-  {
-   "path": "/location/norfolk",
-   "title": "Nurseries in Norfolk",
-   "kind": "Area guide",
-   "updated": "2026-12-28T10:12:09+00:00"
-  },
-  {
-   "path": "/nursery/bouncing-beans-childrens-nursery",
-   "title": "Bouncing Beans Children’s Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-28T10:12:09+00:00"
-  },
-  {
-   "path": "/location/kent/maidstone",
-   "title": "Nurseries in Maidstone, Kent",
-   "kind": "Area guide",
-   "updated": "2026-12-28T10:12:01+00:00"
-  },
-  {
-   "path": "/nursery/boughton-monchelsea-playgroup-association",
-   "title": "Boughton Monchelsea Playgroup Association",
-   "kind": "Nursery",
-   "updated": "2026-12-28T10:12:01+00:00"
-  },
-  {
-   "path": "/nursery/bonitots",
-   "title": "Bonitots",
-   "kind": "Nursery",
-   "updated": "2026-12-28T10:11:56+00:00"
-  },
-  {
-   "path": "/location/west-sussex/haywards-heath",
-   "title": "Nurseries in Haywards Heath, West Sussex",
-   "kind": "Area guide",
-   "updated": "2026-12-28T10:11:50+00:00"
-  },
-  {
-   "path": "/nursery/bolney-under-fives-pre-school-group",
-   "title": "Bolney Under Fives Pre-School Group",
-   "kind": "Nursery",
-   "updated": "2026-12-28T10:11:50+00:00"
-  },
-  {
-   "path": "/location/shropshire",
-   "title": "Nurseries in Shropshire",
-   "kind": "Area guide",
-   "updated": "2026-12-28T10:11:45+00:00"
-  },
-  {
-   "path": "/location/shropshire/shrewsbury",
-   "title": "Nurseries in Shrewsbury, Shropshire",
-   "kind": "Area guide",
-   "updated": "2026-12-28T10:11:45+00:00"
-  },
-  {
-   "path": "/nursery/bojangles-nursery-west-midlands",
-   "title": "Bojangles Nursery (West Midlands)",
-   "kind": "Nursery",
-   "updated": "2026-12-28T10:11:45+00:00"
-  },
-  {
-   "path": "/nursery/bluebirds-day-nursery",
-   "title": "Bluebirds Day Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-28T10:11:39+00:00"
+   "updated": "2026-12-29T10:17:12+00:00"
   },
   {
    "path": "/location/essex",
    "title": "Nurseries in Essex",
    "kind": "Area guide",
-   "updated": "2026-12-28T10:11:38+00:00"
+   "updated": "2026-12-29T10:17:05+00:00"
   },
   {
-   "path": "/location/essex/grays",
-   "title": "Nurseries in Grays, Essex",
+   "path": "/location/essex/southend-on-sea",
+   "title": "Nurseries in Southend-on-Sea, Essex",
    "kind": "Area guide",
-   "updated": "2026-12-28T10:11:38+00:00"
+   "updated": "2026-12-29T10:17:05+00:00"
   },
   {
-   "path": "/location/warwickshire",
-   "title": "Nurseries in Warwickshire",
+   "path": "/nursery/cockleshell-nursery",
+   "title": "Cockleshell Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-29T10:17:05+00:00"
+  },
+  {
+   "path": "/nursery/coalway-early-years",
+   "title": "Coalway Early Years",
+   "kind": "Nursery",
+   "updated": "2026-12-29T10:17:00+00:00"
+  },
+  {
+   "path": "/location/gloucestershire",
+   "title": "Nurseries in Gloucestershire",
    "kind": "Area guide",
-   "updated": "2026-12-28T10:11:32+00:00"
+   "updated": "2026-12-29T10:16:59+00:00"
   },
   {
-   "path": "/location/warwickshire/rugby",
-   "title": "Nurseries in Rugby, Warwickshire",
+   "path": "/location/gloucestershire/coleford",
+   "title": "Nurseries in Coleford, Gloucestershire",
    "kind": "Area guide",
-   "updated": "2026-12-28T10:11:32+00:00"
+   "updated": "2026-12-29T10:16:59+00:00"
   },
   {
-   "path": "/nursery/blue-windmill",
-   "title": "Blue Windmill",
-   "kind": "Nursery",
-   "updated": "2026-12-28T10:11:32+00:00"
-  },
-  {
-   "path": "/nursery/blossoming-minds-daycare",
-   "title": "Blossoming Minds Daycare",
-   "kind": "Nursery",
-   "updated": "2026-12-28T10:11:26+00:00"
-  },
-  {
-   "path": "/nursery/blooming-years-nursery-pre-school-london-greater-london",
-   "title": "Blooming Years Nursery & Pre-school",
-   "kind": "Nursery",
-   "updated": "2026-12-28T10:11:20+00:00"
-  },
-  {
-   "path": "/location/greater-london/croydon",
-   "title": "Nurseries in Croydon, Greater London",
+   "path": "/location/devon",
+   "title": "Nurseries in Devon",
    "kind": "Area guide",
-   "updated": "2026-12-28T10:11:17+00:00"
+   "updated": "2026-12-29T10:16:54+00:00"
   },
   {
-   "path": "/nursery/blooming-years-nursery-pre-school-croydon",
-   "title": "Blooming Years Nursery & Pre-school",
-   "kind": "Nursery",
-   "updated": "2026-12-28T10:11:17+00:00"
-  },
-  {
-   "path": "/nursery/blooming-years-nursery-pre-school-london",
-   "title": "Blooming Years Nursery & Pre-School",
-   "kind": "Nursery",
-   "updated": "2026-12-28T10:11:12+00:00"
-  },
-  {
-   "path": "/nursery/blooming-years-nursery-pre-school",
-   "title": "Blooming Years Nursery & Pre-School",
-   "kind": "Nursery",
-   "updated": "2026-12-28T10:11:10+00:00"
-  },
-  {
-   "path": "/nursery/blooming-years-nursery-schools-london",
-   "title": "Blooming Years Nursery Schools",
-   "kind": "Nursery",
-   "updated": "2026-12-28T10:11:07+00:00"
-  },
-  {
-   "path": "/nursery/blooming-years-nursery-schools",
-   "title": "Blooming Years Nursery Schools",
-   "kind": "Nursery",
-   "updated": "2026-12-28T10:11:05+00:00"
-  },
-  {
-   "path": "/location/west-sussex/chichester",
-   "title": "Nurseries in Chichester, West Sussex",
+   "path": "/location/devon/exeter",
+   "title": "Nurseries in Exeter, Devon",
    "kind": "Area guide",
-   "updated": "2026-12-28T10:10:57+00:00"
+   "updated": "2026-12-29T10:16:54+00:00"
   },
   {
-   "path": "/nursery/birdham-pre-school",
-   "title": "Birdham Pre-school",
+   "path": "/nursery/clyst-valley-pre-school",
+   "title": "Clyst Valley Pre-School",
    "kind": "Nursery",
-   "updated": "2026-12-28T10:10:57+00:00"
+   "updated": "2026-12-29T10:16:54+00:00"
   },
   {
-   "path": "/location/leicestershire",
-   "title": "Nurseries in Leicestershire",
+   "path": "/nursery/clowns-day-nursery",
+   "title": "Clowns Day Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-29T10:16:48+00:00"
+  },
+  {
+   "path": "/location/derbyshire",
+   "title": "Nurseries in Derbyshire",
    "kind": "Area guide",
-   "updated": "2026-12-28T10:10:50+00:00"
+   "updated": "2026-12-29T10:16:47+00:00"
   },
   {
-   "path": "/location/leicestershire/ashby-de-la-zouch",
-   "title": "Nurseries in Ashby-de-la-Zouch, Leicestershire",
+   "path": "/location/derbyshire/ripley",
+   "title": "Nurseries in Ripley, Derbyshire",
    "kind": "Area guide",
-   "updated": "2026-12-28T10:10:50+00:00"
+   "updated": "2026-12-29T10:16:47+00:00"
   },
   {
-   "path": "/nursery/bilingual-day-nursery-ashby",
-   "title": "Bilingual Day Nursery Ashby",
-   "kind": "Nursery",
-   "updated": "2026-12-28T10:10:50+00:00"
-  },
-  {
-   "path": "/nursery/little-treasures-day-nursery-skegness",
-   "title": "Little Treasures Day Nursery (Skegness)",
-   "kind": "Nursery",
-   "updated": "2026-12-28T10:10:29+00:00"
-  },
-  {
-   "path": "/location/lincolnshire",
-   "title": "Nurseries in Lincolnshire",
+   "path": "/location/wiltshire",
+   "title": "Nurseries in Wiltshire",
    "kind": "Area guide",
-   "updated": "2026-12-28T10:10:28+00:00"
+   "updated": "2026-12-29T10:16:42+00:00"
   },
   {
-   "path": "/location/lincolnshire/skegness",
-   "title": "Nurseries in Skegness, Lincolnshire",
+   "path": "/location/wiltshire/swindon",
+   "title": "Nurseries in Swindon, Wiltshire",
    "kind": "Area guide",
-   "updated": "2026-12-28T10:10:28+00:00"
+   "updated": "2026-12-29T10:16:42+00:00"
   },
   {
-   "path": "/nursery/big-adventures-childcare",
-   "title": "Big Adventures Childcare",
+   "path": "/nursery/clifton-street-pre-school",
+   "title": "Clifton Street Pre School",
    "kind": "Nursery",
-   "updated": "2026-12-28T10:10:27+00:00"
+   "updated": "2026-12-29T10:16:42+00:00"
   },
   {
-   "path": "/location/west-sussex/crawley",
-   "title": "Nurseries in Crawley, West Sussex",
+   "path": "/location/suffolk",
+   "title": "Nurseries in Suffolk",
    "kind": "Area guide",
-   "updated": "2026-12-28T10:10:17+00:00"
+   "updated": "2026-12-29T10:16:37+00:00"
   },
   {
-   "path": "/nursery/bewbush-community-nursery",
-   "title": "Bewbush Community Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-28T10:10:17+00:00"
-  },
-  {
-   "path": "/nursery/berrynarbor-pre-school",
-   "title": "Berrynarbor Pre-School",
-   "kind": "Nursery",
-   "updated": "2026-12-28T10:10:11+00:00"
-  },
-  {
-   "path": "/location/devon/ilfracombe",
-   "title": "Nurseries in Ilfracombe, Devon",
+   "path": "/location/suffolk/ipswich",
+   "title": "Nurseries in Ipswich, Suffolk",
    "kind": "Area guide",
-   "updated": "2026-12-28T10:10:10+00:00"
+   "updated": "2026-12-29T10:16:37+00:00"
   },
   {
-   "path": "/nursery/berry-brow-pre-school-playgroup",
-   "title": "Berry Brow Pre-School Playgroup",
+   "path": "/nursery/claydon-pre-school",
+   "title": "Claydon Pre-School",
    "kind": "Nursery",
-   "updated": "2026-12-28T10:10:06+00:00"
+   "updated": "2026-12-29T10:16:37+00:00"
+  },
+  {
+   "path": "/location/northamptonshire",
+   "title": "Nurseries in Northamptonshire",
+   "kind": "Area guide",
+   "updated": "2026-12-29T10:16:31+00:00"
+  },
+  {
+   "path": "/location/northamptonshire/northampton",
+   "title": "Nurseries in Northampton, Northamptonshire",
+   "kind": "Area guide",
+   "updated": "2026-12-29T10:16:31+00:00"
+  },
+  {
+   "path": "/nursery/claremont-day-nursery",
+   "title": "Claremont Day Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-29T10:16:31+00:00"
+  },
+  {
+   "path": "/location/suffolk/sudbury",
+   "title": "Nurseries in Sudbury, Suffolk",
+   "kind": "Area guide",
+   "updated": "2026-12-29T10:16:24+00:00"
+  },
+  {
+   "path": "/nursery/clare-bears-community-pre-school",
+   "title": "Clare Bears Community Pre-School",
+   "kind": "Nursery",
+   "updated": "2026-12-29T10:16:24+00:00"
+  },
+  {
+   "path": "/location/oxfordshire",
+   "title": "Nurseries in Oxfordshire",
+   "kind": "Area guide",
+   "updated": "2026-12-29T10:16:18+00:00"
+  },
+  {
+   "path": "/location/oxfordshire/carterton",
+   "title": "Nurseries in Carterton, Oxfordshire",
+   "kind": "Area guide",
+   "updated": "2026-12-29T10:16:18+00:00"
+  },
+  {
+   "path": "/nursery/clanfield-pre-school",
+   "title": "Clanfield Pre-School",
+   "kind": "Nursery",
+   "updated": "2026-12-29T10:16:18+00:00"
+  },
+  {
+   "path": "/location/greater-london",
+   "title": "Nurseries in Greater London",
+   "kind": "Area guide",
+   "updated": "2026-12-29T10:16:12+00:00"
+  },
+  {
+   "path": "/location/greater-london/london",
+   "title": "Nurseries in London, Greater London",
+   "kind": "Area guide",
+   "updated": "2026-12-29T10:16:12+00:00"
+  },
+  {
+   "path": "/nursery/claire-bears",
+   "title": "Claire Bears",
+   "kind": "Nursery",
+   "updated": "2026-12-29T10:16:12+00:00"
+  },
+  {
+   "path": "/location/gloucestershire/cirencester",
+   "title": "Nurseries in Cirencester, Gloucestershire",
+   "kind": "Area guide",
+   "updated": "2026-12-29T10:16:05+00:00"
+  },
+  {
+   "path": "/nursery/cirencester-opportunity-group",
+   "title": "Cirencester Opportunity Group",
+   "kind": "Nursery",
+   "updated": "2026-12-29T10:16:05+00:00"
   },
   {
    "path": "/location/west-yorkshire",
    "title": "Nurseries in West Yorkshire",
    "kind": "Area guide",
-   "updated": "2026-12-28T10:10:05+00:00"
+   "updated": "2026-12-29T10:15:59+00:00"
+  },
+  {
+   "path": "/location/west-yorkshire/dewsbury",
+   "title": "Nurseries in Dewsbury, West Yorkshire",
+   "kind": "Area guide",
+   "updated": "2026-12-29T10:15:59+00:00"
+  },
+  {
+   "path": "/nursery/chuckles-private-day-nursery",
+   "title": "Chuckles Private Day Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-29T10:15:59+00:00"
+  },
+  {
+   "path": "/location/bristol",
+   "title": "Nurseries in Bristol",
+   "kind": "Area guide",
+   "updated": "2026-12-29T10:15:53+00:00"
+  },
+  {
+   "path": "/location/bristol/bristol-bristol",
+   "title": "Nurseries in Bristol, Bristol",
+   "kind": "Area guide",
+   "updated": "2026-12-29T10:15:53+00:00"
+  },
+  {
+   "path": "/nursery/chipping-sodbury-pre-school",
+   "title": "Chipping Sodbury Pre-School",
+   "kind": "Nursery",
+   "updated": "2026-12-29T10:15:53+00:00"
+  },
+  {
+   "path": "/nursery/childrens-place-spring-cottage",
+   "title": "Children’s Place Spring Cottage",
+   "kind": "Nursery",
+   "updated": "2026-12-29T10:15:48+00:00"
+  },
+  {
+   "path": "/location/west-yorkshire/huddersfield",
+   "title": "Nurseries in Huddersfield, West Yorkshire",
+   "kind": "Area guide",
+   "updated": "2026-12-29T10:15:47+00:00"
+  },
+  {
+   "path": "/nursery/childrens-place-dewsbury",
+   "title": "Children’s Place Dewsbury",
+   "kind": "Nursery",
+   "updated": "2026-12-29T10:15:43+00:00"
+  },
+  {
+   "path": "/location/nottinghamshire",
+   "title": "Nurseries in Nottinghamshire",
+   "kind": "Area guide",
+   "updated": "2026-12-29T10:15:37+00:00"
+  },
+  {
+   "path": "/nursery/childrens-house-southwell",
+   "title": "Children’s House Southwell",
+   "kind": "Nursery",
+   "updated": "2026-12-29T10:15:37+00:00"
+  },
+  {
+   "path": "/location/west-yorkshire/halifax",
+   "title": "Nurseries in Halifax, West Yorkshire",
+   "kind": "Area guide",
+   "updated": "2026-12-29T10:15:29+00:00"
+  },
+  {
+   "path": "/nursery/childrens-corner-preschool",
+   "title": "Children’s Corner Preschool",
+   "kind": "Nursery",
+   "updated": "2026-12-29T10:15:29+00:00"
+  },
+  {
+   "path": "/location/norfolk",
+   "title": "Nurseries in Norfolk",
+   "kind": "Area guide",
+   "updated": "2026-12-29T10:15:23+00:00"
+  },
+  {
+   "path": "/location/norfolk/norwich",
+   "title": "Nurseries in Norwich, Norfolk",
+   "kind": "Area guide",
+   "updated": "2026-12-29T10:15:23+00:00"
+  },
+  {
+   "path": "/nursery/childerwood-nursery",
+   "title": "Childerwood Nursery",
+   "kind": "Nursery",
+   "updated": "2026-12-29T10:15:23+00:00"
+  },
+  {
+   "path": "/location/surrey",
+   "title": "Nurseries in Surrey",
+   "kind": "Area guide",
+   "updated": "2026-12-29T10:15:17+00:00"
   }
  ]
 }

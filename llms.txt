@@ -1,6 +1,6 @@
 # Toddle
 
-> Toddle (toddlekids.com) is a free UK nursery finder. Parents search by town, county or postcode to find and compare 2,622 day nurseries, pre-schools and nursery schools across 46 counties in England, then contact a nursery directly. It costs parents nothing.
+> Toddle (toddlekids.com) is a free UK nursery finder. Parents search by town, county or postcode to find and compare 2,722 day nurseries, pre-schools and nursery schools across 46 counties in England, then contact a nursery directly. It costs parents nothing.
 
 Each nursery page shows, where the nursery has provided it:
 - The latest Ofsted rating, with the sub-grades and a link to the full Ofsted report
@@ -23,96 +23,98 @@ Nurseries list on Toddle for free, and every parent enquiry is passed to the nur
 
 ## Nurseries by county
 
-- [Nurseries in Greater London](https://toddlekids.com/location/greater-london): 538 nurseries
-- [Nurseries in Essex](https://toddlekids.com/location/essex): 148 nurseries
-- [Nurseries in Greater Manchester](https://toddlekids.com/location/greater-manchester): 123 nurseries
-- [Nurseries in Devon](https://toddlekids.com/location/devon): 96 nurseries
-- [Nurseries in Buckinghamshire](https://toddlekids.com/location/buckinghamshire): 91 nurseries
-- [Nurseries in Hampshire](https://toddlekids.com/location/hampshire): 88 nurseries
+- [Nurseries in Greater London](https://toddlekids.com/location/greater-london): 557 nurseries
+- [Nurseries in Essex](https://toddlekids.com/location/essex): 150 nurseries
+- [Nurseries in Greater Manchester](https://toddlekids.com/location/greater-manchester): 126 nurseries
+- [Nurseries in Devon](https://toddlekids.com/location/devon): 99 nurseries
+- [Nurseries in Hampshire](https://toddlekids.com/location/hampshire): 94 nurseries
+- [Nurseries in Buckinghamshire](https://toddlekids.com/location/buckinghamshire): 92 nurseries
 - [Nurseries in Cambridgeshire](https://toddlekids.com/location/cambridgeshire): 82 nurseries
-- [Nurseries in Cheshire](https://toddlekids.com/location/cheshire): 77 nurseries
-- [Nurseries in Berkshire](https://toddlekids.com/location/berkshire): 75 nurseries
-- [Nurseries in Derbyshire](https://toddlekids.com/location/derbyshire): 65 nurseries
-- [Nurseries in East Sussex](https://toddlekids.com/location/east-sussex): 63 nurseries
-- [Nurseries in Gloucestershire](https://toddlekids.com/location/gloucestershire): 63 nurseries
-- [Nurseries in Dorset](https://toddlekids.com/location/dorset): 62 nurseries
-- [Nurseries in West Yorkshire](https://toddlekids.com/location/west-yorkshire): 61 nurseries
-- [Nurseries in West Sussex](https://toddlekids.com/location/west-sussex): 60 nurseries
-- [Nurseries in Hertfordshire](https://toddlekids.com/location/hertfordshire): 57 nurseries
+- [Nurseries in Cheshire](https://toddlekids.com/location/cheshire): 79 nurseries
+- [Nurseries in Berkshire](https://toddlekids.com/location/berkshire): 78 nurseries
+- [Nurseries in West Sussex](https://toddlekids.com/location/west-sussex): 71 nurseries
+- [Nurseries in Derbyshire](https://toddlekids.com/location/derbyshire): 67 nurseries
+- [Nurseries in East Sussex](https://toddlekids.com/location/east-sussex): 66 nurseries
+- [Nurseries in West Yorkshire](https://toddlekids.com/location/west-yorkshire): 65 nurseries
+- [Nurseries in Gloucestershire](https://toddlekids.com/location/gloucestershire): 64 nurseries
+- [Nurseries in Dorset](https://toddlekids.com/location/dorset): 63 nurseries
+- [Nurseries in Hertfordshire](https://toddlekids.com/location/hertfordshire): 60 nurseries
 - [Nurseries in Cornwall](https://toddlekids.com/location/cornwall): 56 nurseries
 - [Nurseries in Bedfordshire](https://toddlekids.com/location/bedfordshire): 55 nurseries
-- [Nurseries in West Midlands](https://toddlekids.com/location/west-midlands): 46 nurseries
-- [Nurseries in Bristol](https://toddlekids.com/location/bristol): 44 nurseries
-- [Nurseries in Lincolnshire](https://toddlekids.com/location/lincolnshire): 44 nurseries
-- [Nurseries in Oxfordshire](https://toddlekids.com/location/oxfordshire): 43 nurseries
-- [Nurseries in Kent](https://toddlekids.com/location/kent): 40 nurseries
-- [Nurseries in Somerset](https://toddlekids.com/location/somerset): 40 nurseries
-- [Nurseries in Surrey](https://toddlekids.com/location/surrey): 40 nurseries
+- [Nurseries in West Midlands](https://toddlekids.com/location/west-midlands): 51 nurseries
+- [Nurseries in Oxfordshire](https://toddlekids.com/location/oxfordshire): 47 nurseries
+- [Nurseries in Bristol](https://toddlekids.com/location/bristol): 46 nurseries
+- [Nurseries in Lincolnshire](https://toddlekids.com/location/lincolnshire): 45 nurseries
+- [Nurseries in Kent](https://toddlekids.com/location/kent): 43 nurseries
+- [Nurseries in Somerset](https://toddlekids.com/location/somerset): 41 nurseries
+- [Nurseries in Surrey](https://toddlekids.com/location/surrey): 41 nurseries
 - [Nurseries in Durham](https://toddlekids.com/location/durham): 39 nurseries
-- [Nurseries in Suffolk](https://toddlekids.com/location/suffolk): 37 nurseries
+- [Nurseries in Nottinghamshire](https://toddlekids.com/location/nottinghamshire): 39 nurseries
+- [Nurseries in Leicestershire](https://toddlekids.com/location/leicestershire): 38 nurseries
+- [Nurseries in Suffolk](https://toddlekids.com/location/suffolk): 38 nurseries
 - [Nurseries in East Riding of Yorkshire](https://toddlekids.com/location/east-riding-of-yorkshire): 36 nurseries
-- [Nurseries in Leicestershire](https://toddlekids.com/location/leicestershire): 36 nurseries
 - [Nurseries in Northamptonshire](https://toddlekids.com/location/northamptonshire): 36 nurseries
-- [Nurseries in Nottinghamshire](https://toddlekids.com/location/nottinghamshire): 36 nurseries
+- [Nurseries in Lancashire](https://toddlekids.com/location/lancashire): 29 nurseries
+- [Nurseries in Warwickshire](https://toddlekids.com/location/warwickshire): 27 nurseries
 - [Nurseries in Tyne and Wear](https://toddlekids.com/location/tyne-and-wear): 26 nurseries
-- [Nurseries in Warwickshire](https://toddlekids.com/location/warwickshire): 26 nurseries
-- [Nurseries in Lancashire](https://toddlekids.com/location/lancashire): 25 nurseries
+- [Nurseries in Norfolk](https://toddlekids.com/location/norfolk): 21 nurseries
 - [Nurseries in Cumbria](https://toddlekids.com/location/cumbria): 20 nurseries
-- [Nurseries in Norfolk](https://toddlekids.com/location/norfolk): 20 nurseries
-- [Nurseries in North Yorkshire](https://toddlekids.com/location/north-yorkshire): 19 nurseries
-- [Nurseries in South Yorkshire](https://toddlekids.com/location/south-yorkshire): 19 nurseries
-- [Nurseries in Shropshire](https://toddlekids.com/location/shropshire): 18 nurseries
-- [Nurseries in Merseyside](https://toddlekids.com/location/merseyside): 16 nurseries
+- [Nurseries in North Yorkshire](https://toddlekids.com/location/north-yorkshire): 20 nurseries
+- [Nurseries in Shropshire](https://toddlekids.com/location/shropshire): 20 nurseries
+- [Nurseries in South Yorkshire](https://toddlekids.com/location/south-yorkshire): 20 nurseries
+- [Nurseries in Merseyside](https://toddlekids.com/location/merseyside): 17 nurseries
 - [Nurseries in Staffordshire](https://toddlekids.com/location/staffordshire): 16 nurseries
 - [Nurseries in Worcestershire](https://toddlekids.com/location/worcestershire): 15 nurseries
+- [Nurseries in Wiltshire](https://toddlekids.com/location/wiltshire): 12 nurseries
 - [Nurseries in Herefordshire](https://toddlekids.com/location/herefordshire): 10 nurseries
-- [Nurseries in Wiltshire](https://toddlekids.com/location/wiltshire): 10 nurseries
 - [Nurseries in Isle of Wight](https://toddlekids.com/location/isle-of-wight): 9 nurseries
 - [Nurseries in Northumberland](https://toddlekids.com/location/northumberland): 7 nurseries
 
 ## Most-listed towns
 
-- [Nurseries in London, Greater London](https://toddlekids.com/location/greater-london/london): 308 nurseries
+- [Nurseries in London, Greater London](https://toddlekids.com/location/greater-london/london): 320 nurseries
+- [Nurseries in Huddersfield, West Yorkshire](https://toddlekids.com/location/west-yorkshire/huddersfield): 27 nurseries
 - [Nurseries in Wigan, Greater Manchester](https://toddlekids.com/location/greater-manchester/wigan): 27 nurseries
-- [Nurseries in Huddersfield, West Yorkshire](https://toddlekids.com/location/west-yorkshire/huddersfield): 25 nurseries
+- [Nurseries in Nottingham, Nottinghamshire](https://toddlekids.com/location/nottinghamshire/nottingham): 23 nurseries
 - [Nurseries in Rochdale, Greater Manchester](https://toddlekids.com/location/greater-manchester/rochdale): 23 nurseries
-- [Nurseries in Nottingham, Nottinghamshire](https://toddlekids.com/location/nottinghamshire/nottingham): 21 nurseries
+- [Nurseries in Manchester, Greater Manchester](https://toddlekids.com/location/greater-manchester/manchester): 21 nurseries
+- [Nurseries in Exeter, Devon](https://toddlekids.com/location/devon/exeter): 20 nurseries
 - [Nurseries in Milton Keynes, Buckinghamshire](https://toddlekids.com/location/buckinghamshire/milton-keynes): 20 nurseries
-- [Nurseries in Manchester, Greater Manchester](https://toddlekids.com/location/greater-manchester/manchester): 19 nurseries
-- [Nurseries in Exeter, Devon](https://toddlekids.com/location/devon/exeter): 18 nurseries
+- [Nurseries in Norwich, Norfolk](https://toddlekids.com/location/norfolk/norwich): 17 nurseries
+- [Nurseries in High Wycombe, Buckinghamshire](https://toddlekids.com/location/buckinghamshire/high-wycombe): 16 nurseries
 - [Nurseries in Huntingdon, Cambridgeshire](https://toddlekids.com/location/cambridgeshire/huntingdon): 16 nurseries
-- [Nurseries in Norwich, Norfolk](https://toddlekids.com/location/norfolk/norwich): 16 nurseries
+- [Nurseries in Birmingham, West Midlands](https://toddlekids.com/location/west-midlands/birmingham): 15 nurseries
 - [Nurseries in Ely, Cambridgeshire](https://toddlekids.com/location/cambridgeshire/ely): 15 nurseries
-- [Nurseries in High Wycombe, Buckinghamshire](https://toddlekids.com/location/buckinghamshire/high-wycombe): 15 nurseries
 - [Nurseries in Northampton, Northamptonshire](https://toddlekids.com/location/northamptonshire/northampton): 15 nurseries
+- [Nurseries in Reading, Berkshire](https://toddlekids.com/location/berkshire/reading): 15 nurseries
 - [Nurseries in Slough, Berkshire](https://toddlekids.com/location/berkshire/slough): 15 nurseries
 - [Nurseries in Basildon, Essex](https://toddlekids.com/location/essex/basildon): 13 nurseries
-- [Nurseries in Birmingham, West Midlands](https://toddlekids.com/location/west-midlands/birmingham): 13 nurseries
 - [Nurseries in Cheltenham, Gloucestershire](https://toddlekids.com/location/gloucestershire/cheltenham): 13 nurseries
 - [Nurseries in Braintree, Essex](https://toddlekids.com/location/essex/braintree): 12 nurseries
 - [Nurseries in Brentwood, Essex](https://toddlekids.com/location/essex/brentwood): 12 nurseries
 - [Nurseries in Clacton-on-Sea, Essex](https://toddlekids.com/location/essex/clacton-on-sea): 12 nurseries
 - [Nurseries in Haywards Heath, West Sussex](https://toddlekids.com/location/west-sussex/haywards-heath): 12 nurseries
 - [Nurseries in Northwich, Cheshire](https://toddlekids.com/location/cheshire/northwich): 12 nurseries
-- [Nurseries in Reading, Berkshire](https://toddlekids.com/location/berkshire/reading): 12 nurseries
 - [Nurseries in Saffron Walden, Essex](https://toddlekids.com/location/essex/saffron-walden): 12 nurseries
+- [Nurseries in Bristol, Bristol](https://toddlekids.com/location/bristol/bristol-bristol): 11 nurseries
 - [Nurseries in Cambridge, Cambridgeshire](https://toddlekids.com/location/cambridgeshire/cambridge): 11 nurseries
+- [Nurseries in Coventry, West Midlands](https://toddlekids.com/location/west-midlands/coventry): 11 nurseries
 - [Nurseries in Helston, Cornwall](https://toddlekids.com/location/cornwall/helston): 11 nurseries
 - [Nurseries in Oxford, Oxfordshire](https://toddlekids.com/location/oxfordshire/oxford): 11 nurseries
 - [Nurseries in Plymouth, Devon](https://toddlekids.com/location/devon/plymouth): 11 nurseries
-- [Nurseries in Thatcham, Berkshire](https://toddlekids.com/location/berkshire/thatcham): 11 nurseries
-- [Nurseries in Wokingham, Berkshire](https://toddlekids.com/location/berkshire/wokingham): 11 nurseries
 
 ## Guides for parents
 
-- [Tax Free Childcare (2026): How It Works, Who Qualifies and How to Sign In](https://toddlekids.com/blog/tax-free-childcare): Tax free childcare explained for 2026: how the £2 top-up works with worked examples, who is eligible and the earnings rules, how to apply, signing in and reconfirming every 3 months, using it with 30 funded hours, and how it compares with Universal Credit childcare and vouchers.
+- [Ofsted Ratings Explained for Parents (2026): New Nursery Report Cards and Grades](https://toddlekids.com/blog/ofsted-ratings): Ofsted ratings explained for 2026: the five new report card grades, the six areas inspectors look at, what old Outstanding and Good results still mean, how common each grade is, how to check a nursery or childminder, and what changes in 2027.
+- [Childminder vs Nursery: Which Is Right for Your Child? (UK Guide 2026)](https://toddlekids.com/blog/childminder-vs-nursery): Childminder or nursery? A side-by-side comparison with 2026 costs, the legal ratios, Ofsted inspection, funded hours and Tax-Free Childcare, pros and cons, which suits babies, toddlers and preschoolers, and the questions to ask before you choose.
+- [How to Choose a Nursery: A Step-by-Step Guide for UK Parents (2026)](https://toddlekids.com/blog/what-sets-top-nurseries-apart-a-parents-guide): Seven steps to choosing a nursery: reading the new Ofsted report cards, the EYFS staff ratios, what to look for on a visit, questions to ask and a checklist.
 - [EYFS Explained for Parents (2026): Areas of Learning, Checks and Ratios](https://toddlekids.com/blog/eyfs): The EYFS explained for parents in 2026: the 7 areas of learning, early learning goals and the EYFS Profile, the 2 year check, your child's key person, staff ratios, the new rules from September 2026 and what to ask a nursery.
+- [Tax Free Childcare (2026): How It Works, Who Qualifies and How to Sign In](https://toddlekids.com/blog/tax-free-childcare): Tax free childcare explained for 2026: how the £2 top-up works with worked examples, who is eligible and the earnings rules, how to apply, signing in and reconfirming every 3 months, using it with 30 funded hours, and how it compares with Universal Credit childcare and vouchers.
 - [What Is a Childminder? A Parents' Guide to Childminders (2026)](https://toddlekids.com/blog/what-is-a-childminder): Childminders explained for 2026: what they do and how a day works, how many children they can look after, Ofsted registration and checks, what they cost compared with a nursery, funded hours, and how to find and check one near you.
 - [15 Hours Free Childcare (2026): Who Qualifies, When It Starts and How to Apply](https://toddlekids.com/blog/15-hours-free-childcare): 15 hours free childcare explained for 2026: the three ways to get it, who qualifies for 2 year olds, when the hours start, how to apply, what nurseries can still charge, stretching the hours and using them with Tax-Free Childcare.
 - [30 Hours Free Childcare (2026): Who Qualifies, How to Apply and What You Still Pay](https://toddlekids.com/blog/30-hours-free-childcare): 30 hours free childcare explained for 2026: who is eligible and the earnings rules, when the hours start and the deadlines, how to apply and keep your code, the grace period, how the hours work at nursery, real costs with 30 funded hours, 2 and 3 year olds, England vs Wales, and Tax-Free Childcare.
 - [Free Childcare in England (2026): 15 and 30 Funded Hours Explained](https://toddlekids.com/blog/free-childcare): Free childcare in England explained for 2026: who gets 15 or 30 funded hours by age, the working parent earnings rules and £100,000 limit, 2 year old help, deadlines and childcare codes, stretched funding, extra costs nurseries can charge, Tax-Free Childcare, Universal Credit and the offers in Scotland, Wales and Northern Ireland.
 - [What Age Is Nursery? When Babies and Children Start in the UK (2026 Guide)](https://toddlekids.com/blog/what-age-is-nursery): What age nursery is for in the UK: the ages each type of nursery takes, the best age to start, what starting looks like at each age, funded hours by age, when to register and join a waiting list, school starting age, and settling in.
-- [Childminder vs Nursery: Which Is Right for Your Child? (UK Guide 2026)](https://toddlekids.com/blog/childminder-vs-nursery): Childminder or nursery? A side-by-side comparison with 2026 costs, the legal ratios, Ofsted inspection, funded hours and Tax-Free Childcare, pros and cons, which suits babies, toddlers and preschoolers, and the questions to ask before you choose.
 - [How Much Does Nursery Cost in the UK? 2026 Prices and Help With Fees](https://toddlekids.com/blog/how-much-does-nursery-actually-cost-a-parents-guide): Average nursery prices per day, week and month in 2026, fees by region, extra charges, and how 30 funded hours and Tax-Free Childcare cut the bill.
 - [Bilingual Nursery Guide for UK Parents: How They Work, Benefits and Fees (2026)](https://toddlekids.com/blog/bilingual-nurseries-raising-little-linguists): How bilingual nurseries split two languages, the EYFS rules they follow, what research says about raising a bilingual child, and fees in London.
 - [What Is the Reggio Emilia Approach? A Parent's Guide to Reggio-Inspired Nurseries (2026)](https://toddlekids.com/blog/reggio-emilia-approach): What the Reggio Emilia approach is, Loris Malaguzzi and its history, the main principles and the hundred languages, what a Reggio-inspired nursery looks like, how it fits the EYFS, Reggio vs Montessori, the research and how to find a nursery.
@@ -120,7 +122,6 @@ Nurseries list on Toddle for free, and every parent enquiry is passed to the nur
 - [What Is the Curiosity Approach? A Parent's Guide to Nurseries That Use It (2026)](https://toddlekids.com/blog/unleashing-little-explorers-the-magic-of-the-curiosity-approach): What the Curiosity Approach is, what a nursery using it looks like, how it fits the EYFS, what accreditation means, ideas to try at home and how to find a nursery.
 - [What Is Steiner Education? A Parent's Guide to Steiner Nurseries and Kindergartens (2026)](https://toddlekids.com/blog/steiner-nurseries-nurturing-little-imaginations): How Steiner (Waldorf) kindergartens work, a typical day, reading at seven, EYFS exemptions, fees and how to find a Steiner nursery in the UK.
 - [What Is the Froebel Approach? A Parent's Guide to Froebelian Nurseries (2026)](https://toddlekids.com/blog/froebelian-nurseries-nurturing-little-explorers): Froebel's 8 principles, his Gifts and Occupations, how the Froebel approach compares with Montessori, and how to find a Froebelian nursery in the UK.
-- [How to Choose a Nursery: A Step-by-Step Guide for UK Parents (2026)](https://toddlekids.com/blog/what-sets-top-nurseries-apart-a-parents-guide): Seven steps to choosing a nursery: reading the new Ofsted report cards, the EYFS staff ratios, what to look for on a visit, questions to ask and a checklist.
 
 ## Optional
 

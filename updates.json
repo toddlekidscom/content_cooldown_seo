@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-30T10:16:53+00:00",
+ "updated": "2026-12-31",
  "items": [
+  {
+   "path": "/blog/childcare-costs",
+   "title": "Childcare Costs in the UK (2026): Nursery, Childminder, Nanny and Au Pair Prices Compared",
+   "kind": "Parent guide",
+   "updated": "2026-12-31"
+  },
+  {
+   "path": "/blog/childminder-vs-nursery",
+   "title": "Childminder vs Nursery: Which Is Right for Your Child? (UK Guide 2026)",
+   "kind": "Parent guide",
+   "updated": "2026-12-31"
+  },
+  {
+   "path": "/blog/free-childcare",
+   "title": "Free Childcare in England (2026): 15 and 30 Funded Hours Explained",
+   "kind": "Parent guide",
+   "updated": "2026-12-31"
+  },
+  {
+   "path": "/blog/how-much-does-nursery-actually-cost-a-parents-guide",
+   "title": "How Much Does Nursery Cost in the UK? 2026 Prices and Help With Fees",
+   "kind": "Parent guide",
+   "updated": "2026-12-31"
+  },
+  {
+   "path": "/blog/tax-free-childcare",
+   "title": "Tax Free Childcare (2026): How It Works, Who Qualifies and How to Sign In",
+   "kind": "Parent guide",
+   "updated": "2026-12-31"
+  },
   {
    "path": "/nursery/fountain-nursery",
    "title": "Fountain Nursery",
@@ -270,36 +300,6 @@
    "title": "Fingerprints Nursery",
    "kind": "Nursery",
    "updated": "2026-12-30T10:14:36+00:00"
-  },
-  {
-   "path": "/location/west-yorkshire",
-   "title": "Nurseries in West Yorkshire",
-   "kind": "Area guide",
-   "updated": "2026-12-30T10:14:35+00:00"
-  },
-  {
-   "path": "/location/west-yorkshire/cleckheaton",
-   "title": "Nurseries in Cleckheaton, West Yorkshire",
-   "kind": "Area guide",
-   "updated": "2026-12-30T10:14:35+00:00"
-  },
-  {
-   "path": "/location/west-midlands",
-   "title": "Nurseries in West Midlands",
-   "kind": "Area guide",
-   "updated": "2026-12-30T10:14:29+00:00"
-  },
-  {
-   "path": "/location/west-midlands/birmingham",
-   "title": "Nurseries in Birmingham, West Midlands",
-   "kind": "Area guide",
-   "updated": "2026-12-30T10:14:29+00:00"
-  },
-  {
-   "path": "/nursery/fig-tree-day-nursery",
-   "title": "Fig Tree Day Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-30T10:14:29+00:00"
   }
  ]
 }

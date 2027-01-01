@@ -1,305 +1,305 @@
 {
- "updated": "2026-12-31T10:07:37+00:00",
+ "updated": "2027-01-01T10:08:48+00:00",
  "items": [
-  {
-   "path": "/location/kent",
-   "title": "Nurseries in Kent",
-   "kind": "Area guide",
-   "updated": "2026-12-31T10:07:37+00:00"
-  },
-  {
-   "path": "/location/kent/sheerness",
-   "title": "Nurseries in Sheerness, Kent",
-   "kind": "Area guide",
-   "updated": "2026-12-31T10:07:37+00:00"
-  },
-  {
-   "path": "/nursery/kidz-city-nursery",
-   "title": "KidZ City Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-31T10:07:37+00:00"
-  },
-  {
-   "path": "/nursery/kia-mena-montessori-pre-school",
-   "title": "Kia Mena Montessori Pre School",
-   "kind": "Nursery",
-   "updated": "2026-12-31T10:07:32+00:00"
-  },
   {
    "path": "/location/greater-london",
    "title": "Nurseries in Greater London",
    "kind": "Area guide",
-   "updated": "2026-12-31T10:07:31+00:00"
+   "updated": "2027-01-01T10:08:48+00:00"
   },
   {
-   "path": "/location/greater-london/beckenham",
-   "title": "Nurseries in Beckenham, Greater London",
+   "path": "/location/greater-london/south-croydon",
+   "title": "Nurseries in South Croydon, Greater London",
    "kind": "Area guide",
-   "updated": "2026-12-31T10:07:31+00:00"
+   "updated": "2027-01-01T10:08:48+00:00"
   },
   {
-   "path": "/location/gloucestershire",
-   "title": "Nurseries in Gloucestershire",
-   "kind": "Area guide",
-   "updated": "2026-12-31T10:07:26+00:00"
-  },
-  {
-   "path": "/location/gloucestershire/cirencester",
-   "title": "Nurseries in Cirencester, Gloucestershire",
-   "kind": "Area guide",
-   "updated": "2026-12-31T10:07:26+00:00"
-  },
-  {
-   "path": "/nursery/key-steps-day-nursery",
-   "title": "Key Steps Day Nursery",
+   "path": "/nursery/little-apples-day-nursery",
+   "title": "Little Apples Day Nursery",
    "kind": "Nursery",
-   "updated": "2026-12-31T10:07:26+00:00"
+   "updated": "2027-01-01T10:08:48+00:00"
   },
   {
-   "path": "/nursery/kennington-pre-school",
-   "title": "Kennington Pre-School",
+   "path": "/location/warwickshire",
+   "title": "Nurseries in Warwickshire",
+   "kind": "Area guide",
+   "updated": "2027-01-01T10:08:42+00:00"
+  },
+  {
+   "path": "/location/warwickshire/leamington-spa",
+   "title": "Nurseries in Leamington Spa, Warwickshire",
+   "kind": "Area guide",
+   "updated": "2027-01-01T10:08:42+00:00"
+  },
+  {
+   "path": "/nursery/little-angels-of-leamington-spa-nursery",
+   "title": "Little Angels of Leamington Spa Nursery",
    "kind": "Nursery",
-   "updated": "2026-12-31T10:07:21+00:00"
-  },
-  {
-   "path": "/location/oxfordshire",
-   "title": "Nurseries in Oxfordshire",
-   "kind": "Area guide",
-   "updated": "2026-12-31T10:07:20+00:00"
-  },
-  {
-   "path": "/location/oxfordshire/oxford",
-   "title": "Nurseries in Oxford, Oxfordshire",
-   "kind": "Area guide",
-   "updated": "2026-12-31T10:07:20+00:00"
-  },
-  {
-   "path": "/nursery/ke-steps-pre-school",
-   "title": "Ke Steps Pre-School",
-   "kind": "Nursery",
-   "updated": "2026-12-31T10:07:16+00:00"
-  },
-  {
-   "path": "/location/nottinghamshire",
-   "title": "Nurseries in Nottinghamshire",
-   "kind": "Area guide",
-   "updated": "2026-12-31T10:07:15+00:00"
-  },
-  {
-   "path": "/location/nottinghamshire/nottingham",
-   "title": "Nurseries in Nottingham, Nottinghamshire",
-   "kind": "Area guide",
-   "updated": "2026-12-31T10:07:15+00:00"
-  },
-  {
-   "path": "/location/west-sussex",
-   "title": "Nurseries in West Sussex",
-   "kind": "Area guide",
-   "updated": "2026-12-31T10:07:09+00:00"
-  },
-  {
-   "path": "/location/west-sussex/worthing",
-   "title": "Nurseries in Worthing, West Sussex",
-   "kind": "Area guide",
-   "updated": "2026-12-31T10:07:09+00:00"
-  },
-  {
-   "path": "/nursery/kamelia-kids-day-nursery-and-beach-school",
-   "title": "Kamelia Kids Day Nursery and Beach School",
-   "kind": "Nursery",
-   "updated": "2026-12-31T10:07:09+00:00"
-  },
-  {
-   "path": "/nursery/just-kidz-nursery-at-st-edwards",
-   "title": "Just Kidz Nursery at St Edwards",
-   "kind": "Nursery",
-   "updated": "2026-12-31T10:07:03+00:00"
-  },
-  {
-   "path": "/location/cambridgeshire",
-   "title": "Nurseries in Cambridgeshire",
-   "kind": "Area guide",
-   "updated": "2026-12-31T10:06:56+00:00"
-  },
-  {
-   "path": "/location/cambridgeshire/peterborough",
-   "title": "Nurseries in Peterborough, Cambridgeshire",
-   "kind": "Area guide",
-   "updated": "2026-12-31T10:06:56+00:00"
-  },
-  {
-   "path": "/nursery/jungle-tots-day-nursery",
-   "title": "Jungle Tots Day Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-31T10:06:56+00:00"
-  },
-  {
-   "path": "/location/devon",
-   "title": "Nurseries in Devon",
-   "kind": "Area guide",
-   "updated": "2026-12-31T10:06:50+00:00"
-  },
-  {
-   "path": "/location/devon/cullompton",
-   "title": "Nurseries in Cullompton, Devon",
-   "kind": "Area guide",
-   "updated": "2026-12-31T10:06:50+00:00"
-  },
-  {
-   "path": "/nursery/joyful-journeys-childcare",
-   "title": "Joyful Journeys Childcare",
-   "kind": "Nursery",
-   "updated": "2026-12-31T10:06:50+00:00"
+   "updated": "2027-01-01T10:08:42+00:00"
   },
   {
    "path": "/location/greater-london/london",
    "title": "Nurseries in London, Greater London",
    "kind": "Area guide",
-   "updated": "2026-12-31T10:06:45+00:00"
+   "updated": "2027-01-01T10:08:37+00:00"
   },
   {
-   "path": "/nursery/jingle-jungle-nursery",
-   "title": "Jingle Jungle Nursery",
+   "path": "/nursery/little-agnes-nursery",
+   "title": "Little Agnes Nursery",
    "kind": "Nursery",
-   "updated": "2026-12-31T10:06:45+00:00"
+   "updated": "2027-01-01T10:08:37+00:00"
   },
   {
-   "path": "/nursery/jesters-childcare",
-   "title": "Jesters Childcare",
+   "path": "/nursery/little-admirals-stamshaw",
+   "title": "Little Admirals Stamshaw",
    "kind": "Nursery",
-   "updated": "2026-12-31T10:06:40+00:00"
-  },
-  {
-   "path": "/location/west-midlands",
-   "title": "Nurseries in West Midlands",
-   "kind": "Area guide",
-   "updated": "2026-12-31T10:06:35+00:00"
-  },
-  {
-   "path": "/location/west-midlands/birmingham",
-   "title": "Nurseries in Birmingham, West Midlands",
-   "kind": "Area guide",
-   "updated": "2026-12-31T10:06:35+00:00"
-  },
-  {
-   "path": "/nursery/jellybean-nursery",
-   "title": "Jellybean Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-31T10:06:35+00:00"
-  },
-  {
-   "path": "/nursery/jan-pre-school-and-nursery",
-   "title": "Jan Pre-School and Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-31T10:06:30+00:00"
-  },
-  {
-   "path": "/nursery/james-oglethorpe-pre-school",
-   "title": "James Oglethorpe Pre-School",
-   "kind": "Nursery",
-   "updated": "2026-12-31T10:06:23+00:00"
-  },
-  {
-   "path": "/location/greater-london/upminster",
-   "title": "Nurseries in Upminster, Greater London",
-   "kind": "Area guide",
-   "updated": "2026-12-31T10:06:22+00:00"
-  },
-  {
-   "path": "/nursery/james-farm-day-nursery",
-   "title": "James Farm Day Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-31T10:06:18+00:00"
+   "updated": "2027-01-01T10:08:31+00:00"
   },
   {
    "path": "/location/hampshire",
    "title": "Nurseries in Hampshire",
    "kind": "Area guide",
-   "updated": "2026-12-31T10:06:17+00:00"
+   "updated": "2027-01-01T10:08:30+00:00"
   },
   {
-   "path": "/location/hampshire/hook",
-   "title": "Nurseries in Hook, Hampshire",
+   "path": "/location/hampshire/portsmouth",
+   "title": "Nurseries in Portsmouth, Hampshire",
    "kind": "Area guide",
-   "updated": "2026-12-31T10:06:17+00:00"
+   "updated": "2027-01-01T10:08:30+00:00"
   },
   {
-   "path": "/location/surrey",
-   "title": "Nurseries in Surrey",
+   "path": "/location/kent",
+   "title": "Nurseries in Kent",
    "kind": "Area guide",
-   "updated": "2026-12-31T10:06:12+00:00"
+   "updated": "2027-01-01T10:08:25+00:00"
   },
   {
-   "path": "/location/surrey/woking",
-   "title": "Nurseries in Woking, Surrey",
+   "path": "/location/kent/westerham",
+   "title": "Nurseries in Westerham, Kent",
    "kind": "Area guide",
-   "updated": "2026-12-31T10:06:12+00:00"
+   "updated": "2027-01-01T10:08:25+00:00"
   },
   {
-   "path": "/nursery/jackanory-pre-school",
-   "title": "Jackanory Pre-school",
+   "path": "/nursery/little-acorns-pre-school-westerham",
+   "title": "Little Acorns Pre-School",
    "kind": "Nursery",
-   "updated": "2026-12-31T10:06:12+00:00"
-  },
-  {
-   "path": "/nursery/jack-n-jill-pre-school-and-nursery",
-   "title": "Jack n Jill Pre-School and Nursery",
-   "kind": "Nursery",
-   "updated": "2026-12-31T10:06:07+00:00"
-  },
-  {
-   "path": "/location/suffolk",
-   "title": "Nurseries in Suffolk",
-   "kind": "Area guide",
-   "updated": "2026-12-31T10:06:06+00:00"
-  },
-  {
-   "path": "/location/suffolk/ipswich",
-   "title": "Nurseries in Ipswich, Suffolk",
-   "kind": "Area guide",
-   "updated": "2026-12-31T10:06:06+00:00"
-  },
-  {
-   "path": "/nursery/jack-in-the-box-preschool-worthing",
-   "title": "Jack in the Box Preschool",
-   "kind": "Nursery",
-   "updated": "2026-12-31T10:06:01+00:00"
-  },
-  {
-   "path": "/location/staffordshire",
-   "title": "Nurseries in Staffordshire",
-   "kind": "Area guide",
-   "updated": "2026-12-31T10:05:56+00:00"
-  },
-  {
-   "path": "/location/staffordshire/lichfield",
-   "title": "Nurseries in Lichfield, Staffordshire",
-   "kind": "Area guide",
-   "updated": "2026-12-31T10:05:56+00:00"
-  },
-  {
-   "path": "/nursery/jack-and-jills-pre-school",
-   "title": "Jack and Jill’s Pre-School",
-   "kind": "Nursery",
-   "updated": "2026-12-31T10:05:56+00:00"
+   "updated": "2027-01-01T10:08:25+00:00"
   },
   {
    "path": "/location/hertfordshire",
    "title": "Nurseries in Hertfordshire",
    "kind": "Area guide",
-   "updated": "2026-12-31T10:05:49+00:00"
+   "updated": "2027-01-01T10:08:19+00:00"
   },
   {
    "path": "/location/hertfordshire/hemel-hempstead",
    "title": "Nurseries in Hemel Hempstead, Hertfordshire",
    "kind": "Area guide",
-   "updated": "2026-12-31T10:05:49+00:00"
+   "updated": "2027-01-01T10:08:19+00:00"
   },
   {
-   "path": "/nursery/jack-and-jills-day-nursery",
-   "title": "Jack and Jill’s Day Nursery",
+   "path": "/nursery/little-acorns-pre-school",
+   "title": "Little Acorns Pre School",
    "kind": "Nursery",
-   "updated": "2026-12-31T10:05:49+00:00"
+   "updated": "2027-01-01T10:08:19+00:00"
+  },
+  {
+   "path": "/location/west-yorkshire",
+   "title": "Nurseries in West Yorkshire",
+   "kind": "Area guide",
+   "updated": "2027-01-01T10:08:14+00:00"
+  },
+  {
+   "path": "/location/west-yorkshire/huddersfield",
+   "title": "Nurseries in Huddersfield, West Yorkshire",
+   "kind": "Area guide",
+   "updated": "2027-01-01T10:08:14+00:00"
+  },
+  {
+   "path": "/nursery/lindley-preschool",
+   "title": "Lindley Preschool",
+   "kind": "Nursery",
+   "updated": "2027-01-01T10:08:14+00:00"
+  },
+  {
+   "path": "/nursery/lincoln-hall-preschool-sleaford",
+   "title": "Lincoln Hall Preschool @ Sleaford",
+   "kind": "Nursery",
+   "updated": "2027-01-01T10:08:08+00:00"
+  },
+  {
+   "path": "/nursery/lincoln-hall-preschool",
+   "title": "Lincoln Hall Preschool",
+   "kind": "Nursery",
+   "updated": "2027-01-01T10:08:05+00:00"
+  },
+  {
+   "path": "/location/greater-london/bromley",
+   "title": "Nurseries in Bromley, Greater London",
+   "kind": "Area guide",
+   "updated": "2027-01-01T10:07:56+00:00"
+  },
+  {
+   "path": "/nursery/lilly-brook-pre-school",
+   "title": "Lilly Brook Pre-School",
+   "kind": "Nursery",
+   "updated": "2027-01-01T10:07:56+00:00"
+  },
+  {
+   "path": "/nursery/lilliput-pre-school",
+   "title": "Lilliput Pre-School",
+   "kind": "Nursery",
+   "updated": "2027-01-01T10:07:51+00:00"
+  },
+  {
+   "path": "/location/cambridgeshire",
+   "title": "Nurseries in Cambridgeshire",
+   "kind": "Area guide",
+   "updated": "2027-01-01T10:07:50+00:00"
+  },
+  {
+   "path": "/location/cambridgeshire/peterborough",
+   "title": "Nurseries in Peterborough, Cambridgeshire",
+   "kind": "Area guide",
+   "updated": "2027-01-01T10:07:50+00:00"
+  },
+  {
+   "path": "/location/oxfordshire",
+   "title": "Nurseries in Oxfordshire",
+   "kind": "Area guide",
+   "updated": "2027-01-01T10:07:45+00:00"
+  },
+  {
+   "path": "/nursery/lewknor-preschool",
+   "title": "Lewknor Preschool",
+   "kind": "Nursery",
+   "updated": "2027-01-01T10:07:45+00:00"
+  },
+  {
+   "path": "/nursery/les-petites-etoiles-bilingual-montessori-tufnell-park",
+   "title": "Les Petites Etoiles Bilingual Montessori – Tufnell Park",
+   "kind": "Nursery",
+   "updated": "2027-01-01T10:07:38+00:00"
+  },
+  {
+   "path": "/nursery/les-petites-etoiles-bilingual-montessori-crouch-hill",
+   "title": "Les Petites Etoiles Bilingual Montessori – Crouch Hill",
+   "kind": "Nursery",
+   "updated": "2027-01-01T10:07:35+00:00"
+  },
+  {
+   "path": "/nursery/les-petites-etoiles-bilingual-montessori-angel",
+   "title": "Les Petites Etoiles Bilingual Montessori – Angel",
+   "kind": "Nursery",
+   "updated": "2027-01-01T10:07:33+00:00"
+  },
+  {
+   "path": "/nursery/lepton-ce-pre-school-and-just-for-fun-out-of-school-club",
+   "title": "Lepton CE Pre-School and Just for Fun Out of School Club",
+   "kind": "Nursery",
+   "updated": "2027-01-01T10:07:25+00:00"
+  },
+  {
+   "path": "/location/west-yorkshire/dewsbury",
+   "title": "Nurseries in Dewsbury, West Yorkshire",
+   "kind": "Area guide",
+   "updated": "2027-01-01T10:07:20+00:00"
+  },
+  {
+   "path": "/nursery/lees-hall-playgroup",
+   "title": "Lees Hall Playgroup",
+   "kind": "Nursery",
+   "updated": "2027-01-01T10:07:20+00:00"
+  },
+  {
+   "path": "/nursery/leaside-under-fives-kindergarten",
+   "title": "Leaside Under Fives Kindergarten",
+   "kind": "Nursery",
+   "updated": "2027-01-01T10:06:59+00:00"
+  },
+  {
+   "path": "/location/wiltshire",
+   "title": "Nurseries in Wiltshire",
+   "kind": "Area guide",
+   "updated": "2027-01-01T10:06:51+00:00"
+  },
+  {
+   "path": "/location/wiltshire/swindon",
+   "title": "Nurseries in Swindon, Wiltshire",
+   "kind": "Area guide",
+   "updated": "2027-01-01T10:06:51+00:00"
+  },
+  {
+   "path": "/nursery/learning-tree-pre-school-swindon",
+   "title": "Learning Tree Pre-School (Swindon)",
+   "kind": "Nursery",
+   "updated": "2027-01-01T10:06:51+00:00"
+  },
+  {
+   "path": "/nursery/the-learning-tree-pre-school-croydon",
+   "title": "The Learning Tree Pre-school",
+   "kind": "Nursery",
+   "updated": "2027-01-01T10:06:49+00:00"
+  },
+  {
+   "path": "/location/greater-london/croydon",
+   "title": "Nurseries in Croydon, Greater London",
+   "kind": "Area guide",
+   "updated": "2027-01-01T10:06:48+00:00"
+  },
+  {
+   "path": "/nursery/the-learning-tree-pre-school",
+   "title": "The Learning Tree Pre School",
+   "kind": "Nursery",
+   "updated": "2027-01-01T10:06:46+00:00"
+  },
+  {
+   "path": "/nursery/learning-tree-pre-school",
+   "title": "Learning Tree Pre School",
+   "kind": "Nursery",
+   "updated": "2027-01-01T10:06:41+00:00"
+  },
+  {
+   "path": "/location/west-midlands",
+   "title": "Nurseries in West Midlands",
+   "kind": "Area guide",
+   "updated": "2027-01-01T10:06:34+00:00"
+  },
+  {
+   "path": "/location/west-midlands/dudley",
+   "title": "Nurseries in Dudley, West Midlands",
+   "kind": "Area guide",
+   "updated": "2027-01-01T10:06:34+00:00"
+  },
+  {
+   "path": "/nursery/learning-journeys-daycare",
+   "title": "Learning Journeys Daycare",
+   "kind": "Nursery",
+   "updated": "2027-01-01T10:06:34+00:00"
+  },
+  {
+   "path": "/location/surrey",
+   "title": "Nurseries in Surrey",
+   "kind": "Area guide",
+   "updated": "2027-01-01T10:06:29+00:00"
+  },
+  {
+   "path": "/nursery/leaps-nursery",
+   "title": "Leaps Nursery",
+   "kind": "Nursery",
+   "updated": "2027-01-01T10:06:29+00:00"
+  },
+  {
+   "path": "/nursery/leamington-montessori-nursery-school",
+   "title": "Leamington Montessori Nursery School",
+   "kind": "Nursery",
+   "updated": "2027-01-01T10:06:22+00:00"
+  },
+  {
+   "path": "/nursery/leading-strings-preschool",
+   "title": "Leading Strings Preschool",
+   "kind": "Nursery",
+   "updated": "2027-01-01T10:06:16+00:00"
   }
  ]
 }
